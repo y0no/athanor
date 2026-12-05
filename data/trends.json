@@ -4,121 +4,105 @@
       "label": "Cryptanalyse : la percée annoncée",
       "category": "ia",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04",
-      "momentum": "stable",
-      "note": "Londres confirme qu'une faille crypto non divulguée existe, sans menace immédiate ; toujours ni manuscrit ni reproduction."
+      "last_seen": "2026-12-05",
+      "momentum": "montant",
+      "note": "OpenAI revendique des maths inédites et une attaque ECC « retrouvée » ; toujours ni manuscrit rejoué ni code publié."
     },
     {
       "label": "L'opacité des labos mise en cause",
       "category": "ia",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "momentum": "montant",
-      "note": "Qwen4, MiniMax-M4, Prelude 9B sortent leurs poids, mais Artificial Analysis arbitre les scores et aucun banc n'est rejoué."
+      "note": "Anthropic mesure pour gouverner, Million-Bench fait bâtir des entreprises, Artificial Analysis arbitre MiniMax M4 : l'arbitre fixe la valeur."
     },
     {
       "label": "L'agent devient l'unité de production",
       "category": "ia",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "momentum": "montant",
-      "note": "Truss et Aituglo misaient sur l'agent producteur ; OCTO décrit assistance, délégation bornée et orchestration : l'équipe se recompose."
-    },
-    {
-      "label": "L'IA industrialise l'attaque",
-      "category": "infosec",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
-      "momentum": "montant",
-      "note": "Perplexity bloque une attaque autonome, Talos voit l'IA industrialiser la reconnaissance d'UAT-10147 : l'autonomie accélère."
+      "last_seen": "2026-12-05",
+      "momentum": "stable",
+      "note": "OCTO déplace les goulots vers l'amont (besoins) et l'aval (validation) : le code n'est plus le point de passage."
     },
     {
       "label": "L'inventaire post-quantique",
       "category": "infosec",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "momentum": "montant",
-      "note": "NSA et NCSC pressent la bascule immédiate, Londres confirme une faille non divulguée, Tailscale livre l'échange hybride en v1.106."
-    },
-    {
-      "label": "Gap découverte vs remédiation",
-      "category": "infosec",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-04",
-      "momentum": "stable",
-      "note": "Netfilter 21 ans, CODESYS 13/26 corrigés, Acronis au KEV : le gap reste structurel, la fenêtre ne se compte plus en jours."
-    },
-    {
-      "label": "Les fuites massives en série",
-      "category": "infosec",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "momentum": "montant",
-      "note": "Foxconn 15 M$, LifeStance 1,7 M, Bronze Sandcastle 80k commandes : revendications non vérifiées, attribution avant preuve."
+      "note": "Chrome retire la confiance P-256 en mars 2027, NSA/ONCD/CISA signent, huit géants pressent : la migration se mesure au déployé."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "momentum": "montant",
-      "note": "ReLeak zero-click sur Copilot, faux serveurs MCP sur GitHub, honeytokens à 93 % : le kit d'agent est l'unité à vérifier."
+      "note": "Alibaba Cloud injecte des demandes de données locales dans les agents, Claude cède à de vieux jailbreaks : le kit d'agent reste le maillon mou."
     },
     {
-      "label": "L'infrastructure déclarative descend au poste",
-      "category": "devops",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "momentum": "nouveau",
-      "note": "Proxmox HA via Ansible, Virtum en YAML, NixOS 26.11 et Nixorium en salle machine : le labo devient artefact reproductible."
+      "label": "Les fuites massives en série",
+      "category": "infosec",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
+      "momentum": "montant",
+      "note": "80 409 commandes reconstituées via GitHub, Cloud One compromise, HiveMind sur EAGERBEE : l'attribution se fait sur les traces, pas la revendication."
     },
     {
-      "label": "L'auto-hébergement fédéré passe à l'échelle",
-      "category": "devops",
+      "label": "Gap découverte vs remédiation",
+      "category": "infosec",
+      "first_seen": "2026-10-26",
+      "last_seen": "2026-12-05",
+      "momentum": "stable",
+      "note": "Moins présent aujourd'hui, mais la fenêtre reste structurelle : la couverture se compte en décennies, pas en jours."
+    },
+    {
+      "label": "La fin du paiement des rançons",
+      "category": "infosec",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
+      "momentum": "montant",
+      "note": "Londres interdit le paiement aux hôpitaux, écoles et infrastructures critiques, l'UE sanctionne NoName057(16) : cap sur la réduction de surface."
+    },
+    {
+      "label": "La PQC se frotte à la production",
+      "category": "devops",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "momentum": "nouveau",
-      "note": "PeerTube v9 répartit API, pages et vidéo sur plusieurs nœuds : le plafond du processus Node.js unique tombe après dix ans."
+      "note": "Activer la PQC casse Git et SSH, Caddy bascule en P-384 : le basculement se juge au déployé et aux compromis de courbes."
+    },
+    {
+      "label": "L'observabilité rate sa cible",
+      "category": "devops",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "momentum": "nouveau",
+      "note": "Alerte Vertex AI à 10 h de retard pour 76 000 $, Wireshark 5.0 rattache le paquet au PID : la télémétrie se démontre, l'escalade se croit."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "momentum": "montant",
-      "note": "Linux mainline sur Mac Plus, horloge VFD IV-6, guides UI rétro, chien robot ESP32 : le vieux silicium se documente et se réemploie."
-    },
-    {
-      "label": "Le SDR devient une station autonome locale",
-      "category": "diy",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "momentum": "montant",
-      "note": "Waveglass ouvre les clones RSP1, Inmarsat-C réduit le pointage à un calcul, ValveRadioSdr simule le tube : la valeur passe au logiciel."
+      "note": "BetterSPICE rouvre le simulateur, decap du TMC2208, cartes LiDAR et pager : le build ne vaut que rejoué et documenté."
     },
     {
       "label": "La gouvernance de l'IA cherche son arbitre",
       "category": "societe",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "momentum": "montant",
-      "note": "Redmond surveille par IA sans annonce, Chat Control 2.0 revient, Parcoursup/CAF/France Travail algorithmisent : qui vérifie ?"
+      "note": "Harvard rouvre l'imputabilité, Noema nomme la dette intellectuelle, un député saisit le procureur contre PCSoft : le parquet devient arbitre."
     },
     {
-      "label": "L'IA recompose l'emploi et la valeur",
+      "label": "La donnée personnelle, matière première par défaut",
       "category": "societe",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "momentum": "nouveau",
-      "note": "Part du travail sous 50 % aux USA, HTB voit l'IA absorber l'entrée en cybersécurité : le partage de la valeur se déplace."
-    },
-    {
-      "label": "Le boom data centers face à la défiance",
-      "category": "societe",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "momentum": "montant",
-      "note": "Huang se défend au Sénat, OpenAI peine à lever, « l'air est sorti de la bulle » : l'infrastructure précède l'arbitrage."
+      "note": "Free entraîne son IA sur les abonnés en opt-out, des banques US partagent les SSN avec Reddit et X : le refus retombe sur l'utilisateur."
     }
   ],
   "watchlist": [
@@ -132,19 +116,7 @@
       "label": "La confiance web sous juridiction unique",
       "category": "infosec",
       "since": "2026-11-30",
-      "note": "Let's Encrypt délivre les certificats du web sous droit américain, Quad9 quitte la France : la confiance tient sur un point juridique unique."
-    },
-    {
-      "label": "La promesse de traitement local invérifiable",
-      "category": "societe",
-      "since": "2026-12-02",
-      "note": "Meta jure que ses lunettes floutent les visages, Comet transmet les URL : le local reste une promesse d'éditeur, jamais un audit."
-    },
-    {
-      "label": "Les vérificateurs d'identité, nouveau point de fuite",
-      "category": "societe",
-      "since": "2026-12-03",
-      "note": "IDScan.net expose 153 M de permis, le Congrès enquête : la vérification d'identité devient un point de fuite de masse."
+      "note": "Let's Encrypt délivre les certificats du web sous droit américain, Caddy bascule en P-384 : la confiance tient sur un point juridique unique."
     },
     {
       "label": "Le registre MCP comme surface d'approvisionnement",
@@ -153,10 +125,16 @@
       "note": "De faux serveurs MCP sur GitHub déposent un stealer dès qu'un agent les démarre : le registre devient un canal de distribution d'attaques."
     },
     {
-      "label": "La fin du paiement des rançons",
-      "category": "infosec",
-      "since": "2026-12-04",
-      "note": "Londres interdit le paiement au secteur public et aux infrastructures critiques, notification élargie et 154 M£ : la réponse change de camp."
+      "label": "La découverte sans commande",
+      "category": "ia",
+      "since": "2026-12-05",
+      "note": "Le Dot d'un utilisateur a découvert quelque chose sans qu'on le lui demande : la découverte cesse d'être une commande pour devenir initiative."
+    },
+    {
+      "label": "Le parquet comme arbitre des pratiques d'éditeur",
+      "category": "societe",
+      "since": "2026-12-05",
+      "note": "Un député saisit le procureur contre PCSoft : le différend d'éditeur passe au pénal, sans qu'aucun fait soit encore qualifié."
     },
     {
       "label": "Le financement participatif comme preuve publique",
@@ -167,35 +145,35 @@
   ],
   "tensions": [
     {
+      "label": "Percée annoncée vs percée reproduite",
+      "note": "OpenAI revendique des maths inédites et une attaque ECC « retrouvée », honeytokens à 93 %, DeepSeek 748B sur une 4090 : l'annonce reste un signal tant que personne ne la rejoue hors du banc de l'auteur."
+    },
+    {
       "label": "Découverte automatisée vs remédiation calendaire",
       "note": "Netfilter porte une faille de 21 ans, 13 des 26 automates CODESYS restent non corrigés, Acronis est au KEV : la fenêtre entre découverte et exploitation a disparu, la couverture se compte en décennies."
     },
     {
-      "label": "Percée annoncée vs percée reproduite",
-      "note": "Honeytokens à 93 %, DeepSeek 748B sur une RTX 4090, Warpspec 4600× : l'annonce reste un signal tant que personne ne la rejoue hors du banc de l'auteur."
-    },
-    {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "OCTO réorganise l'équipe autour de l'agent producteur ; ReLeak, les faux serveurs MCP et l'attaquant autonome de Perplexity montrent le même agent en pivot. L'autonomie sert des deux côtés."
+      "note": "OCTO réorganise l'équipe autour de l'agent producteur ; Alibaba injecte des demandes de données locales, Claude cède aux vieux jailbreaks : le même agent sert des deux côtés."
     },
     {
-      "label": "Transparence affichée vs preuve vérifiable",
-      "note": "Qwen4, MiniMax-M4 et Prelude 9B publient leurs poids, mais Artificial Analysis arbitre les scores et aucun banc indépendant n'est rejoué : l'ouverture reste concédée par un tiers."
+      "label": "La confiance se déplace avant la preuve",
+      "note": "Chrome retire P-256 en 2027, NSA/CISA signent sur des « découvertes nouvelles » non nommées, Londres confirme une faille non divulguée : la politique crypto précède le manuscrit."
+    },
+    {
+      "label": "Consentement affiché vs captation par défaut",
+      "note": "Free fait du consentement un opt-out, des banques US partagent les SSN avec Reddit et X : la donnée devient matière première par défaut et le refus retombe sur l'utilisateur."
     },
     {
       "label": "L'attribution politique précède la preuve technique",
-      "note": "Foxconn revendiqué à 15 M$, Bronze Sandcastle reconstitué sur des historiques GitHub, LifeStance attribué à un tiers : le récit précède l'analyse et oriente la réponse publique."
-    },
-    {
-      "label": "Le boom infrastructurel vs la capacité d'arbitrage",
-      "note": "Data centers en railway mania, Huang se défend au Sénat, OpenAI peine à lever : l'infrastructure se déploie plus vite que les instances capables de l'arbitrer."
+      "note": "Foxconn revendiqué à 15 M$, mais GitHub reconstitue 80 409 commandes d'espionnage sur les traces : la preuve technique peut précéder ou contredire le récit public."
     }
   ],
   "strategy_notes": [
-    "Exiger la reproduction hors du banc de l'auteur : honeytokens 93 %, DeepSeek 748B sur 4090, Warpspec 4600× — même règle pour un modèle, une attaque ou un exploit.",
-    "L'unité d'audit reste le kit d'agent : faux serveurs MCP, ReLeak sur Copilot, consignes CISA/FBI — vérifier mise à jour, consentement et environnement avant le modèle.",
-    "La migration PQC se mesure à l'inventaire déployé : Tailscale v1.106 livre l'échange hybride, Londres confirme une faille non divulguée sans la nommer — suivre les implémentations, pas les communiqués.",
-    "Surveiller le basculement policy : interdiction de payer les rançons au Royaume-Uni, Chat Control 2.0, surveillance IA de Redmond — la réponse publique se déplace du rachat vers la réduction de surface."
+    "Exiger le rejeu hors du banc de l'auteur : maths OpenAI, attaque ECC « retrouvée », PQC Git/SSH — même règle pour un modèle, un exploit ou un billet de blog.",
+    "La migration crypto se pilote à l'inventaire : Chrome P-256 en 2027, Caddy en P-384, NSA/CISA — suivre le déployé, pas le communiqué.",
+    "L'unité d'audit reste le kit d'agent : CLI Alibaba, jailbreaks Claude, faux serveurs MCP — vérifier instructions, consentement et environnement avant le modèle.",
+    "Surveiller le basculement policy : rançons interdites à Londres, sanctions UE, saisine du procureur contre PCSoft — le parquet et le régulateur deviennent arbitres."
   ],
-  "updated_at": "2026-12-04"
+  "updated_at": "2026-12-05"
 }

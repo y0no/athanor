@@ -4,55 +4,63 @@
       "label": "Cryptanalyse : la percée annoncée",
       "category": "ia",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "momentum": "montant",
-      "note": "OpenAI revendique des maths inédites et une attaque ECC « retrouvée » ; toujours ni manuscrit rejoué ni code publié."
+      "note": "OpenAI et Anthropic confirment des faiblesses mathématiques trouvées par leurs modèles, sans manuscrit ni code rejouable."
     },
     {
       "label": "L'opacité des labos mise en cause",
       "category": "ia",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
-      "momentum": "montant",
-      "note": "Anthropic mesure pour gouverner, Million-Bench fait bâtir des entreprises, Artificial Analysis arbitre MiniMax M4 : l'arbitre fixe la valeur."
+      "last_seen": "2026-12-06",
+      "momentum": "stable",
+      "note": "Antigravity revendique 5M d'utilisateurs et remet ses quotas à zéro : les chiffres d'usage restent annoncés par le vendeur, pas rejoués."
     },
     {
       "label": "L'agent devient l'unité de production",
       "category": "ia",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
-      "momentum": "stable",
-      "note": "OCTO déplace les goulots vers l'amont (besoins) et l'aval (validation) : le code n'est plus le point de passage."
+      "last_seen": "2026-12-06",
+      "momentum": "montant",
+      "note": "Antigravity et Mistral Vibe passent à l'échelle sur les gros dépôts ; l'agent livré à lui-même déplace la question vers le consentement."
+    },
+    {
+      "label": "Repenser l'architecture des modèles",
+      "category": "ia",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "momentum": "nouveau",
+      "note": "Plato's Key, Drop the FFN, All-Attention : trois pistes post-Transformer, toutes des démonstrations d'auteur à petite échelle."
     },
     {
       "label": "L'inventaire post-quantique",
       "category": "infosec",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "momentum": "montant",
-      "note": "Chrome retire la confiance P-256 en mars 2027, NSA/ONCD/CISA signent, huit géants pressent : la migration se mesure au déployé."
+      "note": "OpenSSH ajoute ML-DSA 87/ECDSA P-384, Chrome bloque P-256 en mars 2027, Polyproto remplace Ed25519 : la migration descend d'un cran."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "momentum": "montant",
-      "note": "Alibaba Cloud injecte des demandes de données locales dans les agents, Claude cède à de vieux jailbreaks : le kit d'agent reste le maillon mou."
+      "note": "Le FBI confirme des frameworks autonomes enchaînant recon et vol ; les silent instruction overrides sur 15 modèles visent le consentement."
     },
     {
       "label": "Les fuites massives en série",
       "category": "infosec",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "momentum": "montant",
-      "note": "80 409 commandes reconstituées via GitHub, Cloud One compromise, HiveMind sur EAGERBEE : l'attribution se fait sur les traces, pas la revendication."
+      "note": "Le Canada chiffre à 125 000 documents la fuite de son système de permis d'exportation, laissant la défense exposée."
     },
     {
       "label": "Gap découverte vs remédiation",
       "category": "infosec",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "momentum": "stable",
       "note": "Moins présent aujourd'hui, mais la fenêtre reste structurelle : la couverture se compte en décennies, pas en jours."
     },
@@ -60,49 +68,57 @@
       "label": "La fin du paiement des rançons",
       "category": "infosec",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "momentum": "montant",
-      "note": "Londres interdit le paiement aux hôpitaux, écoles et infrastructures critiques, l'UE sanctionne NoName057(16) : cap sur la réduction de surface."
+      "last_seen": "2026-12-06",
+      "momentum": "déclin",
+      "note": "Absent du digest aujourd'hui ; le cap reste la réduction de surface, mais le sujet s'estompe."
     },
     {
       "label": "La PQC se frotte à la production",
       "category": "devops",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "momentum": "nouveau",
-      "note": "Activer la PQC casse Git et SSH, Caddy bascule en P-384 : le basculement se juge au déployé et aux compromis de courbes."
+      "last_seen": "2026-12-06",
+      "momentum": "montant",
+      "note": "OpenSSH, Polyproto et microtun-boot câblent la PQC dans le bootloader et le dépôt : le basculement se juge au déployé."
     },
     {
       "label": "L'observabilité rate sa cible",
       "category": "devops",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "momentum": "déclin",
+      "note": "Absent du digest ; le fil des points de test oubliés relance le débogage à l'aveugle, mais le thème s'essouffle."
+    },
+    {
+      "label": "La maintenance fixe l'obsolescence",
+      "category": "devops",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "momentum": "nouveau",
-      "note": "Alerte Vertex AI à 10 h de retard pour 76 000 $, Wireshark 5.0 rattache le paquet au PID : la télémétrie se démontre, l'escalade se croit."
+      "note": "FreeBSD retire i386, un mainteneur archive les bindings GTK de Crystal : la capacité de maintenance, pas la demande, fixe la date."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "momentum": "montant",
-      "note": "BetterSPICE rouvre le simulateur, decap du TMC2208, cartes LiDAR et pager : le build ne vaut que rejoué et documenté."
+      "note": "Turbopompe, avion RC sur vieux smartphone, protoxyde d'azote tiré d'urine, émulation CPC : le build se prouve par ce qui tourne."
     },
     {
       "label": "La gouvernance de l'IA cherche son arbitre",
       "category": "societe",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "momentum": "montant",
-      "note": "Harvard rouvre l'imputabilité, Noema nomme la dette intellectuelle, un député saisit le procureur contre PCSoft : le parquet devient arbitre."
+      "note": "Le Brésil facture Google pour ses faux médecins, la Californie impose un humain au support : la responsabilité remonte à la plateforme."
     },
     {
       "label": "La donnée personnelle, matière première par défaut",
       "category": "societe",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "momentum": "nouveau",
-      "note": "Free entraîne son IA sur les abonnés en opt-out, des banques US partagent les SSN avec Reddit et X : le refus retombe sur l'utilisateur."
+      "last_seen": "2026-12-06",
+      "momentum": "montant",
+      "note": "L'Apple Watch enregistre les conversations d'inconnus, l'EFF alerte sur le chiffrement au Congrès : le consentement des tiers n'existe pas."
     }
   ],
   "watchlist": [
@@ -116,64 +132,64 @@
       "label": "La confiance web sous juridiction unique",
       "category": "infosec",
       "since": "2026-11-30",
-      "note": "Let's Encrypt délivre les certificats du web sous droit américain, Caddy bascule en P-384 : la confiance tient sur un point juridique unique."
+      "note": "Chrome bloque P-256 en 2027, Polyproto remplace Ed25519 : la confiance tient sur un point juridique et une courbe uniques."
     },
     {
       "label": "Le registre MCP comme surface d'approvisionnement",
       "category": "infosec",
       "since": "2026-12-04",
-      "note": "De faux serveurs MCP sur GitHub déposent un stealer dès qu'un agent les démarre : le registre devient un canal de distribution d'attaques."
+      "note": "a2a-gateway agrège A2A et MCP, OpenAI publie mcpfs : la plomberie agentique devient un canal de distribution à inventorier."
+    },
+    {
+      "label": "La réécriture Rust des outils du quotidien",
+      "category": "devops",
+      "since": "2026-12-06",
+      "note": "Une simple question dans le dépôt ESLint rallume le débat : le gain de vitesse se paie en réimplémentation de règles et de plugins."
+    },
+    {
+      "label": "Le secure boot post-quantique sur microcontrôleurs",
+      "category": "diy",
+      "since": "2026-12-06",
+      "note": "microtun-boot câble une chaîne de confiance PQC dans l'ESP32 et le Pico 2 : la sécurité se décide au bootloader, pas en rustine."
     },
     {
       "label": "La découverte sans commande",
       "category": "ia",
       "since": "2026-12-05",
-      "note": "Le Dot d'un utilisateur a découvert quelque chose sans qu'on le lui demande : la découverte cesse d'être une commande pour devenir initiative."
-    },
-    {
-      "label": "Le parquet comme arbitre des pratiques d'éditeur",
-      "category": "societe",
-      "since": "2026-12-05",
-      "note": "Un député saisit le procureur contre PCSoft : le différend d'éditeur passe au pénal, sans qu'aucun fait soit encore qualifié."
-    },
-    {
-      "label": "Le financement participatif comme preuve publique",
-      "category": "diy",
-      "since": "2026-12-04",
-      "note": "BrickStation lève 100 000 € en six heures après le million du BrickBoy : le crowdfunding valide un build là où un communiqué ne prouve rien."
+      "note": "Un agent a découvert quelque chose sans qu'on le lui demande : la découverte cesse d'être une commande pour devenir initiative."
     }
   ],
   "tensions": [
     {
       "label": "Percée annoncée vs percée reproduite",
-      "note": "OpenAI revendique des maths inédites et une attaque ECC « retrouvée », honeytokens à 93 %, DeepSeek 748B sur une 4090 : l'annonce reste un signal tant que personne ne la rejoue hors du banc de l'auteur."
+      "note": "OpenAI et Anthropic confirment des failles crypto sans manuscrit rejoué, Plato's Key et Drop the FFN restent à petite échelle : l'annonce vaut signal tant que personne ne la rejoue hors du banc de l'auteur."
     },
     {
       "label": "Découverte automatisée vs remédiation calendaire",
-      "note": "Netfilter porte une faille de 21 ans, 13 des 26 automates CODESYS restent non corrigés, Acronis est au KEV : la fenêtre entre découverte et exploitation a disparu, la couverture se compte en décennies."
+      "note": "Le FBI voit des frameworks autonomes enchaîner recon et vol, le Canada découvre 125 000 documents exposés : la fenêtre entre découverte et exploitation a disparu, la couverture se compte en décennies."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "OCTO réorganise l'équipe autour de l'agent producteur ; Alibaba injecte des demandes de données locales, Claude cède aux vieux jailbreaks : le même agent sert des deux côtés."
+      "note": "Antigravity et Mistral Vibe passent à l'échelle, mais le drone piloté par Claude et les silent instruction overrides montrent le même agent servant des deux côtés."
     },
     {
       "label": "La confiance se déplace avant la preuve",
-      "note": "Chrome retire P-256 en 2027, NSA/CISA signent sur des « découvertes nouvelles » non nommées, Londres confirme une faille non divulguée : la politique crypto précède le manuscrit."
+      "note": "Chrome retire P-256 en 2027, OpenSSH ajoute ML-DSA, Polyproto remplace Ed25519 : la politique crypto précède encore le manuscrit rejouable."
     },
     {
       "label": "Consentement affiché vs captation par défaut",
-      "note": "Free fait du consentement un opt-out, des banques US partagent les SSN avec Reddit et X : la donnée devient matière première par défaut et le refus retombe sur l'utilisateur."
+      "note": "L'Apple Watch enregistre les conversations d'inconnus, le Congrès menace le chiffrement : la donnée devient matière première par défaut et le refus retombe sur l'utilisateur."
     },
     {
       "label": "L'attribution politique précède la preuve technique",
-      "note": "Foxconn revendiqué à 15 M$, mais GitHub reconstitue 80 409 commandes d'espionnage sur les traces : la preuve technique peut précéder ou contredire le récit public."
+      "note": "Trois gouvernements invoquent la carte « AI-enabled » en cinq jours, mais aucun kit d'agent n'est audité : le récit public précède la preuve technique."
     }
   ],
   "strategy_notes": [
-    "Exiger le rejeu hors du banc de l'auteur : maths OpenAI, attaque ECC « retrouvée », PQC Git/SSH — même règle pour un modèle, un exploit ou un billet de blog.",
-    "La migration crypto se pilote à l'inventaire : Chrome P-256 en 2027, Caddy en P-384, NSA/CISA — suivre le déployé, pas le communiqué.",
-    "L'unité d'audit reste le kit d'agent : CLI Alibaba, jailbreaks Claude, faux serveurs MCP — vérifier instructions, consentement et environnement avant le modèle.",
-    "Surveiller le basculement policy : rançons interdites à Londres, sanctions UE, saisine du procureur contre PCSoft — le parquet et le régulateur deviennent arbitres."
+    "Exiger le rejeu hors du banc de l'auteur : confirmation crypto OpenAI/Anthropic, Plato's Key, Antigravity 5M — même règle pour un modèle, un exploit ou un chiffre d'usage.",
+    "La migration PQC se pilote à l'inventaire : OpenSSH ML-DSA, Chrome P-256 en 2027, microtun-boot — suivre le déployé, pas le communiqué.",
+    "L'agent autonome est déjà une arme revendiquée : FBI, Canada, silent instruction overrides — auditer instructions, consentement et environnement avant le récit.",
+    "La maintenance fixe l'obsolescence : FreeBSD i386, bindings GTK, ESLint Rust — le coût de maintenance, pas la demande, décide de la date."
   ],
-  "updated_at": "2026-12-05"
+  "updated_at": "2026-12-06"
 }

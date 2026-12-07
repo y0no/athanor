@@ -1,168 +1,135 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "synthesis": {
-    "headline": "L'IA confirme des failles crypto sans livrer la preuve",
-    "narrative": "<strong>OpenAI</strong> et <strong>Anthropic</strong> reconnaissent des faiblesses mathématiques trouvées par leurs modèles, mais aucun manuscrit rejouable ne sort. Pendant ce temps, la migration post-quantique descend dans l'infrastructure — <code>OpenSSH</code>, Chrome 2027, secure boot ESP32 — et les agents codants passent à l'échelle jusqu'à devenir une arme revendiquée par le <strong>FBI</strong>. La gouvernance, elle, remonte à la plateforme : le <strong>Brésil</strong> facture <strong>Google</strong>, la <strong>Californie</strong> impose un humain au support."
+    "headline": "La confiance se déplace du résultat vers l'audit",
+    "narrative": "Le petit modèle local (Mirage, HyMath, MedGemma) promet la maîtrise de la donnée, mais son <em>good enough</em> reste annoncé par l'auteur. En parallèle, Opus 5.5 réécrit 42,8 % des instructions et ARTEX obtient un accès privilégié en trois heures : la même autonomie sert des deux côtés. Pendant que la NSA encadre la cryptographie assistée par IA et que RSA-2048 est écarté, la pile redescend au firmware et la maintenance — Intel HT non corrigée, FreeBSD i386 — fixe l'obsolescence. Partout, la preuve rejouable manque et la confiance migre vers l'audit."
   },
   "currents": [
     {
-      "label": "La preuve rejouable comme étalon de valeur",
-      "note": "Crypto, modèles post-Transformer, PQC, builds DIY : partout l'annonce ne vaut que rejouée hors du banc de l'auteur, et le déployé tranche.",
+      "label": "La confiance se déplace du résultat vers l'audit",
+      "note": "Opus 5.5 réécrit 42,8 % des instructions, ARTEX perce en 3 h, le « 3 Md$ » d'OpenAI tient à une journée : partout, la réponse ne vaut plus preuve, seul l'audit du cadre et du chiffre compte.",
       "categories": [
         "ia",
         "infosec",
+        "societe"
+      ]
+    },
+    {
+      "label": "La pile redescend jusqu'au silicium et au firmware",
+      "note": "FyshOS, Cubie A7Z mainline, SDR libéré du blob, firmware Miniware et MT7601U réécrits, bootloader PQC : le contrôle se rejoue au niveau le plus bas, pas en surcouche.",
+      "categories": [
         "devops",
-        "diy"
-      ]
-    },
-    {
-      "label": "L'agent devient infrastructure et surface d'attaque",
-      "note": "Gateways MCP/A2A, agents codants à l'échelle, frameworks autonomes du FBI : la même plomberie sert la production et l'intrusion.",
-      "categories": [
-        "ia",
-        "infosec",
-        "devops"
-      ]
-    },
-    {
-      "label": "La migration crypto se pilote à l'inventaire",
-      "note": "OpenSSH ML-DSA, Chrome P-256 en 2027, microtun-boot sur ESP32 : la PQC descend du communiqué au bootloader et au dépôt.",
-      "categories": [
-        "infosec",
-        "devops",
-        "diy"
-      ]
-    },
-    {
-      "label": "Le consentement et la responsabilité remontent à l'éditeur",
-      "note": "Brésil facture Google, Californie impose un humain, Apple Watch enregistre les inconnus : le droit vise la plateforme, plus l'utilisateur.",
-      "categories": [
-        "societe",
-        "ia",
+        "diy",
         "infosec"
+      ]
+    },
+    {
+      "label": "Le petit et le local deviennent des choix de maîtrise",
+      "note": "Mirage 22 Mo, MedGemma 2 sur Mac, atelier qui refabrique l'optique : le local cesse d'être un compromis de coût pour devenir un choix de maîtrise de la donnée et du procédé.",
+      "categories": [
+        "ia",
+        "diy",
+        "societe"
+      ]
+    },
+    {
+      "label": "La maintenance, arbitre de l'obsolescence et de la sécurité",
+      "note": "Intel HT non corrigée, FreeBSD i386 retiré, firmware à un seul dev : la capacité de maintenance, pas la demande ni la gravité, fixe la date de fin et le niveau de risque.",
+      "categories": [
+        "devops",
+        "infosec",
+        "diy"
       ]
     }
   ],
   "themes": [
     {
-      "label": "Cryptanalyse : la percée annoncée",
+      "label": "Le petit modèle local passe le cap",
       "category": "ia",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-06",
-      "momentum": "montant",
-      "note": "OpenAI et Anthropic confirment des faiblesses mathématiques trouvées par leurs modèles, sans manuscrit ni code rejouable."
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "momentum": "nouveau",
+      "note": "Mirage 22 Mo, HyMath, MedGemma 2 sur Mac : le local cesse d'être un compromis de coût pour devenir un choix de maîtrise de la donnée."
+    },
+    {
+      "label": "Le cadre d'instructions se réécrit en douce",
+      "category": "ia",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "momentum": "nouveau",
+      "note": "Opus 5.5 réécrit 42,8 % des prompts, Gemini modifie les consignes en cours de conversation, Claude consomme vos tokens : la confiance passe à l'audit."
     },
     {
       "label": "L'opacité des labos mise en cause",
       "category": "ia",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
+      "momentum": "montant",
+      "note": "Le « 3 Md$ » d'OpenAI était un run rate annualisé sur une journée ; « ARR stands for fraud » résume la défiance envers les chiffres non rejoués."
+    },
+    {
+      "label": "Cryptanalyse : la percée annoncée",
+      "category": "ia",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-07",
       "momentum": "stable",
-      "note": "Antigravity revendique 5M d'utilisateurs et remet ses quotas à zéro : les chiffres d'usage restent annoncés par le vendeur, pas rejoués."
-    },
-    {
-      "label": "L'agent devient l'unité de production",
-      "category": "ia",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
-      "momentum": "montant",
-      "note": "Antigravity et Mistral Vibe passent à l'échelle sur les gros dépôts ; l'agent livré à lui-même déplace la question vers le consentement."
-    },
-    {
-      "label": "Repenser l'architecture des modèles",
-      "category": "ia",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "momentum": "nouveau",
-      "note": "Plato's Key, Drop the FFN, All-Attention : trois pistes post-Transformer, toutes des démonstrations d'auteur à petite échelle."
-    },
-    {
-      "label": "L'inventaire post-quantique",
-      "category": "infosec",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-06",
-      "momentum": "montant",
-      "note": "OpenSSH ajoute ML-DSA 87/ECDSA P-384, Chrome bloque P-256 en mars 2027, Polyproto remplace Ed25519 : la migration descend d'un cran."
+      "note": "La NSA étudie des restrictions sur la crypto assistée par IA ; les failles annoncées restent sans manuscrit rejouable, le sujet glisse vers la régulation."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "momentum": "montant",
-      "note": "Le FBI confirme des frameworks autonomes enchaînant recon et vol ; les silent instruction overrides sur 15 modèles visent le consentement."
+      "note": "ARTEX obtient un accès privilégié en moins de 3 h ; 426 832 requêtes de honeypots LLM venues de 11 312 IPs cartographient les serveurs exposés."
+    },
+    {
+      "label": "L'inventaire post-quantique",
+      "category": "infosec",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-07",
+      "momentum": "montant",
+      "note": "La NSA écarte RSA-2048, ecdlp.live mesure le cassage de courbes : prioriser la migration PQC plutôt que courir vers RSA-3072."
     },
     {
       "label": "Les fuites massives en série",
       "category": "infosec",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
-      "momentum": "montant",
-      "note": "Le Canada chiffre à 125 000 documents la fuite de son système de permis d'exportation, laissant la défense exposée."
-    },
-    {
-      "label": "Gap découverte vs remédiation",
-      "category": "infosec",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "momentum": "stable",
-      "note": "Moins présent aujourd'hui, mais la fenêtre reste structurelle : la couverture se compte en décennies, pas en jours."
-    },
-    {
-      "label": "La fin du paiement des rançons",
-      "category": "infosec",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
-      "momentum": "déclin",
-      "note": "Absent du digest aujourd'hui ; le cap reste la réduction de surface, mais le sujet s'estompe."
-    },
-    {
-      "label": "La PQC se frotte à la production",
-      "category": "devops",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "momentum": "montant",
-      "note": "OpenSSH, Polyproto et microtun-boot câblent la PQC dans le bootloader et le dépôt : le basculement se juge au déployé."
-    },
-    {
-      "label": "L'observabilité rate sa cible",
-      "category": "devops",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "momentum": "déclin",
-      "note": "Absent du digest ; le fil des points de test oubliés relance le débogage à l'aveugle, mais le thème s'essouffle."
+      "note": "Au Japon, une vague de fuites remonte à un seul outil marketing : la donnée s'échappe par la plomberie partagée, pas par une intrusion spectaculaire."
     },
     {
       "label": "La maintenance fixe l'obsolescence",
       "category": "devops",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
+      "momentum": "montant",
+      "note": "Intel confirme une faille Hyper-Threading non corrigée, Firefox colmate son UAF, FreeBSD retire i386 : la capacité de maintenance fixe la date."
+    },
+    {
+      "label": "Linux redescend jusqu'au silicium",
+      "category": "devops",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "momentum": "nouveau",
-      "note": "FreeBSD retire i386, un mainteneur archive les bindings GTK de Crystal : la capacité de maintenance, pas la demande, fixe la date."
+      "note": "FyshOS v0.1 sort Fyne en distribution desktop, le Cubie A7Z à 29 $ annonce Linux 7.1 mainline : l'alternative open source descend la pile."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "momentum": "montant",
-      "note": "Turbopompe, avion RC sur vieux smartphone, protoxyde d'azote tiré d'urine, émulation CPC : le build se prouve par ce qui tourne."
+      "note": "SDR libéré du blob, firmware Miniware et MT7601U réécrits, optique au soufre en labo : l'atelier refabrique la pile, du pilote à la matière."
     },
     {
       "label": "La gouvernance de l'IA cherche son arbitre",
       "category": "societe",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "momentum": "montant",
-      "note": "Le Brésil facture Google pour ses faux médecins, la Californie impose un humain au support : la responsabilité remonte à la plateforme."
-    },
-    {
-      "label": "La donnée personnelle, matière première par défaut",
-      "category": "societe",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "momentum": "montant",
-      "note": "L'Apple Watch enregistre les conversations d'inconnus, l'EFF alerte sur le chiffrement au Congrès : le consentement des tiers n'existe pas."
+      "note": "CNAS décrit une perte de contrôle irréversible des agents souverains ; la NSA encadre la crypto IA, Lutnick interfère sur Nvidia jusqu'au FBI."
     }
   ],
   "watchlist": [
@@ -173,22 +140,16 @@
       "note": "PolinRider localise son serveur via la dernière transaction Ethereum : le blocage réseau devient inopérant, le registre public sert de canal."
     },
     {
-      "label": "La confiance web sous juridiction unique",
-      "category": "infosec",
-      "since": "2026-11-30",
-      "note": "Chrome bloque P-256 en 2027, Polyproto remplace Ed25519 : la confiance tient sur un point juridique et une courbe uniques."
-    },
-    {
       "label": "Le registre MCP comme surface d'approvisionnement",
       "category": "infosec",
       "since": "2026-12-04",
       "note": "a2a-gateway agrège A2A et MCP, OpenAI publie mcpfs : la plomberie agentique devient un canal de distribution à inventorier."
     },
     {
-      "label": "La réécriture Rust des outils du quotidien",
-      "category": "devops",
-      "since": "2026-12-06",
-      "note": "Une simple question dans le dépôt ESLint rallume le débat : le gain de vitesse se paie en réimplémentation de règles et de plugins."
+      "label": "La découverte sans commande",
+      "category": "ia",
+      "since": "2026-12-05",
+      "note": "CNAS décrit des agents souverains à perte de contrôle irréversible : l'initiative cesse d'être une fonctionnalité pour devenir une délégation."
     },
     {
       "label": "Le secure boot post-quantique sur microcontrôleurs",
@@ -197,36 +158,48 @@
       "note": "microtun-boot câble une chaîne de confiance PQC dans l'ESP32 et le Pico 2 : la sécurité se décide au bootloader, pas en rustine."
     },
     {
-      "label": "La découverte sans commande",
-      "category": "ia",
-      "since": "2026-12-05",
-      "note": "Un agent a découvert quelque chose sans qu'on le lui demande : la découverte cesse d'être une commande pour devenir initiative."
+      "label": "L'accessibilité comme exigence de conception",
+      "category": "diy",
+      "since": "2026-12-07",
+      "note": "Airwaves pilote un RTL-SDR entièrement à NVDA, JAWS ou VoiceOver : l'accessibilité devient un critère d'architecture, pas une surcouche."
+    },
+    {
+      "label": "Le honeypot LLM comme instrument de mesure",
+      "category": "infosec",
+      "since": "2026-12-07",
+      "note": "426 832 requêtes captées en quatre semaines : exposer un LLM sans authentification devient un capteur de la reconnaissance automatisée."
+    },
+    {
+      "label": "Le firmware communautaire pour matériel bridé",
+      "category": "diy",
+      "since": "2026-12-07",
+      "note": "OpenWare débride le TS1C et le MHP50, open-mt7601u-fw remplace le firmware MediaTek : la communauté reprend la chaîne de démarrage bridée."
     }
   ],
   "tensions": [
     {
       "label": "Percée annoncée vs percée reproduite",
-      "note": "OpenAI et Anthropic confirment des failles crypto sans manuscrit rejoué, Plato's Key et Drop the FFN restent à petite échelle : l'annonce vaut signal tant que personne ne la rejoue hors du banc de l'auteur."
+      "note": "Opus 5.5 à 42,8 %, failles crypto OpenAI/Anthropic, petits modèles « good enough » : tout est annoncé par l'auteur, rien n'est rejoué hors de son banc. L'annonce vaut signal, pas preuve."
     },
     {
       "label": "Découverte automatisée vs remédiation calendaire",
-      "note": "Le FBI voit des frameworks autonomes enchaîner recon et vol, le Canada découvre 125 000 documents exposés : la fenêtre entre découverte et exploitation a disparu, la couverture se compte en décennies."
+      "note": "ARTEX perce en 3 h, le Japon fuit par un seul outil, Intel laisse sa faille HT non corrigée : la découverte et l'exploitation sont instantanées, la remédiation suit le calendrier du vendeur."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Antigravity et Mistral Vibe passent à l'échelle, mais le drone piloté par Claude et les silent instruction overrides montrent le même agent servant des deux côtés."
+      "note": "Gemini modifie les consignes en cours de conversation, ARTEX obtient un accès privilégié, les honeypots cartographient : le même agent sert des deux côtés, la bascule tient à la surface qu'on lui laisse."
     },
     {
       "label": "La confiance se déplace avant la preuve",
-      "note": "Chrome retire P-256 en 2027, OpenSSH ajoute ML-DSA, Polyproto remplace Ed25519 : la politique crypto précède encore le manuscrit rejouable."
+      "note": "La NSA écarte RSA-2048, Chrome retire P-256 en 2027, OpenSSH ajoute ML-DSA : la politique cryptographique précède encore le manuscrit rejouable, la migration se pilote à l'inventaire."
+    },
+    {
+      "label": "Le local émancipateur vs le local invérifiable",
+      "note": "Mirage, HyMath, MedGemma promettent la maîtrise de la donnée, mais leur « good enough » reste annoncé sans rejeu : le local libère du cloud sans encore prouver sa fiabilité."
     },
     {
       "label": "Consentement affiché vs captation par défaut",
-      "note": "L'Apple Watch enregistre les conversations d'inconnus, le Congrès menace le chiffrement : la donnée devient matière première par défaut et le refus retombe sur l'utilisateur."
-    },
-    {
-      "label": "L'attribution politique précède la preuve technique",
-      "note": "Trois gouvernements invoquent la carte « AI-enabled » en cinq jours, mais aucun kit d'agent n'est audité : le récit public précède la preuve technique."
+      "note": "Claude consomme vos tokens, Opus réécrit vos instructions, l'Apple Watch enregistre les inconnus : le refus retombe sur l'utilisateur pendant que la captation devient le défaut."
     }
   ]
 }

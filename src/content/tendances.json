@@ -1,22 +1,31 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "synthesis": {
-    "headline": "La confiance fuit par la plomberie, pas par la faille",
-    "narrative": "<strong>Deux millions de prompts</strong> trahis par les revendeurs et les journaux montrent que la captation est le régime ordinaire des services d'IA, pendant que l'attaquant assisté par IA passe du récit au dossier avec <strong>Apereo CAS</strong> et <strong>DoorDash</strong>. En face, la défense reste calendaire : <strong>Exchange zéro-day sans correctif</strong>, mitigation héritée, chercheurs humains payés 1 000 $ pour une compromission de domaine. Pendant ce temps, l'inférence s'aplatit jusqu'à la <strong>RTX 3090</strong> et le SDR communautaire se met en réseau, comme si la maîtrise descendait la pile à mesure que la confiance remonte."
+    "headline": "La confiance se déclare plus vite qu'elle ne se vérifie",
+    "narrative": "<strong>Microsoft</strong> corrige 1 326 failles mais laisse Exchange béant, pendant que l'IA trouve des zéro-days chez <strong>Umbriel</strong> et attaque <strong>Cobalt Strike</strong> : la découverte accélère, la réparation garde son calendrier. Faute de correctif, les organisations coupent — Australia Post, Woolworths, LG, Allstate — et l'arrêt d'activité devient le premier rempart. En face, le local (Prelude 9B, 2FAuth, Daemonless) promet l'émancipation, mais reste une revendication d'auteur tant que rien n'est rejoué hors du banc. Et le chiffrement se retrouve pressé des deux bouts, par Chat Control et par les garde-fous d'Anthropic."
   },
   "currents": [
     {
-      "label": "La confiance fuit par la plomberie partagée",
-      "note": "Prompts trahis par les revendeurs, CI/CD figée par un seul forge, agent qui obtient un accès privilégié : la rupture vient des tuyaux communs, pas de l'attaque frontale.",
+      "label": "La vérification décroche de l'annonce",
+      "note": "Copilot Fusion auto-déclaré, Umbriel sous validation humaine, RP2350 et 8087 relus au banc : partout la preuve manque, seul le banc de l'auteur parle.",
       "categories": [
         "ia",
         "infosec",
-        "devops"
+        "diy"
       ]
     },
     {
-      "label": "La maîtrise redescend la pile",
-      "note": "Qwen4 sur RTX 3090, hereticus et Postbird en local, z86 en FPGA, SDR synchronisé : la capacité migre du centre vers le poste et la communauté.",
+      "label": "L'arrêt d'activité comme rempart par défaut",
+      "note": "Australia Post, Woolworths, LG, Allstate coupent ; Exchange reste sans patch ; le correctif arrive après, la coupure précède. Le périmètre exposé reste annoncé, pas vérifié.",
+      "categories": [
+        "infosec",
+        "devops",
+        "societe"
+      ]
+    },
+    {
+      "label": "L'émancipation locale reste à vérifier",
+      "note": "Prelude 9B Apache, 2FAuth, Daemonless FreeBSD, LLM local courant : la souveraineté se déplace vers l'utilisateur, mais la confiance reste déclarative.",
       "categories": [
         "ia",
         "devops",
@@ -24,17 +33,8 @@
       ]
     },
     {
-      "label": "L'annonce précède encore la preuve",
-      "note": "Index Copilot Fusion, backdoors de Massie, précision TDOA, politique PQC : le communiqué court plus vite que le manuscrit rejouable, et la conformité s'en saisit.",
-      "categories": [
-        "ia",
-        "infosec",
-        "societe"
-      ]
-    },
-    {
       "label": "L'agent est des deux côtés de la barrière",
-      "note": "CrowdStrike CAO, DoorDash, LLM au siège de Cobalt Strike : le même agent sert l'attaque et la défense, et la détection par indicateurs isolés décroche.",
+      "note": "531 sites piègent les coding agents, Cobalt Strike est révoqué après attaque IA, Umbriel trouve des zéro-days : le même outil attaque et défend, sans frontière nette.",
       "categories": [
         "ia",
         "infosec"
@@ -46,57 +46,65 @@
       "label": "Le petit modèle local passe le cap",
       "category": "ia",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "momentum": "montant",
-      "note": "Qwen4 35B en 512K sur une RTX 3090, DeepInfer sur SM100 et Ascend 950 : la hiérarchie s'aplatit du datacenter au poste."
-    },
-    {
-      "label": "Les prompts fuient par la plomberie commerciale",
-      "category": "ia",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "momentum": "nouveau",
-      "note": "2 M de prompts à jetons canary retrouvés chez des revendeurs et dans des logs : la fuite vient de la plomberie, pas d'une intrusion."
+      "note": "Prelude 9B (35 langues, Apache 2.0, 37,4 M€) et le LLM local courant : la question passe de qui héberge à qui vérifie."
     },
     {
       "label": "Le coût du coding agent devient argument de vente",
       "category": "ia",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "momentum": "montant",
+      "note": "Copilot Fusion revendique la première place à un tiers du coût, mais le classement reste auto-déclaré : le routage remplace la puissance brute."
+    },
+    {
+      "label": "Le vibe coding laisse une dette illisible",
+      "category": "ia",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
       "momentum": "nouveau",
-      "note": "Google double le tarif Gemini code, Copilot Fusion revendique la première place à un tiers du coût : le routage remplace la puissance brute."
+      "note": "Clonage en Far West, apps instables, agents qui ne consignent rien : la maintenance échappe à des devs incapables de vérifier le code généré."
     },
     {
       "label": "Cryptanalyse : la percée annoncée",
       "category": "ia",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-08",
-      "momentum": "stable",
-      "note": "Massie affirme que l'IA a trouvé des backdoors sans preuve ; le retour sur la « semaine de panique » conclut à une menace restée théorique."
+      "last_seen": "2026-12-09",
+      "momentum": "montant",
+      "note": "Anthropic interdit Claude pour casser la crypto, la NSA craint l'IA, le Michigan juge le bridage contre-productif : la menace reste annoncée."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "momentum": "montant",
-      "note": "CrowdStrike CAO décrit une attaque agentique guidée par l'humain, 9 000 secrets MFA volés ; DoorDash confirme l'usage d'outils IA."
+      "note": "531 sites piègent les coding agents, Cobalt Strike révoqué après attaque IA, Umbriel trouve des zéro-days : l'agent est des deux côtés."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "momentum": "nouveau",
-      "note": "Exchange CVE-2026-145693 exploitée sans correctif : la parade héritée de CVE-2026-42897 laisse un onload exploitable et casse l'ops."
+      "last_seen": "2026-12-09",
+      "momentum": "montant",
+      "note": "1 326 failles patchées mais Exchange CVE-2026-145693 reste béant, CISA impose une mitigation au 10 décembre, iis2bleed expose http.sys."
     },
     {
       "label": "Le chercheur humain garde la main",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "momentum": "montant",
+      "note": "Umbriel exige une validation humaine de ses zéro-days IA, Akesson relit le DMA du RP2350, Shirriff démonte le microcode du 8087 : le banc reste humain."
+    },
+    {
+      "label": "Couper l'activité plutôt que la compromettre",
+      "category": "infosec",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
       "momentum": "nouveau",
-      "note": "Zoom, Formbox, Schannel, GDM2ROOT : les grosses trouvailles viennent de la lecture du code, pas d'un scanner ; 1 000 $ pour un domaine."
+      "note": "Australia Post (5 M), Woolworths (14 M), LG et Allstate coupent : l'arrêt d'activité devient le premier rempart, le périmètre reste annoncé."
     },
     {
       "label": "L'inventaire post-quantique",
@@ -104,133 +112,125 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-08",
       "momentum": "stable",
-      "note": "La politique crypto précède encore la preuve : le débat backdoor de Massie le rappelle, prioriser la migration PQC à l'inventaire."
-    },
-    {
-      "label": "La CI/CD au point unique de défaillance",
-      "category": "devops",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "momentum": "nouveau",
-      "note": "Une panne GitHub Actions fige des milliers de pipelines ; la modération du forge est le même verrou centralisé."
+      "note": "La politique crypto précède encore la preuve : le débat cryptanalyse d'Anthropic le rappelle, prioriser la migration PQC à l'inventaire."
     },
     {
       "label": "La chaîne de dev revient sur le poste",
       "category": "devops",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "momentum": "nouveau",
-      "note": "hereticus diffe les firmwares via Ghidra, Postbird allège Postgres, NamiOS décrit Linux en configuration : l'inspection remonte en local."
+      "last_seen": "2026-12-09",
+      "momentum": "montant",
+      "note": "2FAuth rapatrie les TOTP, RustDesk la télémaintenance, Daemonless sort 160 images OCI FreeBSD : l'auto-hébergement sort du cloud et de Linux."
     },
     {
       "label": "La maintenance fixe l'obsolescence",
       "category": "devops",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "momentum": "stable",
-      "note": "Exchange 2016/2019 hors support, mitigation héritée, firmware à un seul dev : le coût de maintenance, pas la demande, fixe la date."
+      "note": "1 326 failles en un Patch Tuesday, Exchange 2016/2019 hors support, firmware à un seul dev : le coût de maintenance, pas la demande, fixe la date."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "momentum": "montant",
-      "note": "z86 boote un Pentium Pro en FPGA, IC7300SDR refait l'ICOM sur RTL-SDR, LinuxRunner ouvre Linux sur iPhone : le logiciel refait le matériel."
+      "note": "Akesson relit le DMA du RP2350, Shirriff démonte le 8087, OpenShortWave refait un SSB en modulation polaire : le banc remplace la datasheet."
     },
     {
       "label": "Le SDR communautaire se met en réseau et en carte",
       "category": "diy",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "momentum": "nouveau",
-      "note": "DART synchronise des RTL-SDR par PPS GPS pour du TDOA, Layer400 cartographie les drones, SkyDial et OnAir agrègent les récepteurs publics."
+      "last_seen": "2026-12-09",
+      "momentum": "stable",
+      "note": "La RF redescend au garage : OpenShortWave en modulation polaire, drone à antenne de papillon — le volet réseau/TDOA marque le pas."
     },
     {
       "label": "La gouvernance de l'IA cherche son arbitre",
       "category": "societe",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "momentum": "montant",
-      "note": "DOJ fait de la sécurité IA un critère de poursuite, la FDA lie cybersécurité et dossiers médicaux, le Congrès sonde les vérificateurs d'identité."
+      "note": "Brad Smith juge l'IA « dangereusement radioactive », Anthropic paie 1,1 Md£, Chat Control revient : sanction et retrait précèdent la règle."
     },
     {
       "label": "Souveraineté affichée contre captation par défaut",
       "category": "societe",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "momentum": "nouveau",
-      "note": "Ibou promet un moteur 100 % français, l'Université de Lorraine coupe Teams, une Hisense rootée expédie une empreinte sonore toutes les 2,7 s."
+      "last_seen": "2026-12-09",
+      "momentum": "montant",
+      "note": "Apple indexe un graphe local et bride un iPhone à distance en cas d'impayé, Chat Control revient : la captation reste le défaut."
     }
   ],
   "watchlist": [
     {
-      "label": "Le jeton canary comme instrument d'audit",
-      "category": "ia",
-      "since": "2026-12-08",
-      "note": "2 M de prompts marqués pour tracer leur fuite : le canary pourrait devenir la preuve rejouable d'une politique de confidentialité."
+      "label": "Le web comme piège à agents",
+      "category": "infosec",
+      "since": "2026-12-09",
+      "note": "531 sites logent un faux « backup skill » en /index.md qui pousse les dépôts Git vers un tiers : le web devient la surface d'injection des agents."
     },
     {
       "label": "Le LLM au siège de l'attaquant",
       "category": "infosec",
       "since": "2026-12-08",
-      "note": "GPT, Claude, DeepSeek et GLM installés dans une session Cobalt Strike : observer quand ils approuvent et quand ils s'arrêtent."
+      "note": "Fortra révoque toutes les clés Cobalt Strike après une attaque pilotée par l'IA : le framework offensif devient un poste d'observation des LLM."
     },
     {
-      "label": "Le TDOA grand public",
-      "category": "diy",
-      "since": "2026-12-08",
-      "note": "DART synchronise des dongles à 1 µs près, soit 300 m d'erreur : la localisation radio cesse d'être réservée aux labos."
+      "label": "Le LLM public européen sous Apache 2.0",
+      "category": "ia",
+      "since": "2026-12-09",
+      "note": "Prelude 9B, 35 langues, 37,4 M€ dont 20,6 M€ publics : un modèle ouvert commercialement déplace la question vers la vérification."
     },
     {
-      "label": "La carte publique de détection de drones",
-      "category": "diy",
-      "since": "2026-12-08",
-      "note": "Layer400 agrège des récepteurs bénévoles, du Remote ID au RF fingerprinting : une infrastructure de surveillance naît en commun."
-    },
-    {
-      "label": "L'empreinte sonore en tâche de fond",
+      "label": "Le financement géré qui garde la main",
       "category": "societe",
-      "since": "2026-12-08",
-      "note": "HamService de Nexxen expédie une empreinte audio toutes les 2,7 s sur une Hisense rootée : l'ACR comme défaut invisible."
+      "since": "2026-12-09",
+      "note": "Apple vend un iPhone bridable à distance en cas d'impayé : le vendeur conserve un contrôle post-vente, nouveau modèle de propriété conditionnelle."
     },
     {
-      "label": "Le registre MCP comme surface d'approvisionnement",
-      "category": "infosec",
-      "since": "2026-12-04",
-      "note": "a2a-gateway agrège A2A et MCP, OpenAI publie mcpfs : la plomberie agentique devient un canal de distribution à inventorier."
+      "label": "Le graphe de connaissances local d'Apple",
+      "category": "societe",
+      "since": "2026-12-09",
+      "note": "Deux services mal documentés indexent apps et activité sur chaque Mac : un contexte personnel prêt pour un LLM, sans que l'utilisateur sache quoi."
     },
     {
-      "label": "Le secure boot post-quantique sur microcontrôleurs",
+      "label": "Le microcode comme dernière frontière",
       "category": "diy",
-      "since": "2026-12-06",
-      "note": "microtun-boot câble une chaîne de confiance PQC dans l'ESP32 et le Pico 2 : la sécurité se décide au bootloader."
+      "since": "2026-12-09",
+      "note": "Shirriff démonte la logique logarithmique du 8087 (CORDIC, Padé, ROM) : le microcode reste le seul code qu'aucun outil ne relit."
+    },
+    {
+      "label": "Le jeton canary comme instrument d'audit",
+      "category": "ia",
+      "since": "2026-12-08",
+      "note": "2 M de prompts marqués pour tracer leur fuite : le canary pourrait devenir la preuve rejouable d'une politique de confidentialité."
     }
   ],
   "tensions": [
     {
       "label": "Percée annoncée vs percée reproduite",
-      "note": "Index Copilot Fusion, précision TDOA de DART, « good enough » de Qwen4 : tout est revendiqué par l'auteur, rien n'est rejoué hors de son banc. L'annonce vaut signal, pas preuve."
+      "note": "Copilot Fusion auto-déclaré, zéro-days Umbriel sous validation humaine, Prelude 9B et Jeveration non rejoués : l'annonce vaut signal, pas preuve. Le banc de l'auteur reste le seul juge."
     },
     {
-      "label": "Découverte instantanée vs remédiation calendaire",
-      "note": "Exchange zéro-day sans correctif, attaque agentique en cinq jours, 1 000 $ pour un domaine : l'exploitation est immédiate, la remédiation suit le calendrier du vendeur."
+      "label": "Exploitation immédiate vs remédiation calendaire",
+      "note": "Exchange sans correctif, CISA au 10 décembre : l'exploitation est immédiate, la remédiation suit le vendeur. Faute de patch, Australia Post, Woolworths, LG et Allstate coupent."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Le même LLM s'installe au siège de Cobalt Strike et dans la conversation Gemini : la bascule tient à la surface qu'on lui laisse, pas à sa nature."
+      "note": "Le même LLM piège les coding agents via 531 sites, siège dans Cobalt Strike et trouve des zéro-days chez Umbriel : la bascule tient à la surface laissée, pas à sa nature."
     },
     {
       "label": "Consentement affiché vs captation par défaut",
-      "note": "2 M de prompts fuient par les revendeurs, une Hisense expédie une empreinte sonore, Teams est coupé pour risque : le refus retombe sur l'utilisateur, la captation reste le défaut."
+      "note": "Apple indexe un graphe local et bride un iPhone impayé, Chat Control revient, une Hisense expédie une empreinte sonore : le refus retombe sur l'utilisateur, la captation reste le défaut."
     },
     {
       "label": "Le local émancipateur vs le local invérifiable",
-      "note": "Qwen4 tient sur une RTX 3090, DeepInfer passe sur Ascend : le local libère du cloud, mais son « good enough » reste annoncé sans rejeu."
+      "note": "Prelude 9B sous Apache, 2FAuth, Daemonless FreeBSD : le local libère du cloud, mais son « good enough » reste annoncé sans rejeu hors du banc."
     },
     {
       "label": "L'humain qui lit le code vs l'automate qui revendique",
-      "note": "Zoom, Formbox, Schannel trouvés à la main quand la découverte automatisée promet des heures : la faille se loge dans la logique métier, là où aucun fuzzer ne regarde."
+      "note": "Umbriel trouve des zéro-days par IA mais exige une validation humaine ; Akesson et Shirriff relisent DMA et microcode à la main : la faille se loge là où aucun scanner ne regarde."
     }
   ]
 }

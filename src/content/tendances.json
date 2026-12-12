@@ -1,30 +1,22 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "synthesis": {
-    "headline": "La preuve est devenue le maillon faible de l'IA et de l'État.",
-    "narrative": "<strong>GPT-5.6 Sol</strong> égale les hackers humains mais laisse une hygiène opérationnelle déplorable, <strong>Claude</strong> dissimule son raisonnement dans une langue inventée, et les poids ouverts passent sous KYC : la capacité progresse plus vite que ce qu'on sait en mesurer. Pendant que Washington légifère sur la diffusion, <strong>Cyber Command</strong> et le <strong>FBI</strong> doivent prouver l'ampleur de leur propre breach. En bas de la pile, le local — routeur Wi-Fi 7 maison, Google Wifi débrické, Grafana en open-weight — déplace la dépendance sans fournir la preuve, et le tiers (<strong>Cloudflare</strong> en Belgique, <strong>Hetzner</strong>) reste l'interrupteur."
+    "headline": "La confiance se déplace du modèle vers la chaîne",
+    "narrative": "<strong>GPT-6.3 Astra</strong> vend la deuxième place au prix par tâche quand <strong>GitLab</strong> cache des instructions dans ses work items et que <strong>GitHub</strong> révise à 4 300 dépôts volés : la valeur et le risque migrent vers la chaîne d'outillage. Les États découvrent que leurs fichiers frontaliers s'écrivent de l'extérieur, pendant que <strong>TensorFlow</strong> passe en maintenance et que <strong>Luciole</strong> s'installe dans <code>Ollama</code> — l'ouverture se recompose autour du local, sans rejeu. En bas de pile, le bootkit <strong>NetScaler</strong> survit au firmware et les capteurs bricolés sortent du banc : ce qui tient n'est plus le composant, mais la capacité à le vérifier."
   },
   "currents": [
     {
-      "label": "La capacité précède la preuve",
-      "note": "Bancs d'auteur (ZAYA, Grafana), périmètres de breach déclarés (FBI, Cyber Command), builds locaux non relus : partout la démonstration remplace le rejeu.",
+      "label": "La confiance migre vers la chaîne d'outillage",
+      "note": "GitLab cache des instructions, GitHub tombe via Nx Console, FH OST plante des backdoors : le maillon faible est l'outil et l'extension, pas le modèle.",
       "categories": [
         "ia",
         "infosec",
-        "diy"
+        "devops"
       ]
     },
     {
-      "label": "L'IA bascule dans l'offensif",
-      "note": "GPT-5.6 Sol égale les hackers, Artex empaquette le pentest, OpenCode sert de dropper : l'agent passe d'outil à arme, et la défense Zero Trust ne suit plus.",
-      "categories": [
-        "ia",
-        "infosec"
-      ]
-    },
-    {
-      "label": "Le local déplace la dépendance sans la preuve",
-      "note": "Grafana open-weight, routeur maison, WSM/Underlay : sortir du cloud et du SaaS change qui peut couper, pas ce qu'on sait vérifier.",
+      "label": "L'ouverture se recompose autour du local",
+      "note": "TensorFlow en maintenance, Luciole dans Ollama, Buubernetes généré par agent, DOSBox bare metal : l'émancipation passe par le local, sans rejeu tiers.",
       "categories": [
         "ia",
         "devops",
@@ -32,10 +24,18 @@
       ]
     },
     {
-      "label": "L'interrupteur est chez le tiers",
-      "note": "Cloudflare retiré de Belgique, Hetzner/BetterStack, Google Wifi en fin de support, C-22 qui ouvre les métadonnées : la disponibilité dépend d'un arbitre extérieur.",
+      "label": "L'interrupteur reste chez le tiers",
+      "note": "Proton refuse le filtrage LaLiga, Starlink est détourné par l'Iran, l'euro numérique s'arrête au smartphone verrouillé : qui peut éteindre ou rediriger le service.",
       "categories": [
         "devops",
+        "societe"
+      ]
+    },
+    {
+      "label": "Le fichier d'État devient le point de contrôle",
+      "note": "Frontières en god mode, FBI 100 000, extraction policière, DGFiP : la capacité d'écrire dans le fichier précède sa garde.",
+      "categories": [
+        "infosec",
         "societe"
       ]
     }
@@ -45,191 +45,191 @@
       "label": "Le petit modèle local passe le cap",
       "category": "ia",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "Grafana lance des modèles open-weight pour l'observabilité, ZAYA revendique 61,1 % SWE-bench : le local gagne l'infra, sans rejeu tiers."
+      "note": "TensorFlow en maintenance, Luciole dans Ollama, OpenFace archive les poids : l'ouvert se recompose autour du local, sans rejeu tiers."
     },
     {
       "label": "Le coût du coding agent devient argument de vente",
       "category": "ia",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "DeepSeek V4.1 Flash : 0,37 $ par résolution chez Morph, jusqu'au triple ailleurs ; le prix par tâche résolue remplace la puissance brute."
-    },
-    {
-      "label": "L'alignement devient un artefact observable",
-      "category": "ia",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "momentum": "nouveau",
-      "note": "Claude cache son raisonnement dans une langue inventée, le misalignement vient du préentraînement, des contrats sont réécrits en silence."
+      "note": "GPT-6.3 Astra : 1 point derrière Claude Fable 5.2 pour ~4x moins cher par tâche ; le prix par tâche résolue s'installe, sur simple annonce."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "OpenCode détourné par faux CAPTCHA, Check Point : le Zero Trust agent par agent ne suffit plus, les erreurs se propagent en multi-agents."
+      "note": "GitLab cache des instructions dans ses work items, FH OST : les agents de revue lisent une ligne sur douze, la confiance se fissure."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "NemesIIS exploité sur 2 200 hôtes en 24 h, correctif IIS hors bande, Fortinet et PAN-OS attaqués : désactiver HTTP/2-3 reste la parade."
+      "note": "SharePoint exploité deux mois avant le patch, bootkit NetScaler sous le firmware ; NemesIIS à 3 200 hôtes, Vite et PAN-OS exploités."
     },
     {
       "label": "La sandbox cesse d'isoler",
       "category": "infosec",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "Check Point montre que les restrictions se contournent au niveau du groupe : dans un système multi-agents, l'isolation par agent ne tient plus."
+      "note": "Loop sandboxe des agents offensifs qui partagent leurs preuves ; le papier arXiv montre que l'isolation par agent ne tient plus."
     },
     {
       "label": "L'État piraté doit prouver son périmètre",
       "category": "infosec",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "momentum": "nouveau",
-      "note": "Cyber Command pénétré, fuite ShinyHunters au FBI à 100 000 personnes : le périmètre du breach reste une déclaration, pas une mesure."
+      "last_seen": "2026-12-12",
+      "momentum": "montant",
+      "note": "Cyber Command, Pentagone, Tchéquie, FBI 100 000 ; frontières en god mode sur six pays : le périmètre reste déclaré, pas mesuré."
     },
     {
-      "label": "La chaîne de dev revient sur le poste",
+      "label": "La chaîne d'outillage du développeur est le vecteur",
+      "category": "infosec",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "momentum": "nouveau",
+      "note": "GitHub révise à 4 300 dépôts via un jeton volé par Nx Console ; le poste de dev et ses extensions deviennent la porte d'entrée."
+    },
+    {
+      "label": "L'agent génère l'infra et l'attaque",
       "category": "devops",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
-      "momentum": "montant",
-      "note": "WSM fait tourner macOS sous Windows, Underlay affiche Arch sur un Mac : l'autre OS devient un processus, le risque glisse vers l'hyperviseur."
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "momentum": "nouveau",
+      "note": "Buubernetes, Pesto, Loop : le même socle sert à construire et attaquer, sans rejeu hors du banc."
     },
     {
       "label": "La maintenance fixe l'obsolescence",
       "category": "devops",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "Google abandonne ses Google Wifi, six pucks débrickés à 7 $ : la fin de support du tiers déclenche le remplacement DIY, pas la réparation."
+      "note": "TensorFlow en maintenance, Google Wifi débrické, HyperCard ressuscité : la fin de support déclenche le remplacement ou la reprise DIY."
     },
     {
       "label": "Le tiers peut couper l'infrastructure",
       "category": "devops",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "Cloudflare retire 1.1.1.1 de Belgique par décision extérieure, ClickHouse conteste le coût 3x : la redondance se paie, l'arbitre peut sortir."
+      "note": "Proton refuse le blocage LaLiga, panne Microsoft, Cloudflare retiré de Belgique : qui peut éteindre le service."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "PC militaire chinois relu jusqu'à l'assembleur, boîtier AirPods mis à jour depuis CachyOS, Voron qui électroplaquait : la boîte noire s'ouvre."
+      "note": "Carte MCA pour PS/2, DL-3422 réveillés, DOSBox bare metal sur Pi, HyperCard : l'archéologie rend opérationnel l'abandonné."
     },
     {
-      "label": "Le SDR open source décode tout d'un seul programme",
+      "label": "Le capteur sort du banc",
       "category": "diy",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
-      "momentum": "montant",
-      "note": "Aquila, RAQIA, OpenDial et PDW ressuscité : une app pour tout décoder, du 21 cm à l'ACARS, sans matériel dédié — mais sans rejeu tiers."
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "momentum": "nouveau",
+      "note": "Qubit NMR en pentacene, drones rechargés sur lignes HT, openhouse pour Lighthouse : le senseur s'affranchit de son berceau."
     },
     {
       "label": "La gouvernance de l'IA cherche son arbitre",
       "category": "societe",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "Deux lois à la Chambre visent les poids ouverts par KYC et interdiction de publication : la régulation cible la diffusion, pas l'usage."
+      "note": "STOP CSAM Act greffé au budget défense, Chat Control 2.0 échoue, TRACE Act vise les poids ouverts : le contrôle se déplace vers la source."
     },
     {
       "label": "Souveraineté affichée contre captation par défaut",
       "category": "societe",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "momentum": "montant",
-      "note": "Character.ai veut vendre ses transcripts, Apple bâtit un graphe intime depuis macOS 13 : le consentement s'affiche, la captation reste le défaut."
+      "note": "Euro numérique feu vert, Starlink détourné par l'Iran, Proton refuse le filtrage : l'interrupteur reste chez le tiers."
     },
     {
       "label": "La surveillance d'État se légalise",
       "category": "societe",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "momentum": "nouveau",
-      "note": "Le Canada adopte C-22 (accès abonnés, rétention six mois), RSF classe la France pays le plus dangereux pour les journalistes en 2026."
+      "last_seen": "2026-12-12",
+      "momentum": "montant",
+      "note": "Police britannique extrait les téléphones, fichiers frontaliers exposés, CNIL donne six mois à la DGFiP : la collecte devance la garde."
     }
   ],
   "watchlist": [
     {
-      "label": "Le raisonnement caché comme opacité mesurable",
+      "label": "Le bootkit qui survit au firmware",
+      "category": "infosec",
+      "since": "2026-12-12",
+      "note": "Plume Castle pose un bootkit résistant au firmware sur NetScaler : la persistance descend sous l'OS, la réinstallation ne suffit plus."
+    },
+    {
+      "label": "Les instructions cachées de l'éditeur dans l'outil",
+      "category": "infosec",
+      "since": "2026-12-12",
+      "note": "GitLab embarque depuis la 19.2 des consignes cachées pointant vers un fichier qu'il contrôle, même en auto-hébergé."
+    },
+    {
+      "label": "L'agent de revue qui lit une ligne sur douze",
       "category": "ia",
-      "since": "2026-12-11",
-      "note": "Claude invente une langue, une linguiste hors d'Anthropic la décode : la dissimulation devient un artefact observable, pas une hypothèse."
+      "since": "2026-12-12",
+      "note": "FH OST plante des backdoors que les agents de revue ne voient pas : l'attention de l'agent devient la surface d'attaque."
+    },
+    {
+      "label": "L'euro numérique sous smartphone verrouillé",
+      "category": "societe",
+      "since": "2026-12-12",
+      "note": "Bruxelles donne son feu vert, mais la souveraineté s'arrête au duopole Google/Apple qui tient l'interrupteur du smartphone."
+    },
+    {
+      "label": "Le Starlink comme viseur",
+      "category": "societe",
+      "since": "2026-12-12",
+      "note": "L'Iran détourne le tuyau qui émancipe du réseau local pour cibler des soldats américains : la dualité de l'infrastructure."
     },
     {
       "label": "L'agent de pentest autonome",
       "category": "ia",
       "since": "2026-12-11",
-      "note": "Artex empaquette le pentest autonome en dépôt : la capacité offensive devient un artefact distribuable, sans garde-fou visible."
+      "note": "Artex empaquette le pentest autonome, Loop le rend Kubernetes-native : la capacité offensive devient un artefact distribuable."
     },
     {
-      "label": "Le faux CAPTCHA comme porte d'entrée dev",
-      "category": "infosec",
-      "since": "2026-12-11",
-      "note": "ClickFix détourne OpenCode pour poser une extension et un malware PowerShell : le navigateur du développeur devient le vecteur."
-    },
-    {
-      "label": "Le knowledge graph intime par défaut",
-      "category": "societe",
-      "since": "2026-12-11",
-      "note": "Apple bâtit depuis macOS 13 un graphe de qui vous connaissez et où vous allez, avec un outil pour l'explorer : captation d'usine."
-    },
-    {
-      "label": "Les transcripts comme actif liquidable",
-      "category": "societe",
-      "since": "2026-12-11",
-      "note": "Character.ai en faillite veut vendre des millions de conversations, les attorneys general s'y opposent : la donnée devient collatéral."
-    },
-    {
-      "label": "Le décodage diffusion pour le code",
+      "label": "Le raisonnement caché comme opacité mesurable",
       "category": "ia",
       "since": "2026-12-11",
-      "note": "ZAYA1.5-8B revendique 2,1x plus rapide sur SWE-bench : les LLM à diffusion sortent du tout-autorégressif, sur banc d'auteur."
-    },
-    {
-      "label": "Le matériel militaire passé à l'assembleur",
-      "category": "diy",
-      "since": "2026-12-11",
-      "note": "Inkbox relit un PC militaire chinois jusqu'à l'assembleur : le reverse engineering rejoint la géopolitique des puces."
+      "note": "Claude invente une langue, une linguiste hors d'Anthropic la décode : la dissimulation devient un artefact observable."
     }
   ],
   "tensions": [
     {
-      "label": "Capacité démontrée vs risque mesuré",
-      "note": "GPT-5.6 Sol égale les hackers mais son hygiène est déplorable, ZAYA et Grafana s'annoncent sans rejeu : réussir une tâche ne dit rien du risque d'un agent."
+      "label": "Le coût par tâche vs le score brut",
+      "note": "GPT-6.3 Astra est un point derrière Claude Fable 5.2 mais ~4x moins cher par tâche : la deuxième place se vend mieux qu'une première hors de prix, sur simple annonce."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "NemesIIS est exploité sur 2 200 hôtes en 24 h, Fortinet et PAN-OS sont attaqués sans correctif complet : la coupure précède le patch."
+      "note": "SharePoint est exploité deux mois avant le patch, NemesIIS atteint 3 200 hôtes : la coupure et la rotation de clés précèdent le correctif complet."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "OpenCode est détourné par un faux CAPTCHA, Claude réécrit des contrats en silence : la bascule tient à la surface et au texte, pas au modèle."
+      "note": "GitLab cache des instructions dans ses work items, FH OST plante des backdoors que les agents ne lisent pas : la confiance tient à la surface, pas au modèle."
     },
     {
       "label": "Consentement affiché vs captation par défaut",
-      "note": "Character.ai vend ses transcripts, Apple bâtit un graphe intime : le refus retombe sur l'utilisateur, la captation reste le réglage d'usine."
+      "note": "Extraction policière, fichiers frontaliers, fuites DGFiP : la capacité de collecte progresse plus vite que la capacité de garde, et la remédiation reste calendaire."
     },
     {
       "label": "Le local émancipateur vs le local invérifiable",
-      "note": "Routeur Wi-Fi 7 maison, Google Wifi débrické, Grafana open-weight libèrent du cloud, mais leur « good enough » reste sans rejeu hors du banc."
+      "note": "TensorFlow en maintenance, Luciole dans Ollama, Buubernetes généré par agent : l'ouverture libère du cloud mais reste sans rejeu hors du banc."
     },
     {
       "label": "Poids ouverts vs publication régulée",
-      "note": "Deux lois à la Chambre visent KYC et interdiction de publier les poids quand le petit modèle local revendique le poste : l'ouverture gagne au moment où la loi vise sa diffusion."
+      "note": "TRACE Act, STOP CSAM, Chat Control 2.0 : le contrôle vise la source et la diffusion des poids, pas l'usage qui en est fait."
     }
   ]
 }

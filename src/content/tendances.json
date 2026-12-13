@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "synthesis": {
-    "headline": "La confiance se déplace du modèle vers la chaîne",
-    "narrative": "<strong>GPT-6.3 Astra</strong> vend la deuxième place au prix par tâche quand <strong>GitLab</strong> cache des instructions dans ses work items et que <strong>GitHub</strong> révise à 4 300 dépôts volés : la valeur et le risque migrent vers la chaîne d'outillage. Les États découvrent que leurs fichiers frontaliers s'écrivent de l'extérieur, pendant que <strong>TensorFlow</strong> passe en maintenance et que <strong>Luciole</strong> s'installe dans <code>Ollama</code> — l'ouverture se recompose autour du local, sans rejeu. En bas de pile, le bootkit <strong>NetScaler</strong> survit au firmware et les capteurs bricolés sortent du banc : ce qui tient n'est plus le composant, mais la capacité à le vérifier."
+    "headline": "Ce qui ne se rejoue pas ne compte plus",
+    "narrative": "<strong>OpenAI</strong> revendique deux preuves le même week-end, mais seule celle qui passe <code>Lean</code> est rejouable, et l'IA qui « perce » UVB-76 reste une annonce non reproduite. Le même critère remonte côté sécurité et infra : <strong>Ledger</strong> fait déménager les fonds avant le correctif complet, <strong>ARTEX</strong> chasse les clés qui survivent au patch, et <strong>Linux 7.3</strong> comme <strong>MLPerf Storage</strong> déplacent le réglage vers un périmètre explicite. Pendant ce temps, la donnée retrouve un support rare et coûteux, du microfilm <strong>Kodak</strong> aux disques <strong>Seagate</strong> vendus d'avance, tandis que les communs numériques cherchent un modèle de survie."
   },
   "currents": [
     {
-      "label": "La confiance migre vers la chaîne d'outillage",
-      "note": "GitLab cache des instructions, GitHub tombe via Nx Console, FH OST plante des backdoors : le maillon faible est l'outil et l'extension, pas le modèle.",
+      "label": "Le rejeu hors du banc devient l'étalon",
+      "note": "Preuve Lean contre preprint, UVB-76 non reproduit, ARTEX et Loop annoncés, MLPerf Storage : la même exigence de reproduction traverse modèles, exploits et infra.",
       "categories": [
         "ia",
         "infosec",
@@ -15,165 +15,161 @@
       ]
     },
     {
-      "label": "L'ouverture se recompose autour du local",
-      "note": "TensorFlow en maintenance, Luciole dans Ollama, Buubernetes généré par agent, DOSBox bare metal : l'émancipation passe par le local, sans rejeu tiers.",
+      "label": "Le périmètre explicite remplace le réglage global",
+      "note": "Linux 7.3 délègue l'ordonnancement, Btrfs scinde l'I/O, le périmètre d'État reste déclaré, l'objet cède par son bus : on confie un périmètre plutôt qu'un réglage.",
       "categories": [
-        "ia",
         "devops",
+        "infosec",
         "diy"
       ]
     },
     {
-      "label": "L'interrupteur reste chez le tiers",
-      "note": "Proton refuse le filtrage LaLiga, Starlink est détourné par l'Iran, l'euro numérique s'arrête au smartphone verrouillé : qui peut éteindre ou rediriger le service.",
+      "label": "La capacité offensive devient un artefact distribuable",
+      "note": "ARTEX empaqueté en pentest autonome, ShadowWraith compile en mémoire, Loop sandboxe des agents offensifs : l'attaque se distribue comme un logiciel.",
       "categories": [
-        "devops",
-        "societe"
+        "ia",
+        "infosec",
+        "devops"
       ]
     },
     {
-      "label": "Le fichier d'État devient le point de contrôle",
-      "note": "Frontières en god mode, FBI 100 000, extraction policière, DGFiP : la capacité d'écrire dans le fichier précède sa garde.",
+      "label": "Le support physique redevient un point de contrôle",
+      "note": "Microfilm Kodak, disques Seagate vendus d'avance, firmware Bosch extrait par EMFI : qui peut graver, acheter ou lire la copie reprend la main.",
       "categories": [
-        "infosec",
-        "societe"
+        "societe",
+        "diy",
+        "infosec"
       ]
     }
   ],
   "themes": [
     {
-      "label": "Le petit modèle local passe le cap",
+      "label": "La validation formelle devient l'arbitre",
       "category": "ia",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "TensorFlow en maintenance, Luciole dans Ollama, OpenFace archive les poids : l'ouvert se recompose autour du local, sans rejeu tiers."
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "momentum": "nouveau",
+      "note": "Schanuel en preprint PDF contre Riemann étendue validée par Lean : le même week-end sépare la revendication de la preuve rejouée."
     },
     {
       "label": "Le coût du coding agent devient argument de vente",
       "category": "ia",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "momentum": "montant",
-      "note": "GPT-6.3 Astra : 1 point derrière Claude Fable 5.2 pour ~4x moins cher par tâche ; le prix par tâche résolue s'installe, sur simple annonce."
+      "note": "Claude Ultra ramené à 10x Pro, OpenAI ralentit : le prix par tâche et la solvabilité remplacent le score brut comme argument."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "momentum": "montant",
-      "note": "GitLab cache des instructions dans ses work items, FH OST : les agents de revue lisent une ligne sur douze, la confiance se fissure."
+      "note": "ARTEX lance sa première commande une seconde après compilation, ShadowWraith compile du C# en mémoire : l'outil offensif est un artefact."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "momentum": "montant",
-      "note": "SharePoint exploité deux mois avant le patch, bootkit NetScaler sous le firmware ; NemesIIS à 3 200 hôtes, Vite et PAN-OS exploités."
+      "note": "Ledger fait déménager les fonds avant correctif complet, NemesIIS fouille les clés post-patch : rotation et coupure précèdent la remédiation."
     },
     {
-      "label": "La sandbox cesse d'isoler",
+      "label": "L'embarqué et l'objet connecté, maillon faible",
       "category": "infosec",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "Loop sandboxe des agents offensifs qui partagent leurs preuves ; le papier arXiv montre que l'isolation par agent ne tient plus."
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "momentum": "nouveau",
+      "note": "MediaTek contourne WPA2/WPA3 avant auth, Home Assistant 2026.12.2 critique, EMFI extrait le firmware Bosch : le hub domotique, maillon oublié."
     },
     {
-      "label": "L'État piraté doit prouver son périmètre",
-      "category": "infosec",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "Cyber Command, Pentagone, Tchéquie, FBI 100 000 ; frontières en god mode sur six pays : le périmètre reste déclaré, pas mesuré."
-    },
-    {
-      "label": "La chaîne d'outillage du développeur est le vecteur",
+      "label": "La persistance descend sous l'OS",
       "category": "infosec",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "momentum": "nouveau",
-      "note": "GitHub révise à 4 300 dépôts via un jeton volé par Nx Console ; le poste de dev et ses extensions deviennent la porte d'entrée."
+      "last_seen": "2026-12-13",
+      "momentum": "montant",
+      "note": "Bootkit NetScaler sous le firmware, EMFI sur Bosch, ShadowWraith en mémoire : réinstaller ne suffit plus, la persistance vit sous l'OS."
     },
     {
       "label": "L'agent génère l'infra et l'attaque",
       "category": "devops",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "momentum": "montant",
+      "note": "ARTEX compile et frappe en une seconde, Loop sandboxe des agents offensifs : le même socle construit et attaque, sans rejeu hors du banc."
+    },
+    {
+      "label": "Le noyau rend le périmètre explicite",
+      "category": "devops",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "momentum": "nouveau",
-      "note": "Buubernetes, Pesto, Loop : le même socle sert à construire et attaquer, sans rejeu hors du banc."
+      "note": "Linux 7.3 délègue l'ordonnancement par groupe, Btrfs retrouve l'écriture directe avec somme : moins d'I/O implicite, plus de périmètre confié."
     },
     {
-      "label": "La maintenance fixe l'obsolescence",
+      "label": "Le coût réel de l'infra se cache dans les couches basses",
       "category": "devops",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "TensorFlow en maintenance, Google Wifi débrické, HyperCard ressuscité : la fin de support déclenche le remplacement ou la reprise DIY."
-    },
-    {
-      "label": "Le tiers peut couper l'infrastructure",
-      "category": "devops",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "Proton refuse le blocage LaLiga, panne Microsoft, Cloudflare retiré de Belgique : qui peut éteindre le service."
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "momentum": "nouveau",
+      "note": "LakeFS bat Mountpoint S3 sur MLPerf, QEMU accusé de faire perdre du temps, BMDS pousse le bare metal : le rendement se joue sous l'app."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "momentum": "montant",
-      "note": "Carte MCA pour PS/2, DL-3422 réveillés, DOSBox bare metal sur Pi, HyperCard : l'archéologie rend opérationnel l'abandonné."
+      "note": "Mac SE en OS SSH-only, Ptolemy en 3D sur Apple Silicon, Zinc en FPGA, SimCity 2000 réécrit : on remplace la couche basse, pas la machine."
     },
     {
       "label": "Le capteur sort du banc",
       "category": "diy",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
+      "momentum": "montant",
+      "note": "IKEA débloqué par I²C, ESP32 MicroPython en industrie, RPINow fait parler ESPNow au Pi Zero W : le capteur se passe de la passerelle."
+    },
+    {
+      "label": "L'objet fermé cède par son protocole",
+      "category": "diy",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "momentum": "nouveau",
-      "note": "Qubit NMR en pentacene, drones rechargés sur lignes HT, openhouse pour Lighthouse : le senseur s'affranchit de son berceau."
+      "note": "Flipper en nvtop, capteur IKEA via I²C, ESPNow sur Pi Zero W : l'objet cède par son bus, pas par une faille, sans rejeu tiers documenté."
     },
     {
-      "label": "La gouvernance de l'IA cherche son arbitre",
+      "label": "La donnée retrouve un support rare et coûteux",
       "category": "societe",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "STOP CSAM Act greffé au budget défense, Chat Control 2.0 échoue, TRACE Act vise les poids ouverts : le contrôle se déplace vers la source."
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "momentum": "nouveau",
+      "note": "Kodak relance le microfilm contre les rançongiciels, Seagate vend sa production 2027 et pousse ses marges de 20 à 60 % : la copie coûte."
     },
     {
-      "label": "Souveraineté affichée contre captation par défaut",
+      "label": "Les communs numériques cherchent un modèle de survie",
       "category": "societe",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "Euro numérique feu vert, Starlink détourné par l'Iran, Proton refuse le filtrage : l'interrupteur reste chez le tiers."
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "momentum": "nouveau",
+      "note": "L'April fête 30 ans en appelant aux dons après trois ans tendus, la nostalgie du vieux web rappelle ce que ces structures finançaient."
     },
     {
-      "label": "La surveillance d'État se légalise",
+      "label": "La croissance de l'IA devient un test de solvabilité",
       "category": "societe",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
-      "momentum": "montant",
-      "note": "Police britannique extrait les téléphones, fichiers frontaliers exposés, CNIL donne six mois à la DGFiP : la collecte devance la garde."
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "momentum": "nouveau",
+      "note": "OpenAI voit ses revenus ralentir : chaque lancement de modèle devient un test de solvabilité autant qu'une démonstration de capacité."
     }
   ],
   "watchlist": [
     {
-      "label": "Le bootkit qui survit au firmware",
-      "category": "infosec",
-      "since": "2026-12-12",
-      "note": "Plume Castle pose un bootkit résistant au firmware sur NetScaler : la persistance descend sous l'OS, la réinstallation ne suffit plus."
-    },
-    {
-      "label": "Les instructions cachées de l'éditeur dans l'outil",
-      "category": "infosec",
-      "since": "2026-12-12",
-      "note": "GitLab embarque depuis la 19.2 des consignes cachées pointant vers un fichier qu'il contrôle, même en auto-hébergé."
+      "label": "L'IA qui perce les stations de nombres",
+      "category": "ia",
+      "since": "2026-12-13",
+      "note": "UVB-76 revendiqué déchiffré par une IA, non rejoué hors du billet : un mystère humain transformé en banc d'essai de raisonnement."
     },
     {
       "label": "L'agent de revue qui lit une ligne sur douze",
@@ -182,22 +178,28 @@
       "note": "FH OST plante des backdoors que les agents de revue ne voient pas : l'attention de l'agent devient la surface d'attaque."
     },
     {
+      "label": "Les instructions cachées de l'éditeur dans l'outil",
+      "category": "infosec",
+      "since": "2026-12-12",
+      "note": "GitLab embarque depuis la 19.2 des consignes cachées pointant vers un fichier qu'il contrôle, même en auto-hébergé."
+    },
+    {
+      "label": "Linux sur iPad verrouillé",
+      "category": "devops",
+      "since": "2026-12-13",
+      "note": "Debian sur iPad Pro A12Z de 2020 : le matériel verrouillé se réapproprie par le noyau, comme les modèles ouverts sortent du cloud."
+    },
+    {
+      "label": "Le pneumatique sans pièce mobile",
+      "category": "diy",
+      "since": "2026-12-13",
+      "note": "Pompe de Knudsen sans pièce mobile, hovercraft SR.N4 à l'échelle 1:12 : déplacer de l'air redevient une alternative au compresseur."
+    },
+    {
       "label": "L'euro numérique sous smartphone verrouillé",
       "category": "societe",
       "since": "2026-12-12",
       "note": "Bruxelles donne son feu vert, mais la souveraineté s'arrête au duopole Google/Apple qui tient l'interrupteur du smartphone."
-    },
-    {
-      "label": "Le Starlink comme viseur",
-      "category": "societe",
-      "since": "2026-12-12",
-      "note": "L'Iran détourne le tuyau qui émancipe du réseau local pour cibler des soldats américains : la dualité de l'infrastructure."
-    },
-    {
-      "label": "L'agent de pentest autonome",
-      "category": "ia",
-      "since": "2026-12-11",
-      "note": "Artex empaquette le pentest autonome, Loop le rend Kubernetes-native : la capacité offensive devient un artefact distribuable."
     },
     {
       "label": "Le raisonnement caché comme opacité mesurable",
@@ -208,28 +210,28 @@
   ],
   "tensions": [
     {
+      "label": "Preuve revendiquée vs preuve rejouée",
+      "note": "Schanuel reste un preprint PDF quand Riemann étendue passe Lean ; UVB-76 n'est pas reproduit. La validation formelle sépare la promesse du résultat et devient l'arbitre."
+    },
+    {
       "label": "Le coût par tâche vs le score brut",
-      "note": "GPT-6.3 Astra est un point derrière Claude Fable 5.2 mais ~4x moins cher par tâche : la deuxième place se vend mieux qu'une première hors de prix, sur simple annonce."
+      "note": "Claude Ultra ramené à 10x Pro, GPT-6.3 Astra un point derrière pour 4x moins cher, OpenAI ralentit : la deuxième place se vend mieux qu'une première hors de prix."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "SharePoint est exploité deux mois avant le patch, NemesIIS atteint 3 200 hôtes : la coupure et la rotation de clés précèdent le correctif complet."
+      "note": "Ledger impose mise à jour puis déménagement des fonds, NemesIIS fouille les clés post-patch : la rotation et la coupure précèdent le correctif complet."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
       "note": "GitLab cache des instructions dans ses work items, FH OST plante des backdoors que les agents ne lisent pas : la confiance tient à la surface, pas au modèle."
     },
     {
-      "label": "Consentement affiché vs captation par défaut",
-      "note": "Extraction policière, fichiers frontaliers, fuites DGFiP : la capacité de collecte progresse plus vite que la capacité de garde, et la remédiation reste calendaire."
+      "label": "Le support physique vs la disponibilité",
+      "note": "Kodak mise sur le microfilm in-chiffrable à distance, Seagate vend sa production et pousse ses marges : l'archivage durable se heurte à la rareté et au prix."
     },
     {
       "label": "Le local émancipateur vs le local invérifiable",
-      "note": "TensorFlow en maintenance, Luciole dans Ollama, Buubernetes généré par agent : l'ouverture libère du cloud mais reste sans rejeu hors du banc."
-    },
-    {
-      "label": "Poids ouverts vs publication régulée",
-      "note": "TRACE Act, STOP CSAM, Chat Control 2.0 : le contrôle vise la source et la diffusion des poids, pas l'usage qui en est fait."
+      "note": "Flipper en nvtop, IKEA via I²C, ESPNow sur Pi Zero W : l'ouverture libère du cloud mais reste sans rejeu tiers documenté hors du banc."
     }
   ]
 }

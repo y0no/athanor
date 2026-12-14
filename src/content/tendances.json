@@ -1,175 +1,172 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "synthesis": {
-    "headline": "Ce qui ne se rejoue pas ne compte plus",
-    "narrative": "<strong>OpenAI</strong> revendique deux preuves le même week-end, mais seule celle qui passe <code>Lean</code> est rejouable, et l'IA qui « perce » UVB-76 reste une annonce non reproduite. Le même critère remonte côté sécurité et infra : <strong>Ledger</strong> fait déménager les fonds avant le correctif complet, <strong>ARTEX</strong> chasse les clés qui survivent au patch, et <strong>Linux 7.3</strong> comme <strong>MLPerf Storage</strong> déplacent le réglage vers un périmètre explicite. Pendant ce temps, la donnée retrouve un support rare et coûteux, du microfilm <strong>Kodak</strong> aux disques <strong>Seagate</strong> vendus d'avance, tandis que les communs numériques cherchent un modèle de survie."
+    "headline": "La preuve rejouée et l'attention deviennent les raretés",
+    "narrative": "<strong>Sid.ai</strong> avance un internet produit tous les quinze jours pendant que les jeunes publics décrochent du synthétique : le volume cesse d'être un argument. En face, la vérifiabilité s'installe comme arbitre — infohash BitTorrent déterministe, checksums généralisés, mais aucun protocole de fidélité rejouable pour les émulateurs ou les poids ouverts. Pendant ce temps, l'agent IA devient la cible d'<strong>AI Hulud</strong> et l'accélérateur de l'intrusion chez <strong>Bercy</strong>, tandis qu'<strong>Azure</strong>, <strong>OpenDNS</strong> et <strong>WhatsApp</strong> tombent en chaîne sans vue d'ensemble. La même journée sépare la revendication de la mesure, et le verrou cède désormais par la mécanique autant que par la faille."
   },
   "currents": [
     {
-      "label": "Le rejeu hors du banc devient l'étalon",
-      "note": "Preuve Lean contre preprint, UVB-76 non reproduit, ARTEX et Loop annoncés, MLPerf Storage : la même exigence de reproduction traverse modèles, exploits et infra.",
+      "label": "La vérifiabilité devient le critère de vérité",
+      "note": "Infohash déterministe, checksums généralisés, preuve Lean, mais aucun protocole de fidélité pour les émulateurs : le rejeu tiers manque encore partout où l'ouverture progresse.",
       "categories": [
         "ia",
-        "infosec",
-        "devops"
-      ]
-    },
-    {
-      "label": "Le périmètre explicite remplace le réglage global",
-      "note": "Linux 7.3 délègue l'ordonnancement, Btrfs scinde l'I/O, le périmètre d'État reste déclaré, l'objet cède par son bus : on confie un périmètre plutôt qu'un réglage.",
-      "categories": [
         "devops",
-        "infosec",
-        "diy"
-      ]
-    },
-    {
-      "label": "La capacité offensive devient un artefact distribuable",
-      "note": "ARTEX empaqueté en pentest autonome, ShadowWraith compile en mémoire, Loop sandboxe des agents offensifs : l'attaque se distribue comme un logiciel.",
-      "categories": [
-        "ia",
-        "infosec",
-        "devops"
-      ]
-    },
-    {
-      "label": "Le support physique redevient un point de contrôle",
-      "note": "Microfilm Kodak, disques Seagate vendus d'avance, firmware Bosch extrait par EMFI : qui peut graver, acheter ou lire la copie reprend la main.",
-      "categories": [
-        "societe",
         "diy",
         "infosec"
+      ]
+    },
+    {
+      "label": "L'IA est à la fois l'arme, la cible et le multiplicateur",
+      "note": "AI Hulud vise les agents, Bercy voit l'IA accélérer l'intrusion, ARTEX frappe NemesIIS : le périmètre à défendre inclut l'outil qui le défend.",
+      "categories": [
+        "ia",
+        "infosec",
+        "devops"
+      ]
+    },
+    {
+      "label": "Le verrou cède par le contournement, pas par la faille",
+      "note": "PhysiClaw pilote un iPhone, macOS tourne sur une tablette Android, un SSD est usiné, MediaTek ouvre le WPA3 : à chaque porte fermée, une serrure physique.",
+      "categories": [
+        "diy",
+        "devops",
+        "infosec"
+      ]
+    },
+    {
+      "label": "La rareté se déplace vers l'attention et la confiance",
+      "note": "Le volume IA explose, l'attention décroche, les NDAs reculent, Azure tombe : la valeur migre de la capacité produite vers la preuve et l'attention retenue.",
+      "categories": [
+        "ia",
+        "societe",
+        "devops"
       ]
     }
   ],
   "themes": [
     {
-      "label": "La validation formelle devient l'arbitre",
-      "category": "ia",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "momentum": "nouveau",
-      "note": "Schanuel en preprint PDF contre Riemann étendue validée par Lean : le même week-end sépare la revendication de la preuve rejouée."
-    },
-    {
-      "label": "Le coût du coding agent devient argument de vente",
-      "category": "ia",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-13",
-      "momentum": "montant",
-      "note": "Claude Ultra ramené à 10x Pro, OpenAI ralentit : le prix par tâche et la solvabilité remplacent le score brut comme argument."
-    },
-    {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "momentum": "montant",
-      "note": "ARTEX lance sa première commande une seconde après compilation, ShadowWraith compile du C# en mémoire : l'outil offensif est un artefact."
+      "note": "AI Hulud cible les agents en campagne active, Bercy suspend ses services, Microsoft confirme ARTEX contre NemesIIS : l'outil est la cible."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "momentum": "montant",
-      "note": "Ledger fait déménager les fonds avant correctif complet, NemesIIS fouille les clés post-patch : rotation et coupure précèdent la remédiation."
+      "note": "Dropbear laisse fuiter sa clé ECDSA, MediaTek ouvre le WPA3, Woolworths passe en manuel : rotation et coupure précèdent le correctif."
     },
     {
       "label": "L'embarqué et l'objet connecté, maillon faible",
       "category": "infosec",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "momentum": "nouveau",
-      "note": "MediaTek contourne WPA2/WPA3 avant auth, Home Assistant 2026.12.2 critique, EMFI extrait le firmware Bosch : le hub domotique, maillon oublié."
-    },
-    {
-      "label": "La persistance descend sous l'OS",
-      "category": "infosec",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "momentum": "montant",
-      "note": "Bootkit NetScaler sous le firmware, EMFI sur Bosch, ShadowWraith en mémoire : réinstaller ne suffit plus, la persistance vit sous l'OS."
+      "note": "mt_wifi de MediaTek ouvre une session sur un Flint 2 en WPA3 seul depuis un portable jamais connecté : le routeur reste la porte."
     },
     {
       "label": "L'agent génère l'infra et l'attaque",
       "category": "devops",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "momentum": "montant",
-      "note": "ARTEX compile et frappe en une seconde, Loop sandboxe des agents offensifs : le même socle construit et attaque, sans rejeu hors du banc."
+      "note": "Microsoft confirme ARTEX contre NemesIIS, Loop sandboxe des agents offensifs : le même socle construit et attaque, sans rejeu hors du banc."
+    },
+    {
+      "label": "Le volume de sortie IA dépasse le corpus humain",
+      "category": "ia",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "momentum": "nouveau",
+      "note": "Sid.ai avance quinze jours d'internet public produits par les modèles : le web devient reflet de lui-même, revendication non mesurée."
+    },
+    {
+      "label": "Les poids ouverts cherchent des rails vérifiables",
+      "category": "ia",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "momentum": "nouveau",
+      "note": "pirateface rend l'infohash BitTorrent déterministe, ACE Music sort en open weight local : la distribution se vérifie, pas encore la fidélité."
     },
     {
       "label": "Le noyau rend le périmètre explicite",
       "category": "devops",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "momentum": "nouveau",
-      "note": "Linux 7.3 délègue l'ordonnancement par groupe, Btrfs retrouve l'écriture directe avec somme : moins d'I/O implicite, plus de périmètre confié."
+      "last_seen": "2026-12-14",
+      "momentum": "montant",
+      "note": "Checksums gagnés sur Btrfs, Bcachefs, OpenZFS, XFS, NTFS et ReFS, tracing eBPF/DWARF sur PostgreSQL compilé : qui vérifie quoi."
     },
     {
-      "label": "Le coût réel de l'infra se cache dans les couches basses",
+      "label": "La disponibilité se prouve en chaîne",
       "category": "devops",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "momentum": "nouveau",
-      "note": "LakeFS bat Mountpoint S3 sur MLPerf, QEMU accusé de faire perdre du temps, BMDS pousse le bare metal : le rendement se joue sous l'app."
+      "note": "Azure mondial, OpenDNS en Belgique, WhatsApp Business API le lendemain : trois maillons tombent en dix heures sans cause commune publiée."
+    },
+    {
+      "label": "La gouvernance des langages devient un choix politique",
+      "category": "devops",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "momentum": "nouveau",
+      "note": "Blood promet la sûreté mémoire, Rust débat de décentralisation, A Language for Nobody rappelle que financer et gouverner font le langage."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "momentum": "montant",
-      "note": "Mac SE en OS SSH-only, Ptolemy en 3D sur Apple Silicon, Zinc en FPGA, SimCity 2000 réécrit : on remplace la couche basse, pas la machine."
+      "note": "CADR Lisp Machine dans le navigateur, WiiRecomp en C++ natif, PM 4422 sous Unix V7, VR à 30 FPS sur Pentium 90 : on rejoue l'époque."
     },
     {
       "label": "Le capteur sort du banc",
       "category": "diy",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "momentum": "montant",
-      "note": "IKEA débloqué par I²C, ESP32 MicroPython en industrie, RPINow fait parler ESPNow au Pi Zero W : le capteur se passe de la passerelle."
+      "note": "RTL-SDR cale la radiogoniométrie au GPS, le Commodore 128 suit l'ADS-B : l'antenne devient instrument de mesure et de veille."
     },
     {
-      "label": "L'objet fermé cède par son protocole",
+      "label": "Le verrou cède par la mécanique",
       "category": "diy",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "momentum": "nouveau",
-      "note": "Flipper en nvtop, capteur IKEA via I²C, ESPNow sur Pi Zero W : l'objet cède par son bus, pas par une faille, sans rejeu tiers documenté."
+      "note": "macOS natif sur OnePlus Pad, PhysiClaw pilote un iPhone par bras robotisé, SSD propriétaire usiné pour un Vaio P : le contournement est physique."
     },
     {
-      "label": "La donnée retrouve un support rare et coûteux",
+      "label": "La responsabilité corporate redevient publique",
       "category": "societe",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "momentum": "nouveau",
-      "note": "Kodak relance le microfilm contre les rançongiciels, Seagate vend sa production 2027 et pousse ses marges de 20 à 60 % : la copie coûte."
-    },
-    {
-      "label": "Les communs numériques cherchent un modèle de survie",
-      "category": "societe",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "momentum": "nouveau",
-      "note": "L'April fête 30 ans en appelant aux dons après trois ans tendus, la nostalgie du vieux web rappelle ce que ces structures finançaient."
-    },
-    {
-      "label": "La croissance de l'IA devient un test de solvabilité",
-      "category": "societe",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "momentum": "nouveau",
-      "note": "OpenAI voit ses revenus ralentir : chaque lancement de modèle devient un test de solvabilité autant qu'une démonstration de capacité."
+      "note": "Les NDAs reculent sous la pression, les patrons de santé empoquent 4,3 Md$ (+19 %) : la parole se libère en bas, la paie se verrouille en haut."
     }
   ],
   "watchlist": [
     {
-      "label": "L'IA qui perce les stations de nombres",
-      "category": "ia",
-      "since": "2026-12-13",
-      "note": "UVB-76 revendiqué déchiffré par une IA, non rejoué hors du billet : un mystère humain transformé en banc d'essai de raisonnement."
+      "label": "L'attention se dérobe au contenu synthétique",
+      "category": "societe",
+      "since": "2026-12-14",
+      "note": "Les jeunes publics décrochent des contenus IA : si la fatigue se confirme, la rareté du geste humain devient l'argument médiatique."
+    },
+    {
+      "label": "Le deuil comme payload de phishing",
+      "category": "infosec",
+      "since": "2026-12-14",
+      "note": "StormBamboo exploite l'aide aux sinistrés du Népal et du Tibet pour livrer Sliver à 200+ organisations : l'urgence humanitaire comme vecteur."
+    },
+    {
+      "label": "La HAS et le remboursement du traitement anti-VIH",
+      "category": "societe",
+      "since": "2026-12-14",
+      "note": "Injection préventive semestrielle jugée révolutionnaire : le prix négocié et la mise à disposition décideront si l'accès suit l'avis."
     },
     {
       "label": "L'agent de revue qui lit une ligne sur douze",
@@ -182,18 +179,6 @@
       "category": "infosec",
       "since": "2026-12-12",
       "note": "GitLab embarque depuis la 19.2 des consignes cachées pointant vers un fichier qu'il contrôle, même en auto-hébergé."
-    },
-    {
-      "label": "Linux sur iPad verrouillé",
-      "category": "devops",
-      "since": "2026-12-13",
-      "note": "Debian sur iPad Pro A12Z de 2020 : le matériel verrouillé se réapproprie par le noyau, comme les modèles ouverts sortent du cloud."
-    },
-    {
-      "label": "Le pneumatique sans pièce mobile",
-      "category": "diy",
-      "since": "2026-12-13",
-      "note": "Pompe de Knudsen sans pièce mobile, hovercraft SR.N4 à l'échelle 1:12 : déplacer de l'air redevient une alternative au compresseur."
     },
     {
       "label": "L'euro numérique sous smartphone verrouillé",
@@ -211,27 +196,27 @@
   "tensions": [
     {
       "label": "Preuve revendiquée vs preuve rejouée",
-      "note": "Schanuel reste un preprint PDF quand Riemann étendue passe Lean ; UVB-76 n'est pas reproduit. La validation formelle sépare la promesse du résultat et devient l'arbitre."
+      "note": "Sid.ai avance quinze jours d'internet sans protocole de comptage, pirateface rend l'infohash recalculable, les émulateurs ne publient pas de fidélité : le rejeu sépare la promesse du résultat."
     },
     {
-      "label": "Le coût par tâche vs le score brut",
-      "note": "Claude Ultra ramené à 10x Pro, GPT-6.3 Astra un point derrière pour 4x moins cher, OpenAI ralentit : la deuxième place se vend mieux qu'une première hors de prix."
+      "label": "Le volume vs l'attention",
+      "note": "L'IA produit un internet tous les quinze jours quand les jeunes publics se détournent du synthétique : l'industrie vend le coût par tâche, l'audience mesure l'interchangeabilité."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "Ledger impose mise à jour puis déménagement des fonds, NemesIIS fouille les clés post-patch : la rotation et la coupure précèdent le correctif complet."
+      "note": "Dropbear et MediaTek exposent leurs clés, Woolworths passe en manuel : la rotation et la coupure précèdent le correctif, et l'incident se compte en rayons vides."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "GitLab cache des instructions dans ses work items, FH OST plante des backdoors que les agents ne lisent pas : la confiance tient à la surface, pas au modèle."
-    },
-    {
-      "label": "Le support physique vs la disponibilité",
-      "note": "Kodak mise sur le microfilm in-chiffrable à distance, Seagate vend sa production et pousse ses marges : l'archivage durable se heurte à la rareté et au prix."
+      "note": "AI Hulud cible les agents, GitLab cache des instructions, FH OST plante des backdoors invisibles : la confiance tient à la surface, pas au modèle."
     },
     {
       "label": "Le local émancipateur vs le local invérifiable",
-      "note": "Flipper en nvtop, IKEA via I²C, ESPNow sur Pi Zero W : l'ouverture libère du cloud mais reste sans rejeu tiers documenté hors du banc."
+      "note": "Poids ouverts, émulateurs, RTL-SDR : l'ouverture libère du cloud mais reste sans rejeu tiers documenté hors du banc."
+    },
+    {
+      "label": "La disponibilité en chaîne vs la vue d'ensemble absente",
+      "note": "Azure, OpenDNS et WhatsApp tombent en dix heures, chacun sur sa page de statut : la redondance se loue chez le fournisseur qui vient de tomber."
     }
   ]
 }

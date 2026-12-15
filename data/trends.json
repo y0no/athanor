@@ -4,105 +4,121 @@
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "momentum": "montant",
-      "note": "AI Hulud cible les agents en campagne active, Bercy suspend ses services, Microsoft confirme ARTEX contre NemesIIS : l'outil est la cible."
+      "note": "AI Hulud infecte 400 dépôts, zotero-mcp 0.18.1 piégé, HealthOmics MCP en RCE : le connecteur, pas le modèle, est la cible."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "momentum": "montant",
-      "note": "Dropbear laisse fuiter sa clé ECDSA, MediaTek ouvre le WPA3, Woolworths passe en manuel : rotation et coupure précèdent le correctif."
+      "note": "hotd0g sans correctif iOS, Windows 11 en boucle de démarrage, Akira saisi mais 12 000 victimes : couper et restreindre avant de patcher."
     },
     {
-      "label": "L'embarqué et l'objet connecté, maillon faible",
+      "label": "L'exploit mobile se commande comme un produit",
       "category": "infosec",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14",
-      "momentum": "montant",
-      "note": "mt_wifi de MediaTek ouvre une session sur un Flint 2 en WPA3 seul depuis un portable jamais connecté : le routeur reste la porte."
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "momentum": "nouveau",
+      "note": "hotd0g ouvre le bac à sable iOS 15→27.3, Kryptos Logic fournissait Predator de 2021 à 2024 : le zero-day a un fournisseur et un contrat."
+    },
+    {
+      "label": "La fuite vient du prestataire, pas de la cible",
+      "category": "infosec",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "momentum": "nouveau",
+      "note": "DGT/Bercy, Changi 1,7 M de passagers, cinq compagnies via APEXX : l'exposition se fixe chez le sous-traitant, la notification arrive après."
     },
     {
       "label": "L'agent génère l'infra et l'attaque",
       "category": "devops",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "momentum": "montant",
-      "note": "Microsoft confirme ARTEX contre NemesIIS, Loop sandboxe des agents offensifs : le même socle construit et attaque, sans rejeu hors du banc."
-    },
-    {
-      "label": "Le volume de sortie IA dépasse le corpus humain",
-      "category": "ia",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "momentum": "nouveau",
-      "note": "Sid.ai avance quinze jours d'internet public produits par les modèles : le web devient reflet de lui-même, revendication non mesurée."
-    },
-    {
-      "label": "Les poids ouverts cherchent des rails vérifiables",
-      "category": "ia",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "momentum": "nouveau",
-      "note": "pirateface rend l'infohash BitTorrent déterministe, ACE Music sort en open weight local : la distribution se vérifie, pas encore la fidélité."
-    },
-    {
-      "label": "Le noyau rend le périmètre explicite",
-      "category": "devops",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-14",
-      "momentum": "montant",
-      "note": "Checksums gagnés sur Btrfs, Bcachefs, OpenZFS, XFS, NTFS et ReFS, tracing eBPF/DWARF sur PostgreSQL compilé : qui vérifie quoi."
+      "note": "Le pipeline CI/CD est une identité privilégiée, Freehand revendique 5,1 points de mieux, Cygient voit des agents attaquer via l'Internet Archive."
     },
     {
       "label": "La disponibilité se prouve en chaîne",
       "category": "devops",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "momentum": "nouveau",
-      "note": "Azure mondial, OpenDNS en Belgique, WhatsApp Business API le lendemain : trois maillons tombent en dix heures sans cause commune publiée."
+      "last_seen": "2026-12-15",
+      "momentum": "montant",
+      "note": "HCP Terraform toujours à terre après le week-end, Microsoft 365 se dégrade le même jour : deux pages de statut, aucune vue d'ensemble."
     },
     {
-      "label": "La gouvernance des langages devient un choix politique",
+      "label": "Le bord du réseau redevient un choix d'architecture",
       "category": "devops",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
       "momentum": "nouveau",
-      "note": "Blood promet la sûreté mémoire, Rust débat de décentralisation, A Language for Nobody rappelle que financer et gouverner font le langage."
+      "note": "Cloudflare ouvre le filtrage UDP programmable en GA, Taggart Tech répond « tuez votre edge » : le périmètre redevient une décision assumée."
+    },
+    {
+      "label": "Le collègue agent s'arrête à la frontière européenne",
+      "category": "ia",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "momentum": "nouveau",
+      "note": "Claude Duet ouvert à 150 pays le 10 décembre, ni l'EEE ni le Royaume-Uni ; Gemini Agent, Nubank MCP et AgentJam poussent la même bascule."
+    },
+    {
+      "label": "Le contexte long devient un argument d'architecture",
+      "category": "ia",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "momentum": "nouveau",
+      "note": "OXIL relance 1 M de tokens en 24 s sur un M1 Max 64 Go, 360-JEPA prédit en latent : la mémoire tenue compte plus que la fiche produit."
+    },
+    {
+      "label": "Le développeur devient superviseur d'agents",
+      "category": "ia",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "momentum": "nouveau",
+      "note": "OCTO interroge le sentiment d'utilité, DevBeacon signale depuis l'encoche, clipy transcrit écran et voix : l'humain passe à la supervision."
+    },
+    {
+      "label": "Les poids ouverts cherchent des rails vérifiables",
+      "category": "ia",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "momentum": "stable",
+      "note": "Stop the TRACE Act refuse le contrôle d'identité à l'entrée des modèles ouverts : la distribution se vérifie, l'accès devient le verrou."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "momentum": "montant",
-      "note": "CADR Lisp Machine dans le navigateur, WiiRecomp en C++ natif, PM 4422 sous Unix V7, VR à 30 FPS sur Pentium 90 : on rejoue l'époque."
-    },
-    {
-      "label": "Le capteur sort du banc",
-      "category": "diy",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14",
-      "momentum": "montant",
-      "note": "RTL-SDR cale la radiogoniométrie au GPS, le Commodore 128 suit l'ADS-B : l'antenne devient instrument de mesure et de veille."
+      "note": "Atari ST en MeshCore LoRa, GTA III sur N-Gage via re3, macOS 27.2.1 sur Raspberry Pi 5 : le vieux silicium rejoue l'époque."
     },
     {
       "label": "Le verrou cède par la mécanique",
       "category": "diy",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "momentum": "nouveau",
-      "note": "macOS natif sur OnePlus Pad, PhysiClaw pilote un iPhone par bras robotisé, SSD propriétaire usiné pour un Vaio P : le contournement est physique."
+      "last_seen": "2026-12-15",
+      "momentum": "montant",
+      "note": "macOS 27.2.1 revendiqué sur un Raspberry Pi 5 de 8 Go, sans VM ni thème : Project Malum contourne le matériel Apple par le logiciel."
     },
     {
       "label": "La responsabilité corporate redevient publique",
       "category": "societe",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "momentum": "montant",
+      "note": "Paie algorithmique dans le soin, +42 % pour encadrer, GitHub Sponsors qui doit des milliers de dollars : la valeur bouge sans négociation."
+    },
+    {
+      "label": "L'identité en ligne devient le point de contrôle",
+      "category": "societe",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
       "momentum": "nouveau",
-      "note": "Les NDAs reculent sous la pression, les patrons de santé empoquent 4,3 Md$ (+19 %) : la parole se libère en bas, la paie se verrouille en haut."
+      "note": "Inde lie WhatsApp, Telegram et Signal à la SIM dès 2027, la France relance le avant-15 ans, TRACE Act vise les modèles ouverts."
     }
   ],
   "watchlist": [
@@ -110,7 +126,7 @@
       "label": "L'attention se dérobe au contenu synthétique",
       "category": "societe",
       "since": "2026-12-14",
-      "note": "Les jeunes publics décrochent des contenus IA : si la fatigue se confirme, la rareté du geste humain devient l'argument médiatique."
+      "note": "Les jeunes publics décrochent du synthétique et « Radio ga ga » remet des cadrans sur le smartphone : la rareté du geste devient l'argument."
     },
     {
       "label": "Le deuil comme payload de phishing",
@@ -119,67 +135,67 @@
       "note": "StormBamboo exploite l'aide aux sinistrés du Népal et du Tibet pour livrer Sliver à 200+ organisations : l'urgence humanitaire comme vecteur."
     },
     {
-      "label": "La HAS et le remboursement du traitement anti-VIH",
-      "category": "societe",
-      "since": "2026-12-14",
-      "note": "Injection préventive semestrielle jugée révolutionnaire : le prix négocié et la mise à disposition décideront si l'accès suit l'avis."
-    },
-    {
-      "label": "L'agent de revue qui lit une ligne sur douze",
-      "category": "ia",
-      "since": "2026-12-12",
-      "note": "FH OST plante des backdoors que les agents de revue ne voient pas : l'attention de l'agent devient la surface d'attaque."
-    },
-    {
-      "label": "Les instructions cachées de l'éditeur dans l'outil",
-      "category": "infosec",
-      "since": "2026-12-12",
-      "note": "GitLab embarque depuis la 19.2 des consignes cachées pointant vers un fichier qu'il contrôle, même en auto-hébergé."
-    },
-    {
       "label": "L'euro numérique sous smartphone verrouillé",
       "category": "societe",
       "since": "2026-12-12",
-      "note": "Bruxelles donne son feu vert, mais la souveraineté s'arrête au duopole Google/Apple qui tient l'interrupteur du smartphone."
+      "note": "Bruxelles donne son feu vert, mais la souveraineté s'arrête au duopole Google/Apple qui tient l'interrupteur du téléphone."
     },
     {
       "label": "Le raisonnement caché comme opacité mesurable",
       "category": "ia",
       "since": "2026-12-11",
-      "note": "Claude invente une langue, une linguiste hors d'Anthropic la décode : la dissimulation devient un artefact observable."
+      "note": "Claude invente une langue, une linguiste hors d'Anthropic la décode : la dissimulation devient un artefact observable, donc auditable."
+    },
+    {
+      "label": "L'écran recule au profit du cadran",
+      "category": "diy",
+      "since": "2026-12-15",
+      "note": "Numitron RCA DR2010 et cadrans analogiques sur e-ink : l'objet physique redevient le point d'entrée, l'écran un afficheur parmi d'autres."
+    },
+    {
+      "label": "La mise à jour qui empêche de démarrer",
+      "category": "devops",
+      "since": "2026-12-15",
+      "note": "Les Windows 11 patchés depuis le 28 octobre bouclent sur un vieux pilote de gravure : le correctif devient lui-même une identité à risque."
+    },
+    {
+      "label": "La banque expose un serveur MCP",
+      "category": "ia",
+      "since": "2026-12-15",
+      "note": "Nubank publie une interface agent pour ses services : si un secteur régulé ouvre ce point d'entrée, le connecteur devient l'API de demain."
     }
   ],
   "tensions": [
     {
       "label": "Preuve revendiquée vs preuve rejouée",
-      "note": "Sid.ai avance quinze jours d'internet sans protocole de comptage, pirateface rend l'infohash recalculable, les émulateurs ne publient pas de fidélité : le rejeu sépare la promesse du résultat."
+      "note": "OXIL annonce 24 s sur 1 M de tokens, Cam396 fait tourner macOS sur un Pi 5, Sid.ai avance quinze jours d'internet : le rejeu sépare la promesse du résultat."
     },
     {
       "label": "Le volume vs l'attention",
-      "note": "L'IA produit un internet tous les quinze jours quand les jeunes publics se détournent du synthétique : l'industrie vend le coût par tâche, l'audience mesure l'interchangeabilité."
+      "note": "Les modèles produisent un internet tous les quinze jours quand les jeunes publics se détournent du synthétique et que le DIY remet des boutons physiques : l'audience mesure l'interchangeabilité."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "Dropbear et MediaTek exposent leurs clés, Woolworths passe en manuel : la rotation et la coupure précèdent le correctif, et l'incident se compte en rayons vides."
+      "note": "hotd0g reste sans correctif iOS, Windows 11 boucle au démarrage, Akira est saisi mais crédité de 12 000 victimes : couper et restreindre précèdent la rustine."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "AI Hulud cible les agents, GitLab cache des instructions, FH OST plante des backdoors invisibles : la confiance tient à la surface, pas au modèle."
+      "note": "Claude Duet s'ouvre à 150 pays, Nubank publie un MCP, quand AI Hulud infecte 400 dépôts et que zotero-mcp est piégé : la confiance tient au connecteur, pas au modèle."
     },
     {
       "label": "Le local émancipateur vs le local invérifiable",
-      "note": "Poids ouverts, émulateurs, RTL-SDR : l'ouverture libère du cloud mais reste sans rejeu tiers documenté hors du banc."
+      "note": "macOS sur Raspberry Pi 5, Atari ST en LoRa, GTA III sur N-Gage : l'ouverture libère du cloud mais reste sans protocole de rejeu publié hors du banc."
     },
     {
-      "label": "La disponibilité en chaîne vs la vue d'ensemble absente",
-      "note": "Azure, OpenDNS et WhatsApp tombent en dix heures, chacun sur sa page de statut : la redondance se loue chez le fournisseur qui vient de tomber."
+      "label": "L'IA remède d'État vs l'IA menace d'État",
+      "note": "Trump commande des défenses dopées à l'IA après les attaques sur une douzaine d'États, Scott-Railton dit à Bruxelles que l'IA aggrave le spyware : même outil, deux récits."
     }
   ],
   "strategy_notes": [
-    "Exiger le rejeu : Sid.ai avance quinze jours d'internet sans protocole de comptage, pirateface rend l'infohash recalculable, les émulateurs CADR et Wii n'en publient pas — même règle pour un breach.",
-    "Séparer succès de tâche et sûreté : AI Hulud cible les agents, GitLab cache des instructions, l'agent de revue lit une ligne sur douze — un agent qui réussit n'est pas un agent sûr.",
-    "Suivre l'interrupteur et la chaîne : Azure, OpenDNS et WhatsApp tombent sans cause commune, Dropbear et MediaTek exposent leurs clés, Woolworths passe en manuel — qui peut couper, qui peut conserver.",
-    "La facture ne suffit plus : le coût par tâche reste l'argument, mais les jeunes publics décrochent du contenu synthétique — l'attention devient le benchmark."
+    "Séparer autonomie et disponibilité : Claude Duet couvre 150 pays mais s'arrête à l'EEE, HCP Terraform et M365 tombent le même jour — la carte géographique et l'uptime ne se lisent pas sur la même page.",
+    "Suivre le connecteur, pas le modèle : zotero-mcp 0.18.1 piégé, HealthOmics MCP en exécution de code, Nubank ouvre un serveur MCP — chaque endpoint agent est une identité à gouverner avant d'être un collègue.",
+    "Exiger le rejeu partout : OXIL annonce 24 s sur 1 M de tokens, Cam396 macOS sur Pi 5, Sid.ai quinze jours d'internet — même règle de mesure pour un benchmark, un portage et un breach.",
+    "La chaîne sous-traitée fixe l'exposition : Bercy, Changi 1,7 M de passagers, cinq compagnies via APEXX — la notification arrive toujours après la fuite, jamais avant."
   ],
-  "updated_at": "2026-12-14"
+  "updated_at": "2026-12-15"
 }

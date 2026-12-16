@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "synthesis": {
-    "headline": "L'autonomie des agents avance plus vite que la confiance",
-    "narrative": "Claude Duet s'ouvre à 150 pays le même jour où <strong>AI Hulud</strong> infecte 400 dépôts et où <code>zotero-mcp</code> part piégé : le connecteur qui fait le collègue fait la porte d'entrée. Le périmètre se déplace en même temps vers la chaîne — <strong>Bercy</strong>, <strong>Changi</strong>, cinq compagnies via <strong>APEXX</strong>, un pipeline CI/CD qui détient une identité de production — et vers un bord réseau qu'on reprogramme au lieu de le défendre. Reste la ligne de partage : ce qui se mesure et se rejoue, d'<strong>OXIL</strong> à macOS sur Raspberry Pi 5, prend la valeur ; le reste demeure une revendication."
+    "headline": "L'exploit apprend plus vite que le correctif",
+    "narrative": "GPT-6 Cyber ajuste son exploit aux conditions du serveur quand NemesIIS se propage seul sur 6 000 IIS : côté infosec, l'attaque n'attend plus la rustine. En face, la vérification s'industrialise — DenyBench mesure 19 modèles, Legora audite des agents déjà en production — pendant que la recherche LLM troque le leaderboard contre la démonstration formelle et le rejeu. Le DIY dit la même chose autrement : Cold Case SETI rouvre 47 millions de signaux écartés par un filtre, et un adaptateur VGA devient trois émetteurs SDR. Partout, <strong>la preuve se rejoue</strong> ; reste à savoir qui relit le programme quand l'infra, le quota et le cadran redeviennent du code."
   },
   "currents": [
     {
-      "label": "L'agent devient à la fois l'interface et la faille",
-      "note": "Claude Duet, Gemini Agent, Nubank MCP et AgentJam d'un côté ; AI Hulud, zotero-mcp et HealthOmics MCP de l'autre : le même endpoint sert de collègue et de porte d'entrée, et personne ne gouverne les deux faces ensemble.",
+      "label": "La vérification devient le produit",
+      "note": "DenyBench note 19 modèles, Legora audite SOC 2 + AIUC-1, Qualys rafle le radar GigaOm, Cold Case SETI rouvre les signaux écartés : l'audit remplace le certificat.",
       "categories": [
         "ia",
         "infosec",
@@ -15,153 +15,160 @@
       ]
     },
     {
-      "label": "Le périmètre migre du mur vers la chaîne",
-      "note": "DGT, Changi, compagnies aériennes via APEXX, pipeline CI/CD privilégié, edge programmable : on ne défend plus un périmètre mais une chaîne de fournisseurs dont chacun publie son propre statut.",
+      "label": "L'exploitation s'automatise, la remédiation se planifie",
+      "note": "GPT-6 Cyber adapte son exploit en direct, NemesIIS se propage seul, quand le patch management classe encore les correctifs et que la rotation des clés se compte en jours.",
       "categories": [
         "infosec",
+        "devops"
+      ]
+    },
+    {
+      "label": "Le local redevient un choix politique",
+      "note": "Pétition pour les poids ouverts, Proton sommé par un juge, SDR sur le toit d'une voiture, macOS sur Pi : la souveraineté se joue à la couche qu'on réécrit.",
+      "categories": [
+        "diy",
+        "societe",
+        "ia"
+      ]
+    },
+    {
+      "label": "La ressource rare devient l'unité de compte",
+      "note": "Quota ChatGPT mutualisé, 41 % d'énergie en moins, binaire Go de 75 Mo de plus, amende de 275 M€ : chaque produit affiche désormais son coût.",
+      "categories": [
+        "ia",
         "devops",
         "societe"
-      ]
-    },
-    {
-      "label": "La preuve devient le produit",
-      "note": "OXIL chiffre la reprise de contexte, Cam396 revendique macOS sur Pi 5, les émulateurs ne publient pas de fidélité : ce qui se mesure et se rejoue prend la valeur, le reste devient marketing.",
-      "categories": [
-        "ia",
-        "diy",
-        "devops"
-      ]
-    },
-    {
-      "label": "L'État veut tenir la clé d'entrée",
-      "note": "SIM liée en Inde, réseaux sociaux avant 15 ans en France, TRACE Act sur les modèles ouverts, réexamen fédéral à Washington : l'identité et l'accès deviennent le point de contrôle, pas l'usage.",
-      "categories": [
-        "societe",
-        "infosec",
-        "ia"
       ]
     }
   ],
   "themes": [
     {
-      "label": "L'agent IA devient la surface d'attaque",
-      "category": "infosec",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-15",
-      "momentum": "montant",
-      "note": "AI Hulud infecte 400 dépôts, zotero-mcp 0.18.1 piégé, HealthOmics MCP en RCE : le connecteur, pas le modèle, est la cible."
-    },
-    {
-      "label": "La mitigation tient lieu de correctif",
-      "category": "infosec",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-15",
-      "momentum": "montant",
-      "note": "hotd0g sans correctif iOS, Windows 11 en boucle de démarrage, Akira saisi mais 12 000 victimes : couper et restreindre avant de patcher."
-    },
-    {
-      "label": "L'exploit mobile se commande comme un produit",
-      "category": "infosec",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "momentum": "nouveau",
-      "note": "hotd0g ouvre le bac à sable iOS 15→27.3, Kryptos Logic fournissait Predator de 2021 à 2024 : le zero-day a un fournisseur et un contrat."
-    },
-    {
-      "label": "La fuite vient du prestataire, pas de la cible",
-      "category": "infosec",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "momentum": "nouveau",
-      "note": "DGT/Bercy, Changi 1,7 M de passagers, cinq compagnies via APEXX : l'exposition se fixe chez le sous-traitant, la notification arrive après."
-    },
-    {
-      "label": "L'agent génère l'infra et l'attaque",
-      "category": "devops",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-15",
-      "momentum": "montant",
-      "note": "Le pipeline CI/CD est une identité privilégiée, Freehand revendique 5,1 points de mieux, Cygient voit des agents attaquer via l'Internet Archive."
-    },
-    {
-      "label": "La disponibilité se prouve en chaîne",
-      "category": "devops",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "momentum": "montant",
-      "note": "HCP Terraform toujours à terre après le week-end, Microsoft 365 se dégrade le même jour : deux pages de statut, aucune vue d'ensemble."
-    },
-    {
-      "label": "Le bord du réseau redevient un choix d'architecture",
-      "category": "devops",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "momentum": "nouveau",
-      "note": "Cloudflare ouvre le filtrage UDP programmable en GA, Taggart Tech répond « tuez votre edge » : le périmètre redevient une décision assumée."
-    },
-    {
-      "label": "Le collègue agent s'arrête à la frontière européenne",
+      "label": "La recherche LLM change d'instruments",
       "category": "ia",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
       "momentum": "nouveau",
-      "note": "Claude Duet ouvert à 150 pays le 10 décembre, ni l'EEE ni le Royaume-Uni ; Gemini Agent, Nubank MCP et AgentJam poussent la même bascule."
+      "note": "OpenAI revendique Beal, HarnessKG tient la mémoire en hypergraphe, Simons teste la créativité : le rejeu remplace le leaderboard."
     },
     {
-      "label": "Le contexte long devient un argument d'architecture",
+      "label": "La vérification des agents s'industrialise",
       "category": "ia",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
       "momentum": "nouveau",
-      "note": "OXIL relance 1 M de tokens en 24 s sur un M1 Max 64 Go, 360-JEPA prédit en latent : la mémoire tenue compte plus que la fiche produit."
-    },
-    {
-      "label": "Le développeur devient superviseur d'agents",
-      "category": "ia",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "momentum": "nouveau",
-      "note": "OCTO interroge le sentiment d'utilité, DevBeacon signale depuis l'encoche, clipy transcrit écran et voix : l'humain passe à la supervision."
+      "note": "Legora audite SOC 2 + AIUC-1 des agents en prod, DenyBench note 19 modèles : réponses incohérentes d'un retry à l'autre."
     },
     {
       "label": "Les poids ouverts cherchent des rails vérifiables",
       "category": "ia",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "momentum": "stable",
-      "note": "Stop the TRACE Act refuse le contrôle d'identité à l'entrée des modèles ouverts : la distribution se vérifie, l'accès devient le verrou."
+      "last_seen": "2026-12-16",
+      "momentum": "montant",
+      "note": "Pétition au Congrès pour les poids ouverts, quand un agent à 16 $ profile des individus : l'accès, pas la licence, devient le verrou."
+    },
+    {
+      "label": "Le quota et l'énergie deviennent des unités de compte",
+      "category": "ia",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "momentum": "nouveau",
+      "note": "ChatGPT mutualise ses limites entre Chat, Work et Codex, Copilot Fusion annonce 41 % d'énergie en moins : la ressource devient un argument."
+    },
+    {
+      "label": "L'agent IA devient la surface d'attaque",
+      "category": "infosec",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-16",
+      "momentum": "montant",
+      "note": "Perplexity ouvre un navigateur dans son Agent API, un acteur agentique retourne un NetScaler en six heures : la session est la cible."
+    },
+    {
+      "label": "La mitigation tient lieu de correctif",
+      "category": "infosec",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-16",
+      "momentum": "montant",
+      "note": "NemesIIS sur 6 000 IIS, Redsys 500 000 cartes, Qualys sacré sur le patch : restreindre et redémarrer précèdent la rustine."
+    },
+    {
+      "label": "L'IA offensive passe de la démo à l'exploit fiable",
+      "category": "infosec",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "momentum": "nouveau",
+      "note": "GPT-6 Cyber réussit une RCE à chaque essai en adaptant l'exploit en direct ; les outils IA cartographient la dette, le FBI s'en saisit."
+    },
+    {
+      "label": "Le ver se propage sans opérateur",
+      "category": "infosec",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "momentum": "nouveau",
+      "note": "NemesIIS exploite CVE-2026-142748 (CVSS 9,8) et infecte seul 6 000 IIS ; le patch ne suffit pas sans purge des artefacts ni rotation des clés."
+    },
+    {
+      "label": "La fuite vient du prestataire, pas de la cible",
+      "category": "infosec",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "momentum": "montant",
+      "note": "Redsys (500 000 cartes), Sainsbury's, Woolworths (14 M) : la passerelle fixe l'exposition, la notification arrive après."
+    },
+    {
+      "label": "Le bord du réseau redevient un choix d'architecture",
+      "category": "devops",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "momentum": "montant",
+      "note": "pfw rend le pare-feu Linux scriptable, Kyber pousse la réactivité dans Postgres : le périmètre redevient du code versionné, donc à relire."
+    },
+    {
+      "label": "La dette de dépendance se paie au déploiement",
+      "category": "devops",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "momentum": "nouveau",
+      "note": "Les SDK Anthropic et OpenAI gonflent un binaire Go de 75 Mo, Fibmalloc vise le plus rapide : la dette se paie à chaque déploiement."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "momentum": "montant",
-      "note": "Atari ST en MeshCore LoRa, GTA III sur N-Gage via re3, macOS 27.2.1 sur Raspberry Pi 5 : le vieux silicium rejoue l'époque."
+      "note": "Open 486, Tiny BASIC sur Arduino, Game Boy en tableau de bord, mort de Christopher Curry (Acorn, ARM) : le vieux silicium rejoue l'époque."
     },
     {
-      "label": "Le verrou cède par la mécanique",
+      "label": "Le SDR sort du banc et devient émetteur",
       "category": "diy",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "momentum": "nouveau",
+      "note": "SoapyFL2K fait trois émetteurs d'un adaptateur VGA, le CR-8 à 650 $ radiogoniomètre sur une voiture : la radio logicielle quitte le banc."
+    },
+    {
+      "label": "Le cadran et le firmware reprennent la main",
+      "category": "diy",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "momentum": "montant",
-      "note": "macOS 27.2.1 revendiqué sur un Raspberry Pi 5 de 8 Go, sans VM ni thème : Project Malum contourne le matériel Apple par le logiciel."
+      "note": "HIFI80SDR simule une chaîne hi-fi 80s sur RTL-SDR, un 16×2 devient afficheur graphique, OpenOSC refait le firmware des Zoyi."
     },
     {
       "label": "La responsabilité corporate redevient publique",
       "category": "societe",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "momentum": "montant",
-      "note": "Paie algorithmique dans le soin, +42 % pour encadrer, GitHub Sponsors qui doit des milliers de dollars : la valeur bouge sans négociation."
+      "note": "Meta écope de 275 M€ en France, la loi Résilience transpose NIS2 : l'amende chiffre la faute, le texte impose la transparence après fuite."
     },
     {
-      "label": "L'identité en ligne devient le point de contrôle",
+      "label": "La plateforme exécute la décision du juge",
       "category": "societe",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
       "momentum": "nouveau",
-      "note": "Inde lie WhatsApp, Telegram et Signal à la SIM dès 2027, la France relance le avant-15 ans, TRACE Act vise les modèles ouverts."
+      "note": "Un tribunal espagnol somme Proton de bloquer pour LaLiga, Amazon mobilise ses clients contre Intro 518 : le juge passe par la plateforme."
     }
   ],
   "watchlist": [
@@ -178,60 +185,60 @@
       "note": "StormBamboo exploite l'aide aux sinistrés du Népal et du Tibet pour livrer Sliver à 200+ organisations : l'urgence humanitaire comme vecteur."
     },
     {
-      "label": "L'euro numérique sous smartphone verrouillé",
-      "category": "societe",
-      "since": "2026-12-12",
-      "note": "Bruxelles donne son feu vert, mais la souveraineté s'arrête au duopole Google/Apple qui tient l'interrupteur du téléphone."
-    },
-    {
       "label": "Le raisonnement caché comme opacité mesurable",
       "category": "ia",
       "since": "2026-12-11",
-      "note": "Claude invente une langue, une linguiste hors d'Anthropic la décode : la dissimulation devient un artefact observable, donc auditable."
+      "note": "DenyBench voit des réponses incohérentes d'un retry à l'autre : la dissimulation devient un artefact observable, donc auditable."
     },
     {
-      "label": "L'écran recule au profit du cadran",
-      "category": "diy",
-      "since": "2026-12-15",
-      "note": "Numitron RCA DR2010 et cadrans analogiques sur e-ink : l'objet physique redevient le point d'entrée, l'écran un afficheur parmi d'autres."
+      "label": "L'attaque vide les rayons",
+      "category": "societe",
+      "since": "2026-12-16",
+      "note": "Woolworths perd 14 M de clients et ses rayons se vident : le cyber cesse de s'arrêter au SI pour atteindre la logistique et l'étal."
     },
     {
-      "label": "La mise à jour qui empêche de démarrer",
+      "label": "Le projet abandonné laisse la dette",
       "category": "devops",
-      "since": "2026-12-15",
-      "note": "Les Windows 11 patchés depuis le 28 octobre bouclent sur un vieux pilote de gravure : le correctif devient lui-même une identité à risque."
+      "since": "2026-12-16",
+      "note": "Oracle lâche l'équipe VirtualBox après OpenOffice : les mainteneurs partent avant les utilisateurs, et personne ne reprend le programme."
     },
     {
-      "label": "La banque expose un serveur MCP",
-      "category": "ia",
-      "since": "2026-12-15",
-      "note": "Nubank publie une interface agent pour ses services : si un secteur régulé ouvre ce point d'entrée, le connecteur devient l'API de demain."
+      "label": "Le profilage de masse à seize dollars",
+      "category": "societe",
+      "since": "2026-12-16",
+      "note": "Un agent à 16 $ surclasse des enquêteurs sur données publiques : le renseignement privé devient un service à l'unité, sans mandat."
+    },
+    {
+      "label": "Le tri machine redevient une hypothèse",
+      "category": "diy",
+      "since": "2026-12-16",
+      "note": "Cold Case SETI rouvre 47 M de hits écartés par Breakthrough Listen : les filtres automatiques redeviennent des objets à auditer."
     }
   ],
   "tensions": [
     {
       "label": "Preuve revendiquée vs preuve rejouée",
-      "note": "OXIL annonce 24 s sur 1 M de tokens, Cam396 fait tourner macOS sur un Pi 5, Sid.ai avance quinze jours d'internet : le rejeu sépare la promesse du résultat."
+      "note": "OpenAI revendique Beal, Copilot Fusion 41 % d'énergie en moins, Fibmalloc le plus rapide : le rejeu par les pairs sépare la démonstration du communiqué."
     },
     {
       "label": "Le volume vs l'attention",
-      "note": "Les modèles produisent un internet tous les quinze jours quand les jeunes publics se détournent du synthétique et que le DIY remet des boutons physiques : l'audience mesure l'interchangeabilité."
+      "note": "Les modèles produisent un internet tous les quinze jours quand les jeunes publics se détournent du synthétique et que le DIY remet des boutons physiques."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "hotd0g reste sans correctif iOS, Windows 11 boucle au démarrage, Akira est saisi mais crédité de 12 000 victimes : couper et restreindre précèdent la rustine."
+      "note": "NemesIIS infecte 6 000 IIS seul, un rançongiciel chiffre en moins d'une minute, Citrix tombe en six heures : la rotation des clés se compte en jours."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Claude Duet s'ouvre à 150 pays, Nubank publie un MCP, quand AI Hulud infecte 400 dépôts et que zotero-mcp est piégé : la confiance tient au connecteur, pas au modèle."
+      "note": "Perplexity ouvre un navigateur à son agent, Legora l'audite en production, quand AI Hulud infecte 400 dépôts : la confiance tient à la session, pas au modèle."
     },
     {
-      "label": "Le local émancipateur vs le local invérifiable",
-      "note": "macOS sur Raspberry Pi 5, Atari ST en LoRa, GTA III sur N-Gage : l'ouverture libère du cloud mais reste sans protocole de rejeu publié hors du banc."
+      "label": "L'ouverture émancipatrice vs la surveillance de masse",
+      "note": "Une pétition défend les poids ouverts au Congrès pendant qu'un agent à 16 $ profile des individus : le même outil libère et surveille."
     },
     {
-      "label": "L'IA remède d'État vs l'IA menace d'État",
-      "note": "Trump commande des défenses dopées à l'IA après les attaques sur une douzaine d'États, Scott-Railton dit à Bruxelles que l'IA aggrave le spyware : même outil, deux récits."
+      "label": "La sobriété affichée vs la dette cachée",
+      "note": "Copilot Fusion annonce 41 % d'énergie en moins sur son banc quand les SDK gonflent un binaire de 75 Mo et que ChatGPT mutualise ses quotas."
     }
   ]
 }

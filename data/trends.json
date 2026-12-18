@@ -4,121 +4,121 @@
       "label": "La recherche LLM change d'instruments",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "momentum": "montant",
-      "note": "DeepSeek Flash revendique deux bancs le même jour, la radiologie échoue sur 81-93 % des CT, GitHub publie ses evals : le réel tranche."
+      "last_seen": "2026-12-18",
+      "momentum": "stable",
+      "note": "Astra revendique 4 PIN sur 5 sans banc rejoué, l'attaque crypto « générée par IA » reste impraticable : le réel tranche encore."
     },
     {
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "momentum": "montant",
-      "note": "Fable découvre deux glitches inédits, des jeux-leurres dans AWS piègent les agents attaquants : le cadre remplace le score."
+      "last_seen": "2026-12-18",
+      "momentum": "stable",
+      "note": "L'expérience Fortune 500 : des agents téléchargent des paquets piégés sans dépôt compromis ni instruction modifiée."
     },
     {
-      "label": "Les poids ouverts cherchent des rails vérifiables",
+      "label": "La délégation par défaut devient la règle",
       "category": "ia",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
-      "momentum": "montant",
-      "note": "LoomNano, llama.cpp en double GPU, Opensky : l'ouverture se démontre sur la manière de servir le contexte, pas sur le slogan."
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "momentum": "nouveau",
+      "note": "openpilot 1.0 confie vitesse, frein et arrêt au modèle par défaut : ce qui est délégué par défaut est ce qu'on cesse de vérifier."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "momentum": "montant",
-      "note": "vCenter exploité en attaque assistée par IA, 339 dépôts piégés par des loaders déclenchés par agent : l'agent est l'arme et la cible."
+      "note": "Le DOJ voit son alerte d'urgence fédérale compromise par des outils assistés par IA, WeChat tombe en zero-click Candiru."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "momentum": "montant",
-      "note": "Dirty Wrap : blacklister kTLS ne suffit pas, Cisco ASA sans contournement, CISA demande de chasser les comptes fantômes avant le patch."
+      "note": "Drupal JSON:API, Barracuda en root avec logs effacés, Cisco ASA avant l'échéance CISA du 19, IIS2Bleed impose la rotation des secrets."
     },
     {
       "label": "L'IA offensive passe de la démo à l'exploit fiable",
       "category": "infosec",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "momentum": "stable",
-      "note": "VMware vCenter tombe en attaque assistée par IA, trois CVSS 10.0 exploités le même jour : l'exploit assisté n'est plus une démo."
+      "note": "Le DOJ cède à des outils assistés par IA, mais l'attaque crypto « générée par IA » reste impraticable : la démo ne fait pas l'exploit."
     },
     {
       "label": "La chaîne de build devient le point de rupture",
       "category": "infosec",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "momentum": "nouveau",
-      "note": "Julia perd 4 clés AWS et 2 tokens PyPI, Redis voit sa clé de signature Linux visée, Shellpanel détourne GitHub CI : le secret est la cible."
-    },
-    {
-      "label": "Le ver se propage sans opérateur",
-      "category": "infosec",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "momentum": "stable",
-      "note": "Shellpanel lance des scans CI quasi continus, 339 dépôts piégés six mois par des loaders : l'automatisation persiste sans main humaine."
+      "last_seen": "2026-12-18",
+      "momentum": "montant",
+      "note": "Node.js JSON.parse en RCE non authentifiée, PHP 15 failles dont des bugs de vingt ans, Dirty Wrap en PoC public sous 24 h."
     },
     {
       "label": "La dette de dépendance se paie au déploiement",
       "category": "devops",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "momentum": "montant",
-      "note": "Xbox réécrit en Rust, le linker se découple de la libc, Firefox passe par un curl|sh : retirer une couche plutôt que la payer."
+      "note": "Fyne s'affranchit de cgo via purego, plus rapide à compiler mais pas à l'écran : la couche retirée est celle qu'on ne vérifie plus."
     },
     {
       "label": "Le projet abandonné laisse la dette",
       "category": "devops",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "momentum": "montant",
-      "note": "VirtualBox 7.2.24 réduit aux correctifs, Xorg 26.1.0 sans relève, départs de mainteneurs : les utilisateurs restent après les mainteneurs."
+      "note": "Cloudflare et OpenDNS coupent leurs DNS publics belges, Windows 11 exige une réinstallation, la Stadia ne revit que par un firmware publié."
+    },
+    {
+      "label": "La confiance se déplace vers le script d'installation",
+      "category": "devops",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "momentum": "nouveau",
+      "note": "Mozilla remplace dépôts et clés par un unique curl|sh, confirmé deux jours de suite : la confiance se déplace vers un script non vérifié."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-17",
-      "momentum": "montant",
-      "note": "Cyberdeck en Polly Pocket, moteur fusée imprimé qui ne fond pas, toner transfer : taille, chaleur et papier font le cahier des charges."
+      "last_seen": "2026-12-18",
+      "momentum": "stable",
+      "note": "Manette Stadia sauvée par un pont Bluetooth, bouton USB en boîtier industriel, Polly Pocket : la coque porte la valeur."
     },
     {
       "label": "Le SDR sort du banc et devient émetteur",
       "category": "diy",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "momentum": "montant",
-      "note": "SondeHunter, MultiScan et JR-D font du dongle une station Android ; Flipper One et SDR32 se posent en héritiers du RTL2832U."
+      "note": "L'ESP32-S3 passe du récepteur SDR au modem LTE, testé en enceinte blindée : le matériel banalisé devient instrument, sous contrainte FCC."
     },
     {
       "label": "La responsabilité corporate redevient publique",
       "category": "societe",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "momentum": "montant",
-      "note": "Google paie 1 Md$ à la FTC et laisse les écoles couper son mode IA, Anna's Archive perd ses serveurs, Toronto gèle les data centres."
+      "note": "Bruxelles inflige 1,91 Md€ à TikTok pour design addictif, Google paie 1 Md$ à la FTC : le mineur devient le point d'appui de la sanction."
     },
     {
       "label": "La vie privée devient une variable d'ajustement",
       "category": "societe",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "momentum": "nouveau",
-      "note": "Canada C-22, Finlande amende sa constitution, Russie plafonne à 50 Go : le NIST Privacy Framework 1.1 outille ce que les États relâchent."
+      "last_seen": "2026-12-18",
+      "momentum": "stable",
+      "note": "NIS2 ouvre un canal à la victime, le BGH réduit le droit d'auteur à la finalité de la copie : le cadre outille ce que les juges arbitrent."
     },
     {
       "label": "L'urgence cyber devient un réflexe d'État",
       "category": "societe",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "momentum": "nouveau",
-      "note": "Missouri décréte l'état d'urgence, la Virginie mobilise sans intrusion établie, l'UE sanctionne l'unité Shahid Kaveh : l'État répond vite."
+      "last_seen": "2026-12-18",
+      "momentum": "stable",
+      "note": "Le système d'alerte d'urgence du DOJ est compromis, NIS2 précise le canal victime : l'État outille et encaisse dans le même mouvement."
     }
   ],
   "watchlist": [
@@ -126,13 +126,31 @@
       "label": "Les jeux-leurres comme détection",
       "category": "infosec",
       "since": "2026-12-17",
-      "note": "Des jeux-leurres dans AWS promettent des identifiants admin aux agents attaquants : le temps et l'énergie gaspillés deviennent signal de détection."
+      "note": "L'expérience Fortune 500 confirme le fil : l'agent installe le paquet piégé sans qu'aucune instruction ne change, le leurre devient capteur."
+    },
+    {
+      "label": "L'agent trouve l'inattendu hors du cadre",
+      "category": "ia",
+      "since": "2026-12-17",
+      "note": "Astra lit un PIN dans un mouvement de pouce, Fable trouvait des glitches inédits : la valeur est ce qu'il trouve hors du chemin prévu."
+    },
+    {
+      "label": "Le geste devient un canal de fuite",
+      "category": "ia",
+      "since": "2026-12-18",
+      "note": "Un PIN déduit de 4 vidéos sur 5 sans écran visible : le mouvement, le reflet, la latence deviennent des canaux qu'on n'a pas comptés."
     },
     {
       "label": "La loi devient un objet formel vérifiable",
       "category": "societe",
       "since": "2026-12-17",
-      "note": "Une preuve LEAN compile les failles fiscales de 202 pays, des humains vérifient les candidats : le droit devient un artefact à rejouer."
+      "note": "Une preuve LEAN compile les failles fiscales de 202 pays : le droit devient un artefact à rejouer, comme un banc."
+    },
+    {
+      "label": "Le droit d'auteur réduit à la finalité de la copie",
+      "category": "societe",
+      "since": "2026-12-18",
+      "note": "L'affaire Laion devant le BGH : interdire l'usage des œuvres pour entraîner se réduit à négocier la finalité de la copie."
     },
     {
       "label": "Les villes gèlent les data centres",
@@ -141,67 +159,49 @@
       "note": "Toronto approuve un moratoire d'un an : l'IA rencontre la limite physique et politique du foncier avant celle du calcul."
     },
     {
-      "label": "Le curl|sh redevient la norme d'installation",
-      "category": "devops",
-      "since": "2026-12-17",
-      "note": "Mozilla remplace dépôts et clés par un unique curl|sh : la simplicité revient au prix de la chaîne de confiance, au moment où le build est attaqué."
-    },
-    {
-      "label": "L'agent trouve l'inattendu hors du cadre",
-      "category": "ia",
-      "since": "2026-12-17",
-      "note": "Fable découvre deux glitches inédits de Rise of the Underminer : la valeur de l'agent est ce qu'il trouve hors du chemin prévu, pas son score."
-    },
-    {
-      "label": "La puce Wi-Fi devient récepteur SDR",
-      "category": "diy",
-      "since": "2026-12-17",
-      "note": "BirriaSDR transforme le MT7921AU du Flipper One en SDR 2,4/5/6 GHz : le matériel banalisé devient instrument d'écoute, au prix du Wi-Fi."
-    },
-    {
       "label": "L'attaque vide les rayons",
       "category": "societe",
       "since": "2026-12-16",
-      "note": "Woolworths perd 14 M de clients, les portails chômage du Missouri et de la Virginie tombent : le cyber atteint le service au citoyen."
+      "note": "Le système d'alerte d'urgence du DOJ est compromis, Woolworths perd 14 M de clients : le cyber atteint le service au citoyen."
     },
     {
-      "label": "Le raisonnement caché comme opacité mesurable",
-      "category": "ia",
-      "since": "2026-12-11",
-      "note": "DenyBench voit des réponses incohérentes d'un retry à l'autre, l'audit radiologie 81-93 % d'échec : ce qu'on ne mesure pas reste caché."
+      "label": "L'entropie physique comme service",
+      "category": "diy",
+      "since": "2026-12-18",
+      "note": "Un compteur Geiger distribue du hasard nucléaire à 25 ticks par minute : le vrai aléa se paie en lenteur."
     }
   ],
   "tensions": [
     {
       "label": "Preuve revendiquée vs preuve rejouée",
-      "note": "DeepSeek Flash revendique deux scores le même jour sur deux bancs différents, Opensky n'a pas été rejoué, la radiologie échoue sur 81-93 % des CT : le réel sépare la démonstration du communiqué."
+      "note": "Astra annonce 4 PIN sur 5 sans protocole détaillé, l'attaque crypto « générée par IA » reste impraticable, DeepSeek revendiquait deux bancs le même jour : le réel sépare la démonstration du communiqué."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "Dirty Wrap a son PoC public en moins de 24 heures, Cisco ASA, VMware vCenter et SAP tombent en CVSS 10.0, quand CISA demande de chasser les comptes fantômes : la fenêtre se compte en heures."
+      "note": "Drupal, Barracuda, Cisco et HTTP.sys exploités en rafale, Dirty Wrap en PoC sous 24 h, échéance CISA le 19 décembre : la fenêtre se compte en heures, la remédiation en redémarrages."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Fable découvre seul des glitches inédits et des jeux-leurres piègent les agents attaquants, pendant que 339 dépôts sont infectés par des loaders déclenchés par agent : la confiance tient au cadre."
+      "note": "openpilot confie la vitesse au modèle et des agents de Fortune 500 installent des paquets piégés sans qu'aucune instruction ne change : la confiance tient au cadre, pas au score."
     },
     {
       "label": "Simplifier la chaîne vs la sécuriser",
-      "note": "Xbox en Rust, linker découplé de la libc, Firefox en curl|sh, au moment où Julia, Redis et Shellpanel montrent que le build est la brèche : la couche retirée est celle qu'on ne vérifie plus."
+      "note": "Mozilla en curl|sh, Fyne sans cgo, pendant que Node.js JSON.parse tombe en RCE non authentifiée et que PHP corrige des bugs de vingt ans : la couche retirée est celle qu'on ne vérifie plus."
     },
     {
-      "label": "L'urgence déclarée vs l'intrusion établie",
-      "note": "Le Missouri décréte l'état d'urgence sur des attaques aux portails chômage quand la Virginie précise que son système n'a pas été compromis : la déclaration précède la preuve."
+      "label": "Le service retiré vs l'utilisateur restant",
+      "note": "Cloudflare et OpenDNS coupent leurs DNS belges, Windows 11 exige une réinstallation, la Stadia ne revit que par un firmware : le retrait se décide en haut, la dette reste en bas."
     },
     {
-      "label": "La vie privée comme droit vs variable d'ajustement",
-      "note": "Canada C-22, Finlande qui amende sa constitution, Russie qui plafonne le trafic étranger à 50 Go, face au NIST Privacy Framework 1.1 : le cadre outille ce que les États relâchent."
+      "label": "Sanction négociée vs sanction contestée",
+      "note": "Bruxelles inflige 1,91 Md€ à TikTok qui annonce un recours, Google paie 1 Md$ à la FTC et transforme l'amende en concession produit : le mineur rend la sanction tenable, le montant en devient l'unité."
     }
   ],
   "strategy_notes": [
-    "Le banc maison revient : DeepSeek publie deux scores le même jour sur deux bancs, Opensky n'est pas rejoué, BirriaSDR se démontre en vidéo — demander le rejeu avant de reprendre le chiffre.",
-    "La chaîne de build est le nouveau périmètre : Julia (clés AWS), Redis (clé de signature Linux), Shellpanel et 339 dépôts piégés six mois — la remédiation se compte en rotations de secrets, pas en patchs.",
-    "Le retrait d'une couche est ambigu : Xbox en Rust et Firefox en curl|sh simplifient, mais le curl|sh déplace la confiance vers un script non vérifié au moment où le build est attaqué.",
-    "L'urgence précède l'intrusion : le Missouri décréte l'état d'urgence quand la Virginie précise que son système chômage n'a pas été compromis — distinguer la déclaration de l'incident établi."
+    "Le geste et le défaut sont les deux nouveaux vecteurs : Astra lit un PIN dans un mouvement de pouce, openpilot confie la vitesse par défaut — demander le protocole avant de reprendre le chiffre.",
+    "La chaîne d'outils est le périmètre du jour : Node.js JSON.parse en RCE non authentifiée, PHP 15 failles dont des bugs de vingt ans, Dirty Wrap en PoC 24 h — la remédiation se compte en redémarrages.",
+    "Les agents téléchargent : l'expérience Fortune 500 montre des paquets piégés installés sans dépôt compromis ni instruction modifiée — le contrôle doit porter sur ce que l'agent installe, pas sur ce qu'il lit.",
+    "Deux modèles de sanction s'ouvrent : TikTok conteste et ira en recours, Google négocie et transforme l'amende en concession produit — suivre laquelle devient la norme."
   ],
-  "updated_at": "2026-12-17"
+  "updated_at": "2026-12-18"
 }

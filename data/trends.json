@@ -1,207 +1,201 @@
 {
   "themes": [
     {
-      "label": "La recherche LLM change d'instruments",
+      "label": "La délégation par défaut devient la règle",
       "category": "ia",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "momentum": "stable",
-      "note": "Astra revendique 4 PIN sur 5 sans banc rejoué, l'attaque crypto « générée par IA » reste impraticable : le réel tranche encore."
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "momentum": "montant",
+      "note": "Skydive pilote le Mac à la voix et à l'écran, Claude allège les harnais, Paradox impose l'IA : le délégué par défaut cesse d'être vérifié."
     },
     {
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "momentum": "stable",
-      "note": "L'expérience Fortune 500 : des agents téléchargent des paquets piégés sans dépôt compromis ni instruction modifiée."
+      "last_seen": "2026-12-19",
+      "momentum": "montant",
+      "note": "Les garde-fous IA sont déployés, allumés, déclarés terminés, mais presque aucun n'a affronté une vraie injection de prompt."
     },
     {
-      "label": "La délégation par défaut devient la règle",
+      "label": "L'IA devient obligation, pas outil",
       "category": "ia",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "momentum": "nouveau",
-      "note": "openpilot 1.0 confie vitesse, frein et arrêt au modèle par défaut : ce qui est délégué par défaut est ce qu'on cesse de vérifier."
+      "note": "Paradox impose l'IA générative à ses devs, un agent reconstruit 1 500 pages de wiki depuis le binaire compilé : compiler ne protège plus."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "momentum": "montant",
-      "note": "Le DOJ voit son alerte d'urgence fédérale compromise par des outils assistés par IA, WeChat tombe en zero-click Candiru."
+      "note": "LiteLLM expose les clés API des fournisseurs d'IA, Palo Alto rachète Clutch pour découvrir les agents : la passerelle devient le coffre."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-18",
-      "momentum": "montant",
-      "note": "Drupal JSON:API, Barracuda en root avec logs effacés, Cisco ASA avant l'échéance CISA du 19, IIS2Bleed impose la rotation des secrets."
+      "last_seen": "2026-12-19",
+      "momentum": "stable",
+      "note": "CISA ajoute 21 failles KEV, Drupal au 20 décembre, Barracuda prévient que le patch n'efface pas les modifications de l'attaquant."
     },
     {
       "label": "L'IA offensive passe de la démo à l'exploit fiable",
       "category": "infosec",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "momentum": "stable",
-      "note": "Le DOJ cède à des outils assistés par IA, mais l'attaque crypto « générée par IA » reste impraticable : la démo ne fait pas l'exploit."
+      "note": "La faille Drupal trouvée par Anthropic est déjà attaquée dans la nature : l'IA trouve, l'attaquant exploite dans la même fenêtre."
     },
     {
-      "label": "La chaîne de build devient le point de rupture",
+      "label": "Le poste de travail reste le maillon faible",
       "category": "infosec",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "momentum": "montant",
-      "note": "Node.js JSON.parse en RCE non authentifiée, PHP 15 failles dont des bugs de vingt ans, Dirty Wrap en PoC public sous 24 h."
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "momentum": "nouveau",
+      "note": "Candiru zero-click sur WeChat, hotd0g sans correctif d'iOS 15 à 27.3, securityd livrait la clé maître : le processus voisin est le vecteur."
     },
     {
-      "label": "La dette de dépendance se paie au déploiement",
+      "label": "L'identité remplace la charge",
+      "category": "infosec",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "momentum": "nouveau",
+      "note": "1Password tombe sur un faux entretien, Com extorque via identités et cloud sans rançongiciel : l'accès est devenu le butin."
+    },
+    {
+      "label": "La mise à jour redevient l'étape risquée",
       "category": "devops",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "momentum": "montant",
-      "note": "Fyne s'affranchit de cgo via purego, plus rapide à compiler mais pas à l'écran : la couche retirée est celle qu'on ne vérifie plus."
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "momentum": "nouveau",
+      "note": "NTFS-3G corrige deux régressions de novembre, KB5135566 échoue à 99 % sur Windows 11 : le correctif arrive après le défaut."
     },
     {
       "label": "Le projet abandonné laisse la dette",
       "category": "devops",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "momentum": "montant",
-      "note": "Cloudflare et OpenDNS coupent leurs DNS publics belges, Windows 11 exige une réinstallation, la Stadia ne revit que par un firmware publié."
-    },
-    {
-      "label": "La confiance se déplace vers le script d'installation",
-      "category": "devops",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "momentum": "nouveau",
-      "note": "Mozilla remplace dépôts et clés par un unique curl|sh, confirmé deux jours de suite : la confiance se déplace vers un script non vérifié."
+      "note": "OpenProfalux, CFW Sony, Hackintosh sur Pi 5 : quand le service est coupé, le firmware redevient le recours, au prix de la brique."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-18",
-      "momentum": "stable",
-      "note": "Manette Stadia sauvée par un pont Bluetooth, bouton USB en boîtier industriel, Polly Pocket : la coque porte la valeur."
+      "last_seen": "2026-12-19",
+      "momentum": "montant",
+      "note": "OpenProfalux rejoue Somfy RTS et CAME, le Hackintosh revit sur Pi 5, FlipTrack tient 50×9 points avec 9 solénoïdes."
     },
     {
       "label": "Le SDR sort du banc et devient émetteur",
       "category": "diy",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "momentum": "montant",
-      "note": "L'ESP32-S3 passe du récepteur SDR au modem LTE, testé en enceinte blindée : le matériel banalisé devient instrument, sous contrainte FCC."
+      "note": "OpenProfalux décode les volets Profalux en 868 MHz avec ESP32 et CC1101, sans cloud ni passerelle : la radio domestique se rejoue en local."
     },
     {
-      "label": "La responsabilité corporate redevient publique",
-      "category": "societe",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
-      "momentum": "montant",
-      "note": "Bruxelles inflige 1,91 Md€ à TikTok pour design addictif, Google paie 1 Md$ à la FTC : le mineur devient le point d'appui de la sanction."
+      "label": "La contrainte matérielle se déplace vers le logiciel",
+      "category": "diy",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "momentum": "nouveau",
+      "note": "FlipTrack, TableTop-Beamer, suiveur de ligne entraîné en simulation : moins de capteurs, plus de politique apprise, le hardware s'efface."
     },
     {
-      "label": "La vie privée devient une variable d'ajustement",
+      "label": "Le contrôle d'usage remplace la propriété",
       "category": "societe",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "momentum": "stable",
-      "note": "NIS2 ouvre un canal à la victime, le BGH réduit le droit d'auteur à la finalité de la copie : le cadre outille ce que les juges arbitrent."
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "momentum": "nouveau",
+      "note": "NVIDIA louerait ses puces pour garder la main, l'EFF retire les résumés IA, l'Enshittification Index documente le service qui empire."
     },
     {
-      "label": "L'urgence cyber devient un réflexe d'État",
+      "label": "L'identité vérifiée devient un actif coté",
       "category": "societe",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "momentum": "stable",
-      "note": "Le système d'alerte d'urgence du DOJ est compromis, NIS2 précise le canal victime : l'État outille et encaisse dans le même mouvement."
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "momentum": "nouveau",
+      "note": "Des habilitations Navy vendues 3 500 $ pièce, Clutch racheté ~500 M$ pour découvrir les agents : la confiance administrative se cote."
     }
   ],
   "watchlist": [
     {
-      "label": "Les jeux-leurres comme détection",
+      "label": "Les garde-fous IA jamais éprouvés",
       "category": "infosec",
-      "since": "2026-12-17",
-      "note": "L'expérience Fortune 500 confirme le fil : l'agent installe le paquet piégé sans qu'aucune instruction ne change, le leurre devient capteur."
+      "since": "2026-12-19",
+      "note": "Garde-fous déployés et déclarés terminés sans avoir affronté une vraie injection : le premier test réel sera le premier incident."
+    },
+    {
+      "label": "Le correctif n'efface pas l'attaquant",
+      "category": "infosec",
+      "since": "2026-12-19",
+      "note": "Barracuda prévient que le patch n'efface pas les modifications de l'attaquant : patcher ne suffit plus, il faudra prouver l'état sain."
     },
     {
       "label": "L'agent trouve l'inattendu hors du cadre",
       "category": "ia",
       "since": "2026-12-17",
-      "note": "Astra lit un PIN dans un mouvement de pouce, Fable trouvait des glitches inédits : la valeur est ce qu'il trouve hors du chemin prévu."
+      "note": "Un agent reconstruit 1 500 pages de wiki depuis le binaire compilé : la valeur est ce qu'il trouve hors du chemin prévu."
     },
     {
       "label": "Le geste devient un canal de fuite",
       "category": "ia",
       "since": "2026-12-18",
-      "note": "Un PIN déduit de 4 vidéos sur 5 sans écran visible : le mouvement, le reflet, la latence deviennent des canaux qu'on n'a pas comptés."
+      "note": "Skydive pilote le Mac en regardant l'écran et en écoutant la voix : ce que l'agent perçoit devient ce qu'il peut exfiltrer."
     },
     {
-      "label": "La loi devient un objet formel vérifiable",
-      "category": "societe",
-      "since": "2026-12-17",
-      "note": "Une preuve LEAN compile les failles fiscales de 202 pays : le droit devient un artefact à rejouer, comme un banc."
-    },
-    {
-      "label": "Le droit d'auteur réduit à la finalité de la copie",
-      "category": "societe",
-      "since": "2026-12-18",
-      "note": "L'affaire Laion devant le BGH : interdire l'usage des œuvres pour entraîner se réduit à négocier la finalité de la copie."
-    },
-    {
-      "label": "Les villes gèlent les data centres",
-      "category": "societe",
-      "since": "2026-12-17",
-      "note": "Toronto approuve un moratoire d'un an : l'IA rencontre la limite physique et politique du foncier avant celle du calcul."
-    },
-    {
-      "label": "L'attaque vide les rayons",
-      "category": "societe",
-      "since": "2026-12-16",
-      "note": "Le système d'alerte d'urgence du DOJ est compromis, Woolworths perd 14 M de clients : le cyber atteint le service au citoyen."
-    },
-    {
-      "label": "L'entropie physique comme service",
+      "label": "Le Hackintosh renaît par ARM",
       "category": "diy",
-      "since": "2026-12-18",
-      "note": "Un compteur Geiger distribue du hasard nucléaire à 25 ticks par minute : le vrai aléa se paie en lenteur."
+      "since": "2026-12-19",
+      "note": "Jeff Geerling fait démarrer macOS sur son Pi 5, projet open source et rejouable : la convergence ARM rouvre une porte fermée par Apple Silicon."
+    },
+    {
+      "label": "La simulation remplace le prototype",
+      "category": "diy",
+      "since": "2026-12-19",
+      "note": "Un suiveur de ligne entraîné en Soft-Actor Critic sans robot physique : le sim-to-real devient accessible au bricoleur."
+    },
+    {
+      "label": "L'analyse statique par défaut rate la classe locale",
+      "category": "devops",
+      "since": "2026-12-19",
+      "note": "CodeQL par défaut suffit souvent mais décroche sur la classe de bugs propre au codebase : la requête maison devient le vrai périmètre."
     }
   ],
   "tensions": [
     {
-      "label": "Preuve revendiquée vs preuve rejouée",
-      "note": "Astra annonce 4 PIN sur 5 sans protocole détaillé, l'attaque crypto « générée par IA » reste impraticable, DeepSeek revendiquait deux bancs le même jour : le réel sépare la démonstration du communiqué."
+      "label": "L'agent collègue vs l'agent suspect",
+      "note": "Skydive pilote le Mac à la voix, Claude allège les harnais, Paradox impose l'IA, pendant que des agents installent des paquets piégés : la confiance tient au cadre, pas au score."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "Drupal, Barracuda, Cisco et HTTP.sys exploités en rafale, Dirty Wrap en PoC sous 24 h, échéance CISA le 19 décembre : la fenêtre se compte en heures, la remédiation en redémarrages."
-    },
-    {
-      "label": "L'agent collègue vs l'agent suspect",
-      "note": "openpilot confie la vitesse au modèle et des agents de Fortune 500 installent des paquets piégés sans qu'aucune instruction ne change : la confiance tient au cadre, pas au score."
+      "note": "CISA ajoute 21 failles KEV et fixe Drupal au 20 décembre, Barracuda prévient que le patch n'efface pas l'attaquant : la fenêtre se compte en heures, la remédiation en redémarrages."
     },
     {
       "label": "Simplifier la chaîne vs la sécuriser",
-      "note": "Mozilla en curl|sh, Fyne sans cgo, pendant que Node.js JSON.parse tombe en RCE non authentifiée et que PHP corrige des bugs de vingt ans : la couche retirée est celle qu'on ne vérifie plus."
+      "note": "Claude retire des étapes, CodeQL par défaut rate la classe locale, NTFS-3G corrige des régressions de novembre : la couche supprimée est celle qu'on ne vérifie plus."
     },
     {
       "label": "Le service retiré vs l'utilisateur restant",
-      "note": "Cloudflare et OpenDNS coupent leurs DNS belges, Windows 11 exige une réinstallation, la Stadia ne revit que par un firmware : le retrait se décide en haut, la dette reste en bas."
+      "note": "OpenProfalux, CFW Sony, Hackintosh sur Pi 5 : le fabricant coupe le service ou verrouille l'appareil, l'utilisateur flashe et assume le risque de brique."
     },
     {
-      "label": "Sanction négociée vs sanction contestée",
-      "note": "Bruxelles inflige 1,91 Md€ à TikTok qui annonce un recours, Google paie 1 Md$ à la FTC et transforme l'amende en concession produit : le mineur rend la sanction tenable, le montant en devient l'unité."
+      "label": "Contrôle d'usage vs autonomie de l'utilisateur",
+      "note": "NVIDIA louerait ses puces pour garder la main, l'EFF retire les résumés IA, l'Enshittification Index documente le service qui empire : qui signe l'autorisation devient l'enjeu."
+    },
+    {
+      "label": "Vérifier l'identité vs la vendre",
+      "note": "Des habilitations Navy se vendent 3 500 $ pièce, 1Password tombe sur un faux entretien, Clutch est racheté ~500 M$ : l'identité vérifiée devient un actif coté, donc falsifiable."
     }
   ],
   "strategy_notes": [
-    "Le geste et le défaut sont les deux nouveaux vecteurs : Astra lit un PIN dans un mouvement de pouce, openpilot confie la vitesse par défaut — demander le protocole avant de reprendre le chiffre.",
-    "La chaîne d'outils est le périmètre du jour : Node.js JSON.parse en RCE non authentifiée, PHP 15 failles dont des bugs de vingt ans, Dirty Wrap en PoC 24 h — la remédiation se compte en redémarrages.",
-    "Les agents téléchargent : l'expérience Fortune 500 montre des paquets piégés installés sans dépôt compromis ni instruction modifiée — le contrôle doit porter sur ce que l'agent installe, pas sur ce qu'il lit.",
-    "Deux modèles de sanction s'ouvrent : TikTok conteste et ira en recours, Google négocie et transforme l'amende en concession produit — suivre laquelle devient la norme."
+    "Trois mouvements convergent vers le défaut : Skydive pilote le Mac, Claude allège les harnais, Paradox impose l'IA — demander ce qui reste vérifié quand la couche est retirée.",
+    "L'accès est le nouveau butin : LiteLLM expose les clés API, 1Password tombe sur un faux entretien, Com extorque sans rançongiciel — suivre les passerelles IA comme des coffres.",
+    "Le correctif ne nettoie plus : Barracuda prévient que le patch n'efface pas l'attaquant, NTFS-3G corrige des régressions de novembre — vérifier ce que la release a touché.",
+    "Le firmware libre devient le recours par défaut : OpenProfalux sans cloud, CFW Sony, Hackintosh sur Pi 5 — la reprise en main se paie en risque de brique."
   ],
-  "updated_at": "2026-12-18"
+  "updated_at": "2026-12-19"
 }

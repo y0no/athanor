@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "synthesis": {
-    "headline": "La confiance se déplace vers ce qu'on ne vérifie plus",
-    "narrative": "OpenAI fait piloter le Mac par la voix et l'écran pendant que Claude allège les harnais et que Paradox impose l'IA à ses devs : <strong>ce qu'on délègue par défaut, on cesse de le vérifier</strong>. En face, l'accès devient la cible — LiteLLM expose les clés des fournisseurs d'IA, 1Password tombe sur un faux entretien, des habilitations Navy se vendent 3 500 $ — et les garde-fous n'ont jamais affronté une vraie injection. Pendant ce temps, NTFS-3G et Windows 11 cassent à la mise à jour, et le firmware libre (OpenProfalux, Sony, Hackintosh sur Pi 5) redevient le recours quand le service est coupé."
+    "headline": "Le patch ne suffit plus, il faut prouver l'état sain",
+    "narrative": "Le même mouvement traverse les catégories : <strong>Acronis</strong> réclame un audit plutôt qu'une mise à jour, <strong>libjpeg-turbo</strong> perd son mainteneur sous le flux de contributions IA, et <strong>Turntag</strong> frappe l'eau potable par des <em>Rockwell</em> exposés. Partout, la couche qu'on avait déléguée — le correctif, le mainteneur, le garde-fou — devient le point de rupture. En face, la reprise en main s'organise : autorité de certification européenne, <code>local-first</code>, 5G privée et firmware libre, avec sa propre dette."
   },
   "currents": [
     {
-      "label": "La confiance se déplace vers le défaut non vérifié",
-      "note": "Skydive pilote par défaut, Claude retire des étapes, NTFS-3G et KB5135566 cassent à la mise à jour : la couche déléguée ou supprimée est celle qu'on ne contrôle plus.",
+      "label": "Le défaut non vérifié devient la faille",
+      "note": "Délégation par défaut, contributions IA en masse, garde-fous jamais éprouvés, nftables incomplet : la couche qu'on cesse de vérifier est exactement celle qui casse.",
       "categories": [
         "ia",
         "infosec",
@@ -15,29 +15,28 @@
       ]
     },
     {
-      "label": "L'accès remplace la charge comme objet de convoitise",
-      "note": "LiteLLM expose les clés API, 1Password tombe sur un faux entretien, Com extorque sans rançongiciel, des habilitations Navy se vendent : l'identité et la passerelle sont le butin.",
+      "label": "L'identité et l'accès sont devenus le butin",
+      "note": "IKEA, Konami, Leocare, Banque alimentaire en 24 h, LiteLLM et 1Password côté clés, masques interdits côté rue : l'accès se vole, se cote et se contrôle.",
       "categories": [
         "infosec",
         "societe"
       ]
     },
     {
-      "label": "Le firmware redevient le lieu de la reprise en main",
-      "note": "OpenProfalux sans cloud, CFW Sony, Hackintosh sur Pi 5, puces que NVIDIA louerait : quand le service est coupé ou verrouillé, on flashe ou on loue.",
+      "label": "La reprise en main se paie en dette",
+      "note": "5G privée auto-hébergée, microscope maison, Godot sur Wii, firmware libre : reprendre la main déplace la contrainte industrielle chez soi, avec ses pannes.",
       "categories": [
         "diy",
-        "devops",
-        "societe"
+        "devops"
       ]
     },
     {
-      "label": "La preuve réclame l'attaque réelle",
-      "note": "Garde-fous jamais éprouvés, CodeQL par défaut qui rate la classe locale, faille Drupal trouvée par Anthropic et déjà attaquée : le banc ne suffit plus.",
+      "label": "La souveraineté redescend dans la pile",
+      "note": "AC européenne post-quantique, local-first français, IA sur site, OT exposé : la question n'est plus qui possède le service mais où tourne la clé.",
       "categories": [
-        "ia",
-        "infosec",
-        "devops"
+        "devops",
+        "societe",
+        "infosec"
       ]
     }
   ],
@@ -46,121 +45,121 @@
       "label": "La délégation par défaut devient la règle",
       "category": "ia",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "momentum": "montant",
-      "note": "Skydive pilote le Mac à la voix et à l'écran, Claude allège les harnais, Paradox impose l'IA : le délégué par défaut cesse d'être vérifié."
+      "note": "libjpeg-turbo croule sous les contributions IA, Origami Studio s'ouvre mais reste macOS : le code arrive plus vite qu'il ne se vérifie."
     },
     {
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-19",
-      "momentum": "montant",
-      "note": "Les garde-fous IA sont déployés, allumés, déclarés terminés, mais presque aucun n'a affronté une vraie injection de prompt."
-    },
-    {
-      "label": "L'IA devient obligation, pas outil",
-      "category": "ia",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "momentum": "nouveau",
-      "note": "Paradox impose l'IA générative à ses devs, un agent reconstruit 1 500 pages de wiki depuis le binaire compilé : compiler ne protège plus."
+      "momentum": "stable",
+      "note": "Garde-fous déployés et déclarés terminés, toujours sans avoir affronté une vraie injection : le premier test réel sera le premier incident."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-19",
-      "momentum": "montant",
-      "note": "LiteLLM expose les clés API des fournisseurs d'IA, Palo Alto rachète Clutch pour découvrir les agents : la passerelle devient le coffre."
+      "momentum": "stable",
+      "note": "LiteLLM exposait les clés API des fournisseurs, Palo Alto rachète Clutch pour découvrir les agents : la passerelle reste le coffre."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19",
-      "momentum": "stable",
-      "note": "CISA ajoute 21 failles KEV, Drupal au 20 décembre, Barracuda prévient que le patch n'efface pas les modifications de l'attaquant."
+      "last_seen": "2026-12-20",
+      "momentum": "montant",
+      "note": "nftables incomplet sur le noyau Linux, Acronis réclame un audit des identifiants plutôt qu'une mise à jour : patcher ne prouve plus l'état sain."
     },
     {
-      "label": "L'IA offensive passe de la démo à l'exploit fiable",
+      "label": "L'OT exposé reste la cible triviale",
       "category": "infosec",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "momentum": "stable",
-      "note": "La faille Drupal trouvée par Anthropic est déjà attaquée dans la nature : l'IA trouve, l'attaquant exploite dans la même fenêtre."
-    },
-    {
-      "label": "Le poste de travail reste le maillon faible",
-      "category": "infosec",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "momentum": "nouveau",
-      "note": "Candiru zero-click sur WeChat, hotd0g sans correctif d'iOS 15 à 27.3, securityd livrait la clé maître : le processus voisin est le vecteur."
+      "note": "Turntag, cyberarme inédite de Struvite, perturbe 100 utilities de l'eau via des Rockwell exposés ; la réponse migre au prétoire."
     },
     {
       "label": "L'identité remplace la charge",
       "category": "infosec",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "momentum": "nouveau",
-      "note": "1Password tombe sur un faux entretien, Com extorque via identités et cloud sans rançongiciel : l'accès est devenu le butin."
+      "last_seen": "2026-12-20",
+      "momentum": "montant",
+      "note": "Quatre fuites en 24 h — IKEA/Yotpo, Konami 2,24 M de comptes, Leocare, Banque alimentaire : la matière première du phishing ciblé."
     },
     {
-      "label": "La mise à jour redevient l'étape risquée",
+      "label": "La souveraineté se joue au lieu de déploiement",
       "category": "devops",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "momentum": "nouveau",
-      "note": "NTFS-3G corrige deux régressions de novembre, KB5135566 échoue à 99 % sur Windows 11 : le correctif arrive après le défaut."
+      "note": "Une AC européenne post-quantique, FADAcore local-first, l'IA de MEM Courrier sur les serveurs du client : la clé reste chez soi."
+    },
+    {
+      "label": "Les mainteneurs absorbent le flux de code IA",
+      "category": "devops",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "momentum": "nouveau",
+      "note": "Le mainteneur de libjpeg-turbo jette l'éponge sous les contributions générées par IA : la bibliothèque que tout embarque sans le savoir."
     },
     {
       "label": "Le projet abandonné laisse la dette",
       "category": "devops",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "momentum": "montant",
-      "note": "OpenProfalux, CFW Sony, Hackintosh sur Pi 5 : quand le service est coupé, le firmware redevient le recours, au prix de la brique."
+      "note": "WiiDot porte Godot sur la Wii, libjpeg-turbo s'arrête : quand le mainteneur ou le constructeur lâche, la reprise se paie en fonctionnalités."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "momentum": "montant",
-      "note": "OpenProfalux rejoue Somfy RTS et CAME, le Hackintosh revit sur Pi 5, FlipTrack tient 50×9 points avec 9 solénoïdes."
-    },
-    {
-      "label": "Le SDR sort du banc et devient émetteur",
-      "category": "diy",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "momentum": "montant",
-      "note": "OpenProfalux décode les volets Profalux en 868 MHz avec ESP32 et CC1101, sans cloud ni passerelle : la radio domestique se rejoue en local."
+      "note": "WiiDot sur PowerPC, plotter neural, microscope électronique maison : le geste rejoué vaut mieux que la spécification."
     },
     {
       "label": "La contrainte matérielle se déplace vers le logiciel",
       "category": "diy",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "momentum": "montant",
+      "note": "Le plotter de Dactus régénère l'écriture par réseau de neurones, JeffBot tient en deux servos : le modèle remplace le réglage fin."
+    },
+    {
+      "label": "L'infrastructure de labo passe à la maison",
+      "category": "diy",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "momentum": "nouveau",
-      "note": "FlipTrack, TableTop-Beamer, suiveur de ligne entraîné en simulation : moins de capteurs, plus de politique apprise, le hardware s'efface."
+      "note": "Réseau 5G privé auto-hébergé sur matériel grand public, source d'électrons pour microscope maison : l'étage industriel redescend chez soi."
     },
     {
       "label": "Le contrôle d'usage remplace la propriété",
       "category": "societe",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "momentum": "nouveau",
-      "note": "NVIDIA louerait ses puces pour garder la main, l'EFF retire les résumés IA, l'Enshittification Index documente le service qui empire."
+      "last_seen": "2026-12-20",
+      "momentum": "montant",
+      "note": "Meta aurait continué à seeder les livres piratés : le grief passe de l'entraînement à la redistribution, où le fair use tient moins."
     },
     {
       "label": "L'identité vérifiée devient un actif coté",
       "category": "societe",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "momentum": "montant",
+      "note": "Habilitations Navy vendues 3 500 $, Clutch racheté ~500 M$ pour découvrir les agents : la confiance administrative se cote et se falsifie."
+    },
+    {
+      "label": "Le visage masqué devient le point de contrôle",
+      "category": "societe",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "momentum": "nouveau",
-      "note": "Des habilitations Navy vendues 3 500 $ pièce, Clutch racheté ~500 M$ pour découvrir les agents : la confiance administrative se cote."
+      "note": "Surveillance des réseaux sociaux avant le 19 décembre et interdiction des masques : deux faces du même verrouillage du droit de manifester."
     }
   ],
   "watchlist": [
@@ -169,12 +168,6 @@
       "category": "infosec",
       "since": "2026-12-19",
       "note": "Garde-fous déployés et déclarés terminés sans avoir affronté une vraie injection : le premier test réel sera le premier incident."
-    },
-    {
-      "label": "Le correctif n'efface pas l'attaquant",
-      "category": "infosec",
-      "since": "2026-12-19",
-      "note": "Barracuda prévient que le patch n'efface pas les modifications de l'attaquant : patcher ne suffit plus, il faudra prouver l'état sain."
     },
     {
       "label": "L'agent trouve l'inattendu hors du cadre",
@@ -192,7 +185,7 @@
       "label": "Le Hackintosh renaît par ARM",
       "category": "diy",
       "since": "2026-12-19",
-      "note": "Jeff Geerling fait démarrer macOS sur son Pi 5, projet open source et rejouable : la convergence ARM rouvre une porte fermée par Apple Silicon."
+      "note": "macOS démarre sur un Pi 5, projet open source rejouable : la convergence ARM rouvre une porte fermée par Apple Silicon."
     },
     {
       "label": "La simulation remplace le prototype",
@@ -201,36 +194,42 @@
       "note": "Un suiveur de ligne entraîné en Soft-Actor Critic sans robot physique : le sim-to-real devient accessible au bricoleur."
     },
     {
-      "label": "L'analyse statique par défaut rate la classe locale",
+      "label": "L'ouverture s'arrête à la plateforme",
       "category": "devops",
-      "since": "2026-12-19",
-      "note": "CodeQL par défaut suffit souvent mais décroche sur la classe de bugs propre au codebase : la requête maison devient le vrai périmètre."
+      "since": "2026-12-20",
+      "note": "Meta libère Origami Studio sous Apache 2.0 mais macOS uniquement : l'open source comme argument, la plateforme comme verrou."
+    },
+    {
+      "label": "La réforme du bac efface la mixité scientifique",
+      "category": "societe",
+      "since": "2026-12-20",
+      "note": "La part des filles en sciences retombe au niveau de 1970 au moment où la réforme rebat l'orientation : un effet de genre massif à documenter."
     }
   ],
   "tensions": [
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Skydive pilote le Mac à la voix, Claude allège les harnais, Paradox impose l'IA, pendant que des agents installent des paquets piégés : la confiance tient au cadre, pas au score."
+      "note": "Skydive pilote le Mac à la voix, Paradox impose l'IA, pendant que des agents installent des paquets piégés : la confiance tient au cadre, pas au score."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "CISA ajoute 21 failles KEV et fixe Drupal au 20 décembre, Barracuda prévient que le patch n'efface pas l'attaquant : la fenêtre se compte en heures, la remédiation en redémarrages."
+      "note": "Turntag frappe 100 utilities de l'eau, Google trouve un nouveau déclencheur du noyau Linux, Acronis réclame un audit : la fenêtre se compte en heures, la remédiation en redémarrages."
     },
     {
       "label": "Simplifier la chaîne vs la sécuriser",
-      "note": "Claude retire des étapes, CodeQL par défaut rate la classe locale, NTFS-3G corrige des régressions de novembre : la couche supprimée est celle qu'on ne vérifie plus."
+      "note": "Claude retire des étapes, nftables filtre au prix de la disruption, libjpeg-turbo croule sous le code IA : la couche supprimée est celle qu'on ne vérifie plus."
+    },
+    {
+      "label": "Souveraineté proclamée vs dépendance de plateforme",
+      "note": "Une AC européenne post-quantique et du local-first d'un côté, Origami Studio ouvert mais macOS only de l'autre : la souveraineté s'annonce là où la plateforme reste."
     },
     {
       "label": "Le service retiré vs l'utilisateur restant",
-      "note": "OpenProfalux, CFW Sony, Hackintosh sur Pi 5 : le fabricant coupe le service ou verrouille l'appareil, l'utilisateur flashe et assume le risque de brique."
-    },
-    {
-      "label": "Contrôle d'usage vs autonomie de l'utilisateur",
-      "note": "NVIDIA louerait ses puces pour garder la main, l'EFF retire les résumés IA, l'Enshittification Index documente le service qui empire : qui signe l'autorisation devient l'enjeu."
+      "note": "WiiDot ressuscite la Wii, le Hackintosh revit sur Pi 5, libjpeg-turbo perd son mainteneur : quand le constructeur ou le mainteneur lâche, l'utilisateur flashe et assume la brique."
     },
     {
       "label": "Vérifier l'identité vs la vendre",
-      "note": "Des habilitations Navy se vendent 3 500 $ pièce, 1Password tombe sur un faux entretien, Clutch est racheté ~500 M$ : l'identité vérifiée devient un actif coté, donc falsifiable."
+      "note": "Habilitations Navy à 3 500 $, masques interdits en manifestation, surveillance des réseaux sociaux : l'identité vérifiée devient un actif coté, donc falsifiable."
     }
   ]
 }

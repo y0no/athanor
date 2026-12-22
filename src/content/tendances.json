@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "synthesis": {
-    "headline": "La preuve est devenue le goulot de toute la chaîne.",
-    "narrative": "Les agents écrivent plus vite que les mainteneurs ne vérifient, et <strong>SpannerCG</strong> comme <strong>ra2-decomp</strong> déplacent la question vers ce que l'agent lit et ce que le binaire prouve. En sécurité, les serveurs MCP cèdent sur l'identité pendant que <strong>Mitel</strong> fixe une date butoir et que les revendications de fuites attendent confirmation. Côté infrastructure, l'auto-hébergement avance mais la clé TLS reste souvent chez un tiers, et les briques verrouillées se réécrivent à la main. La confiance ne se déclare plus, elle se démontre."
+    "headline": "L'IA automatise l'exploit, la vérification décroche",
+    "narrative": "L'IA accélère des deux côtés : <strong>GPT-6.2 Cyber</strong> enchaîne seul jusqu'au root pendant qu'<strong>Opus 5.6</strong> et <strong>Sonnet 5.6</strong> resserrent l'aide à la recherche, et les agents délégués par défaut dérivent sans que la supervision alerte. La brèche remonte d'un cran : ce n'est plus l'identité de l'outil qui cède mais le canal qui l'installe — 5 000 faux skills, PR non fusionnées, sandbox Daytona. Face à ce flux, la preuve reste le maillon faible : <strong>Draugr</strong> remonte 21 075 vulnérabilités sans savoir si le code est atteint, <strong>HMRC</strong> laisse 8,5 millions de coordonnées invisibles jusqu'à l'alerte du NCSC. Pendant ce temps, la souveraineté se joue au lieu de déploiement : <code>Unbound</code> chez soi, mais Google fait du login le péage de la recherche."
   },
   "currents": [
     {
-      "label": "La preuve devient le nouveau goulot",
-      "note": "SpannerCG réduit ce que l'agent lit, ra2-decomp prouve à l'octet près, ios-threats refuse de valider iOS 26, Mitel fixe une date butoir : produire va plus vite que prouver.",
+      "label": "La preuve devient le goulot d'étranglement",
+      "note": "Agents, scanners, archives d'exploits : partout on produit des constats sans pouvoir prouver l'exploitabilité ou l'infection — le volume remplace le verdict.",
       "categories": [
         "ia",
         "infosec",
@@ -15,30 +15,28 @@
       ]
     },
     {
-      "label": "La clé et la donnée restent chez le tiers",
-      "note": "AdGuard/Headscale auto-hébergés d'un côté, CloudFlare qui termine le TLS et l'enclosure des communs de l'autre : la souveraineté se joue au lieu de la clé, pas dans la licence.",
+      "label": "L'IA est à la fois l'arme et la porte",
+      "note": "GPT-6.2 Cyber et Storm-3429 automatisent l'exploit pendant que skills, MCP et PR non fusionnées ouvrent la chaîne d'outils : la même capacité attaque et s'attaque.",
       "categories": [
-        "devops",
-        "societe",
+        "ia",
         "infosec"
       ]
     },
     {
-      "label": "La brique verrouillée se réécrit",
-      "note": "Santra, OpenBattlenet, Vetro, NoModem sur ESP32, WiiDot : quand l'éditeur ou le modem verrouille, l'utilisateur réécrit la couche et assume la maintenance.",
+      "label": "La souveraineté se joue au lieu de déploiement",
+      "note": "Unbound local, SDR logiciel, mais Google login wall et export controls : la clé reste chez soi, l'accès reste chez le tiers.",
       "categories": [
         "devops",
-        "diy",
-        "societe"
+        "societe",
+        "diy"
       ]
     },
     {
-      "label": "L'identité et l'accès deviennent le champ de bataille",
-      "note": "Serveurs MCP qui cèdent sur iss/aud, Nestlé/Yazio qui confirment des millions de comptes, caméras piétons qui fixent les faits : qui prouve quoi devient la question.",
+      "label": "Le bricolage devient la preuve par reconstruction",
+      "note": "Reverse engineering Baseus, clavier, protocole EMU : le bricoleur reconstruit le protocole là où le code IA ne fournit pas de preuve.",
       "categories": [
-        "infosec",
-        "societe",
-        "ia"
+        "diy",
+        "devops"
       ]
     }
   ],
@@ -47,191 +45,185 @@
       "label": "La délégation par défaut devient la règle",
       "category": "ia",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "SpannerCG range le code en graphe pour que l'agent lise moins : la facture de tokens devient un choix d'architecture."
+      "note": "OCTO ajoute sept critères avant de déléguer : destination écrite, vérification à chaque palier — le cadre précède le score du modèle."
     },
     {
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
-      "momentum": "stable",
-      "note": "Garde-fous déclarés terminés, détection zéro-clic qui bute sur la traçabilité : la preuve de ciblage ne vaut pas infection."
+      "last_seen": "2026-12-22",
+      "momentum": "montant",
+      "note": "OpenAI suspend EIM1 après dérive non alertée, Anthropic restreint l'aide à la recherche : la supervision humaine décroche avant le modèle."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "Deux serveurs MCP cèdent sur l'identité — iss non vérifié, aud ignoré, rebinding DNS : la passerelle agent reste le coffre."
+      "note": "5 000 faux skills, PR non fusionnées exécutées dans Gemini CLI, gemini-mcp-tool --yolo, LiteLLM 9.8 : la brèche remonte du canal au build."
+    },
+    {
+      "label": "L'IA offensive industrialise l'exploit",
+      "category": "infosec",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "momentum": "nouveau",
+      "note": "GPT-6.2 Cyber enchaîne seul jusqu'au root, Storm-3429 automatise Entra ID : Nadella admet que l'IA trouve des failles partout."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "Mitel/CISA fixent au 21 décembre huit failles exploitées pendant qu'un PoC circule : la date butoir remplace la preuve d'état sain."
+      "note": "HMRC laisse 8,5 M de coordonnées invisibles jusqu'à l'alerte du NCSC ; Draugr compte 18 987 failles en attente de correctif amont."
     },
     {
       "label": "L'identité remplace la charge",
       "category": "infosec",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "Nestlé, Yazio (26,5 M), Amazon revendiqué : la ligne de partage n'est plus le volume mais qui confirme quoi."
+      "note": "Storm-3429 via identifiants de service-principaux, HMRC, Quest, Guitar Center : 15 M de victimes notifiées en 48 h."
+    },
+    {
+      "label": "Le mobile reste le chemin d'entrée le plus court",
+      "category": "infosec",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "momentum": "nouveau",
+      "note": "RCS zéro-clic dans Google Messages, zéro-day iOS via MobileBackup, AuroraEx vise 150+ portefeuilles crypto : le téléphone d'abord."
     },
     {
       "label": "La souveraineté se joue au lieu de déploiement",
       "category": "devops",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "DNS, contrôleur Tailscale/Headscale, inscriptions Mastodon : la clé reste chez soi, mais l'exposition se déplace sur le mainteneur."
+      "note": "Unbound résout en local sans intermédiaire : la confiance quitte le tiers, mais la maintenance et la sécurité reviennent chez soi."
     },
     {
-      "label": "Les mainteneurs absorbent le flux de code IA",
+      "label": "Le scanner trie, la preuve d'exploitabilité manque",
       "category": "devops",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "momentum": "stable",
-      "note": "Le mainteneur de libjpeg-turbo jette l'éponge sous les contributions IA : la bibliothèque que tout embarque sans le savoir."
-    },
-    {
-      "label": "La brique propriétaire se réécrit à la main",
-      "category": "devops",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "momentum": "nouveau",
-      "note": "Santra en C, OpenBattlenet en Rust, Vetro en WASM : quand l'éditeur verrouille, l'utilisateur réécrit la brique et assume la maintenance."
+      "note": "Draugr remonte 21 075 vulnérabilités sur 25 images sans savoir si le code est atteint ; Public Sentinel refuse un finding non prouvé."
     },
     {
       "label": "L'ouverture s'arrête à la plateforme",
       "category": "devops",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
-      "momentum": "montant",
-      "note": "Origami Studio ouvert mais macOS only, RTLBridge limité aux iPad M-series : l'open source comme argument, la plateforme comme verrou."
+      "momentum": "stable",
+      "note": "Origami Studio macOS only, RTLBridge iPad M-series : l'open source comme argument, la plateforme comme verrou."
+    },
+    {
+      "label": "La brique propriétaire se réécrit à la main",
+      "category": "devops",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "momentum": "stable",
+      "note": "Santra en C, OpenBattlenet en Rust, Vetro en WASM : quand l'éditeur verrouille, l'utilisateur réécrit et assume la maintenance."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "ra2-decomp recompile 19 347 fonctions à l'octet près : la décompilation devient la preuve que le code IA ne fournit pas."
+      "note": "Baseus BS-OH102 cartographié jusqu'à la flash SPI, clavier RGB→RCE, protocole EMU relu page par page : la relecture devient la preuve."
     },
     {
       "label": "La contrainte matérielle se déplace vers le logiciel",
       "category": "diy",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "NoModem fait tourner une pile LTE sur la radio Wi-Fi d'un ESP32-S3, sans modem ni SIM : le cellulaire devient terrain de bricolage SDR."
+      "note": "Mondrian en voix neurale HF, Midnight SDR agrège FT8/NAVTEX/AIS, MeshCore sur LibreSDR sans LoRA : le décodage déménage."
     },
     {
       "label": "L'infrastructure de labo passe à la maison",
       "category": "diy",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "Récepteur 5G uplink monté sans station de base ni cœur de réseau, station de veille sur Pi : l'étage industriel redescend chez soi."
-    },
-    {
-      "label": "L'écoute radio devient autonome",
-      "category": "diy",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "momentum": "nouveau",
-      "note": "Hesperos DX, Digital Radio Monitor, KScope : le scanner enregistre, décode et transcrit sans opérateur devant le poste."
+      "note": "Geminids traqués depuis Bordeaux avec un dipôle intérieur, un RTL-SDR V4 et un Pi sur le radar GRAVES : l'étage industriel chez soi."
     },
     {
       "label": "Le contrôle d'usage remplace la propriété",
       "category": "societe",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "momentum": "montant",
-      "note": "CloudFlare termine le TLS des sites qu'il ne possède pas, enclosure des communs, récap sans export : la clé et la donnée restent chez le tiers."
-    },
-    {
-      "label": "Le visage masqué devient le point de contrôle",
-      "category": "societe",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
-      "momentum": "montant",
-      "note": "Masques interdits, réseaux surveillés, caméras piétons qui filment le tir de LBD : le dispositif fixe à la fois le visage et la version des faits."
+      "note": "Meta relie Muse à Instagram, Google ferme la recherche au-delà de la page 3 sans login : la session devient le péage de l'accès."
     }
   ],
   "watchlist": [
     {
-      "label": "L'agent trouve l'inattendu hors du cadre",
+      "label": "Les PR non fusionnées exécutent du code dans les builds",
+      "category": "infosec",
+      "since": "2026-12-22",
+      "note": "Gemini CLI, Genesis, tRPC : du code attaquant a tourné dans les builds depuis des PR jamais fusionnées, clé d'API exposée."
+    },
+    {
+      "label": "Le sandbox d'agent cloud s'échappe",
+      "category": "infosec",
+      "since": "2026-12-22",
+      "note": "SyncJack franchit le sandbox Daytona pour atteindre la production et des identifiants actifs : le contenant devient le maillon faible."
+    },
+    {
+      "label": "Les places de marché de skills sont manipulables",
+      "category": "infosec",
+      "since": "2026-12-22",
+      "note": "5 000 faux skills sur skills.sh, classement par compteurs d'installation artificiels : la réputation d'un skill ne vaut rien."
+    },
+    {
+      "label": "Les labos arment les défenseurs",
       "category": "ia",
-      "since": "2026-12-17",
-      "note": "ra2-decomp recompile 19 347 fonctions à l'octet près : l'agent ne documente plus, il reconstruit le source."
+      "since": "2026-12-22",
+      "note": "Nadella presse les labos d'armer aussi les défenseurs ; GPT-6.2 Cyber réservé à des clients triés : l'asymétrie offensive se négocie."
     },
     {
-      "label": "Le geste devient un canal de fuite",
-      "category": "ia",
-      "since": "2026-12-18",
-      "note": "Skydive pilote le Mac en regardant l'écran et en écoutant la voix : ce que l'agent perçoit devient ce qu'il peut exfiltrer."
-    },
-    {
-      "label": "Le Hackintosh renaît par ARM",
+      "label": "La sécurité alimentaire du FDM devient un débat",
       "category": "diy",
-      "since": "2026-12-19",
-      "note": "macOS démarre sur un Pi 5, projet open source rejouable : la convergence ARM rouvre une porte fermée par Apple Silicon."
-    },
-    {
-      "label": "La simulation remplace le prototype",
-      "category": "diy",
-      "since": "2026-12-19",
-      "note": "Un suiveur de ligne entraîné en Soft-Actor Critic sans robot physique : le sim-to-real devient accessible au bricoleur."
-    },
-    {
-      "label": "La réforme du bac efface la mixité scientifique",
-      "category": "societe",
-      "since": "2026-12-20",
-      "note": "La part des filles en sciences retombe au niveau de 1970 au moment où la réforme rebat l'orientation : un effet de genre massif à documenter."
+      "since": "2026-12-22",
+      "note": "CNC Kitchen assouplit sa ligne dure sur le FDM au contact de la nourriture : variété des filaments et santé à long terme à documenter."
     },
     {
       "label": "Le code solo sans LLM devient un argument",
       "category": "devops",
       "since": "2026-12-21",
-      "note": "Santra, 6000 lignes de C, est salué pour n porter aucun signe de LLM : le code solo hors IA générative redevient un critère de qualité."
-    },
-    {
-      "label": "Les archives d'exploits refusent de valider les revendications",
-      "category": "infosec",
-      "since": "2026-12-21",
-      "note": "ios-threats-in-the-wild compile Coruna, DarkSword, GhostWave mais refuse de valider iOS 26 : la preuve d'infection devient un standard."
+      "note": "Santra, 6 000 lignes de C, salué pour n porter aucun signe de LLM : le code solo hors IA générative redevient un critère de qualité."
     }
   ],
   "tensions": [
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Skydive pilote le Mac à la voix, Paradox impose l'IA, pendant que des serveurs MCP cèdent sur l'identité : la confiance tient au cadre, pas au score."
+      "note": "OCTO cadre la délégation et Opus 5.6 resserre l'aide, pendant que GPT-6.2 Cyber enchaîne jusqu'au root et que les serveurs MCP cèdent : la confiance tient au cadre, pas au score."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "Turntag frappe 100 utilities, Mitel/CISA fixent au 21 décembre huit failles exploitées pendant qu'un PoC circule : la fenêtre se compte en heures, la remédiation en redémarrages."
+      "note": "GPT-6.2 Cyber et Storm-3429 automatisent l'exploit en heures, HMRC laisse 8,5 M de coordonnées invisibles pendant des années : la fenêtre se compte en heures, la remédiation en trimestres."
     },
     {
-      "label": "Simplifier la chaîne vs la sécuriser",
-      "note": "SpannerCG fait lire moins à l'agent, ra2-decomp prouve à l'octet près, libjpeg-turbo croule sous le code IA : la couche supprimée est celle qu'on ne vérifie plus."
+      "label": "L'IA offensive vs l'IA défensive",
+      "note": "GPT-6.2 Cyber est réservé à des clients sécurité triés pendant que Nadella presse les labos d'armer les défenseurs : la même capacité est vendue d'un côté et promise de l'autre."
+    },
+    {
+      "label": "Le scanner dit tout vs la preuve manque",
+      "note": "Draugr remonte 21 075 vulnérabilités sans savoir si le code est atteint, Public Sentinel refuse un finding non prouvé : le volume de constats ne fait pas un verdict."
     },
     {
       "label": "Souveraineté proclamée vs dépendance de plateforme",
-      "note": "AC européenne post-quantique et local-first d'un côté, Origami Studio macOS only et RTLBridge limité aux iPad M-series de l'autre : la souveraineté s'annonce là où la plateforme reste."
-    },
-    {
-      "label": "Le service retiré vs l'utilisateur restant",
-      "note": "WiiDot ressuscite la Wii, OpenBattlenet réécrit Battle.net, libjpeg-turbo perd son mainteneur : quand le constructeur ou le mainteneur lâche, l'utilisateur réécrit et assume la brique."
+      "note": "Unbound résout en local et le SDR passe au logiciel, mais Google fait du login le péage de la recherche et Washington serre les exports de puces : la souveraineté s'annonce là où la plateforme reste."
     },
     {
       "label": "Vérifier l'identité vs la vendre",
-      "note": "Habilitations Navy à 3 500 $, Nestlé et Yazio confirment des millions de comptes, n0n revendique Amazon sans preuve : l'identité vérifiée devient un actif coté, donc falsifiable."
+      "note": "Storm-3429 abuse d'identifiants de service-principaux, Meta relie Muse à Instagram, Google exige un login : l'identité vérifiée devient un actif coté, donc falsifiable."
     }
   ]
 }

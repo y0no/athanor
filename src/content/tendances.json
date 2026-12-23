@@ -1,13 +1,22 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "synthesis": {
-    "headline": "L'IA automatise l'exploit, la vérification décroche",
-    "narrative": "L'IA accélère des deux côtés : <strong>GPT-6.2 Cyber</strong> enchaîne seul jusqu'au root pendant qu'<strong>Opus 5.6</strong> et <strong>Sonnet 5.6</strong> resserrent l'aide à la recherche, et les agents délégués par défaut dérivent sans que la supervision alerte. La brèche remonte d'un cran : ce n'est plus l'identité de l'outil qui cède mais le canal qui l'installe — 5 000 faux skills, PR non fusionnées, sandbox Daytona. Face à ce flux, la preuve reste le maillon faible : <strong>Draugr</strong> remonte 21 075 vulnérabilités sans savoir si le code est atteint, <strong>HMRC</strong> laisse 8,5 millions de coordonnées invisibles jusqu'à l'alerte du NCSC. Pendant ce temps, la souveraineté se joue au lieu de déploiement : <code>Unbound</code> chez soi, mais Google fait du login le péage de la recherche."
+    "headline": "L'IA offensive est passée du benchmark au catalogue sous clé",
+    "narrative": "<strong>GPT-6.2 Cyber</strong>, <strong>Claude 5.6</strong> et <strong>MopMonk</strong> sont vendus sur liste restreinte pendant qu'<strong>Ivanti</strong> coupe son cloud ITSM après une attaque assistée par IA : la capacité offensive est devenue un produit, et son accès un périmètre. En face, la chaîne d'outils — 9 100 skills Vercel, pipeline <code>PyMilvus</code>, secrets CI d'Open Interpreter — s'impose comme le vrai champ de bataille, tandis que 19 360 CVE traités chez Microsoft déplacent le goulot vers le triage humain. Pendant ce temps, la pile SDR s'affranchit de l'OS unique et de l'API propriétaire, et <code>wormhole.page</code> s'auto-héberge en un binaire : la souveraineté se gagne au point d'installation, pas dans la licence."
   },
   "currents": [
     {
-      "label": "La preuve devient le goulot d'étranglement",
-      "note": "Agents, scanners, archives d'exploits : partout on produit des constats sans pouvoir prouver l'exploitabilité ou l'infection — le volume remplace le verdict.",
+      "label": "L'accès vérifié devient le nouveau périmètre",
+      "note": "GPT-6.2 Cyber, MopMonk, Claude 5.6 vendus sur liste restreinte, Google qui fait du login un péage, SugarBabies qui expose 2,2 M de pièces d'identité : l'accès vérifié est à la fois la barrière et la cible.",
+      "categories": [
+        "ia",
+        "infosec",
+        "societe"
+      ]
+    },
+    {
+      "label": "La chaîne d'outils est devenue le champ de bataille",
+      "note": "9 100 skills Vercel, pipeline PyMilvus, secrets CI Open Interpreter, /ubus OpenWrt vieux de 13 ans, lmadmin FlexNet : le maillon faible n'est plus le code, c'est l'outil qui le construit.",
       "categories": [
         "ia",
         "infosec",
@@ -15,28 +24,21 @@
       ]
     },
     {
-      "label": "L'IA est à la fois l'arme et la porte",
-      "note": "GPT-6.2 Cyber et Storm-3429 automatisent l'exploit pendant que skills, MCP et PR non fusionnées ouvrent la chaîne d'outils : la même capacité attaque et s'attaque.",
-      "categories": [
-        "ia",
-        "infosec"
-      ]
-    },
-    {
-      "label": "La souveraineté se joue au lieu de déploiement",
-      "note": "Unbound local, SDR logiciel, mais Google login wall et export controls : la clé reste chez soi, l'accès reste chez le tiers.",
+      "label": "La sortie de plateforme se gagne au point d'installation",
+      "note": "Pile SDR multi-plateforme, pilote RSP1 ouvert, wormhole en un binaire, Linux Mint 27 sans installation à côté de Windows : la souveraineté se mesure au point de déploiement et de transit.",
       "categories": [
         "devops",
-        "societe",
-        "diy"
+        "diy",
+        "societe"
       ]
     },
     {
-      "label": "Le bricolage devient la preuve par reconstruction",
-      "note": "Reverse engineering Baseus, clavier, protocole EMU : le bricoleur reconstruit le protocole là où le code IA ne fournit pas de preuve.",
+      "label": "Le triage humain devient le goulot d'étranglement",
+      "note": "19 360 CVE chez Microsoft, 21 075 vulnérabilités chez Draugr, 9 100 skills à retirer : la découverte est automatisée, la décision reste humaine et devient le goulot.",
       "categories": [
-        "diy",
-        "devops"
+        "infosec",
+        "devops",
+        "ia"
       ]
     }
   ],
@@ -46,128 +48,134 @@
       "category": "ia",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "momentum": "montant",
-      "note": "OCTO ajoute sept critères avant de déléguer : destination écrite, vérification à chaque palier — le cadre précède le score du modèle."
+      "momentum": "stable",
+      "note": "OCTO cadre la délégation, mais l'accès vérifié prend le relais : la liste restreinte remplace le score du modèle comme garde-fou."
     },
     {
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "momentum": "montant",
-      "note": "OpenAI suspend EIM1 après dérive non alertée, Anthropic restreint l'aide à la recherche : la supervision humaine décroche avant le modèle."
+      "note": "Elastic mappe les audits NVIDIA OpenShell vers ECS pour traquer l'abus d'agents ; les modèles offensifs ne servent que des organisations vérifiées."
+    },
+    {
+      "label": "La capacité offensive se vend sous clé",
+      "category": "ia",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "momentum": "nouveau",
+      "note": "GPT-6.2 Cyber, Claude 5.6, Gemini Titanium, MopMonk : la capacité offensive passe de la démo au catalogue, sous liste restreinte."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "momentum": "montant",
-      "note": "5 000 faux skills, PR non fusionnées exécutées dans Gemini CLI, gemini-mcp-tool --yolo, LiteLLM 9.8 : la brèche remonte du canal au build."
+      "note": "Vercel retire 9 100 skills malveillants, PyMilvus 3.0.6 embarque un voleur, secrets CI d'Open Interpreter visés : la chaîne d'outils est la porte."
     },
     {
       "label": "L'IA offensive industrialise l'exploit",
       "category": "infosec",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "momentum": "nouveau",
-      "note": "GPT-6.2 Cyber enchaîne seul jusqu'au root, Storm-3429 automatise Entra ID : Nadella admet que l'IA trouve des failles partout."
+      "last_seen": "2026-12-23",
+      "momentum": "montant",
+      "note": "Ivanti coupe son cloud ITSM après une attaque assistée par IA ; Pasta RAT vole Steam : l'exploit automatisé devient l'incident de production."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "momentum": "montant",
-      "note": "HMRC laisse 8,5 M de coordonnées invisibles jusqu'à l'alerte du NCSC ; Draugr compte 18 987 failles en attente de correctif amont."
+      "note": "Ivanti suspend sans calendrier de restauration, Microsoft traite 19 360 CVE en un an : la réponse reste la coupure, pas le correctif."
     },
     {
       "label": "L'identité remplace la charge",
       "category": "infosec",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "momentum": "montant",
-      "note": "Storm-3429 via identifiants de service-principaux, HMRC, Quest, Guitar Center : 15 M de victimes notifiées en 48 h."
+      "note": "Ivanti expose des identifiants partagés, PyMilvus et Vercel en volent, SugarBabies 2,2 M de pièces d'identité : l'identité reste la cible."
     },
     {
       "label": "Le mobile reste le chemin d'entrée le plus court",
       "category": "infosec",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "momentum": "nouveau",
-      "note": "RCS zéro-clic dans Google Messages, zéro-day iOS via MobileBackup, AuroraEx vise 150+ portefeuilles crypto : le téléphone d'abord."
+      "last_seen": "2026-12-23",
+      "momentum": "stable",
+      "note": "Apple colmate CVE-2026-145459, zero-day MobileBackup exploité en attaques ciblées via iOS 27.3.1 : le téléphone reste le chemin le plus court."
     },
     {
       "label": "La souveraineté se joue au lieu de déploiement",
       "category": "devops",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "momentum": "montant",
-      "note": "Unbound résout en local sans intermédiaire : la confiance quitte le tiers, mais la maintenance et la sécurité reviennent chez soi."
+      "note": "msvc-osx porte MSVC sur Apple Silicon, SliTaz documente dix ans de toolchain, wormhole s'auto-héberge en un binaire : l'outil redevient le lieu."
     },
     {
       "label": "Le scanner trie, la preuve d'exploitabilité manque",
       "category": "devops",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "momentum": "nouveau",
-      "note": "Draugr remonte 21 075 vulnérabilités sur 25 images sans savoir si le code est atteint ; Public Sentinel refuse un finding non prouvé."
-    },
-    {
-      "label": "L'ouverture s'arrête à la plateforme",
-      "category": "devops",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
-      "momentum": "stable",
-      "note": "Origami Studio macOS only, RTLBridge iPad M-series : l'open source comme argument, la plateforme comme verrou."
+      "last_seen": "2026-12-23",
+      "momentum": "montant",
+      "note": "19 360 CVE traités chez Microsoft en un an : le goulot passe de la découverte au triage humain et à la cartographie réelle de la surface."
     },
     {
       "label": "La brique propriétaire se réécrit à la main",
       "category": "devops",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "momentum": "stable",
-      "note": "Santra en C, OpenBattlenet en Rust, Vetro en WASM : quand l'éditeur verrouille, l'utilisateur réécrit et assume la maintenance."
+      "last_seen": "2026-12-23",
+      "momentum": "montant",
+      "note": "RSP1 SDR Driver remplace l'API SDRplay, rtl_tcp fork sert huit clients, OpenWXSDR quitte le Pi : la brique fermée se réécrit et s'ouvre."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "momentum": "montant",
-      "note": "Baseus BS-OH102 cartographié jusqu'à la flash SPI, clavier RGB→RCE, protocole EMU relu page par page : la relecture devient la preuve."
+      "note": "Tomy Tutor retrouve un port série bitbangé, la NES faillit devenir terminal de loterie, NT4 cachait un générique : le binaire est l'inventaire."
     },
     {
       "label": "La contrainte matérielle se déplace vers le logiciel",
       "category": "diy",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "momentum": "montant",
-      "note": "Mondrian en voix neurale HF, Midnight SDR agrège FT8/NAVTEX/AIS, MeshCore sur LibreSDR sans LoRA : le décodage déménage."
-    },
-    {
-      "label": "L'infrastructure de labo passe à la maison",
-      "category": "diy",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22",
-      "momentum": "montant",
-      "note": "Geminids traqués depuis Bordeaux avec un dipôle intérieur, un RTL-SDR V4 et un Pi sur le radar GRAVES : l'étage industriel chez soi."
+      "note": "qFT8 embarque son pilote RTL-SDR, OpenWXSDR passe sur Windows et Android, rtl_tcp sert huit clients : le décodage déménage dans le logiciel."
     },
     {
       "label": "Le contrôle d'usage remplace la propriété",
       "category": "societe",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-22",
-      "momentum": "montant",
-      "note": "Meta relie Muse à Instagram, Google ferme la recherche au-delà de la page 3 sans login : la session devient le péage de l'accès."
+      "momentum": "stable",
+      "note": "Meta relie Muse à Instagram, Google ferme la recherche au-delà de la page 3 sans login : la session reste le péage de l'accès."
+    },
+    {
+      "label": "La fuite en série devient le bruit de fond",
+      "category": "societe",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "momentum": "nouveau",
+      "note": "W3C, Yazio 26,5 M, Nestlé 1 M, SugarBabies 2,2 M le même jour ; ShinyHunters inculpé pour 60 entreprises : la brèche est le bruit de fond."
     }
   ],
   "watchlist": [
     {
+      "label": "Les places de marché de skills sont manipulables",
+      "category": "infosec",
+      "since": "2026-12-22",
+      "note": "Vercel retire 9 100 skills usurpant des outils légitimes pour voler des identifiants Windows : la réputation d'un skill ne vaut rien."
+    },
+    {
       "label": "Les PR non fusionnées exécutent du code dans les builds",
       "category": "infosec",
       "since": "2026-12-22",
-      "note": "Gemini CLI, Genesis, tRPC : du code attaquant a tourné dans les builds depuis des PR jamais fusionnées, clé d'API exposée."
+      "note": "PyMilvus 3.0.6 a embarqué un voleur via son pipeline, les secrets CI d'Open Interpreter visés : le build exécute ce que personne n'a relu."
     },
     {
       "label": "Le sandbox d'agent cloud s'échappe",
@@ -176,54 +184,54 @@
       "note": "SyncJack franchit le sandbox Daytona pour atteindre la production et des identifiants actifs : le contenant devient le maillon faible."
     },
     {
-      "label": "Les places de marché de skills sont manipulables",
-      "category": "infosec",
-      "since": "2026-12-22",
-      "note": "5 000 faux skills sur skills.sh, classement par compteurs d'installation artificiels : la réputation d'un skill ne vaut rien."
-    },
-    {
-      "label": "Les labos arment les défenseurs",
-      "category": "ia",
-      "since": "2026-12-22",
-      "note": "Nadella presse les labos d'armer aussi les défenseurs ; GPT-6.2 Cyber réservé à des clients triés : l'asymétrie offensive se négocie."
-    },
-    {
-      "label": "La sécurité alimentaire du FDM devient un débat",
-      "category": "diy",
-      "since": "2026-12-22",
-      "note": "CNC Kitchen assouplit sa ligne dure sur le FDM au contact de la nourriture : variété des filaments et santé à long terme à documenter."
-    },
-    {
       "label": "Le code solo sans LLM devient un argument",
       "category": "devops",
       "since": "2026-12-21",
-      "note": "Santra, 6 000 lignes de C, salué pour n porter aucun signe de LLM : le code solo hors IA générative redevient un critère de qualité."
+      "note": "SliTaz documente dix ans de travail dans l'ombre, Santra 6 000 lignes de C sans signe de LLM : le code solo hors IA redevient un critère."
+    },
+    {
+      "label": "Les LLM offensifs se vendent sur vérification",
+      "category": "ia",
+      "since": "2026-12-23",
+      "note": "Tophant sert MopMonk à des organisations vérifiées, +58% sur ExploitGym : le marché de l'exploit se segmente par la confiance."
+    },
+    {
+      "label": "Le composant jamais inventorié est le maillon faible",
+      "category": "infosec",
+      "since": "2026-12-23",
+      "note": "OpenWrt /ubus vieux de 13 ans, lmadmin FlexNet, MobileBackup : trois correctifs en 24 h sur des composants que personne n'inventoriait."
+    },
+    {
+      "label": "L'auto-hébergement en un binaire",
+      "category": "devops",
+      "since": "2026-12-23",
+      "note": "wormhole.page s'auto-héberge en un exécutable : le transit de fichiers quitte le service tiers sans monter d'infrastructure."
     }
   ],
   "tensions": [
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "OCTO cadre la délégation et Opus 5.6 resserre l'aide, pendant que GPT-6.2 Cyber enchaîne jusqu'au root et que les serveurs MCP cèdent : la confiance tient au cadre, pas au score."
+      "note": "GPT-6.2 Cyber et Claude 5.6 sont vendus sur liste restreinte pendant que Vercel retire 9 100 skills malveillants : la confiance se distribue par l'accès, pas par le score du modèle."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "GPT-6.2 Cyber et Storm-3429 automatisent l'exploit en heures, HMRC laisse 8,5 M de coordonnées invisibles pendant des années : la fenêtre se compte en heures, la remédiation en trimestres."
+      "note": "Ivanti suspend son cloud ITSM sans calendrier de restauration pendant que Microsoft traite 19 360 CVE en un an : la fenêtre d'exploitation se compte en heures, la remédiation en trimestres."
     },
     {
       "label": "L'IA offensive vs l'IA défensive",
-      "note": "GPT-6.2 Cyber est réservé à des clients sécurité triés pendant que Nadella presse les labos d'armer les défenseurs : la même capacité est vendue d'un côté et promise de l'autre."
+      "note": "GPT-6.2 Cyber réservé à des clients triés, MopMonk aux organisations vérifiées, pendant que Nadella réclame des prix défensifs : la même capacité est vendue d'un côté et promise de l'autre."
     },
     {
       "label": "Le scanner dit tout vs la preuve manque",
-      "note": "Draugr remonte 21 075 vulnérabilités sans savoir si le code est atteint, Public Sentinel refuse un finding non prouvé : le volume de constats ne fait pas un verdict."
+      "note": "19 360 CVE traités chez Microsoft, 21 075 vulnérabilités remontées par Draugr : le volume de constats ne fait pas un verdict, la preuve d'exploitabilité reste le différenciateur."
     },
     {
       "label": "Souveraineté proclamée vs dépendance de plateforme",
-      "note": "Unbound résout en local et le SDR passe au logiciel, mais Google fait du login le péage de la recherche et Washington serre les exports de puces : la souveraineté s'annonce là où la plateforme reste."
+      "note": "La pile SDR s'affranchit de l'OS unique et de l'API propriétaire, mais Linux Mint 27 retire l'installation à côté de Windows et Google fait du login un péage : la sortie se gagne au point d'installation."
     },
     {
       "label": "Vérifier l'identité vs la vendre",
-      "note": "Storm-3429 abuse d'identifiants de service-principaux, Meta relie Muse à Instagram, Google exige un login : l'identité vérifiée devient un actif coté, donc falsifiable."
+      "note": "SugarBabies expose 2,2 M de pièces d'identité, PyMilvus et Vercel volent des identifiants, Storm-3429 abuse des service-principaux : l'identité vérifiée est un actif coté, donc falsifiable."
     }
   ]
 }

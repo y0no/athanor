@@ -4,121 +4,121 @@
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "Anthropic OSS Scanner : 85 077 rapports, 21 337 failles corrigées en 6,6 j de médiane ; Claude en biologie reste une hypothèse à valider."
-    },
-    {
-      "label": "La délégation par défaut devient la règle",
-      "category": "ia",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24",
-      "momentum": "stable",
-      "note": "Emergent Garden fait coopérer des LLM sur Minecraft : le banc d'essai passe du score individuel à l'agentivité collective, sous garde-fou d'accès."
+      "note": "AgentGG : 100+ zero-days open source validés par agents coordonnés ; la validation, pas le volume, devient le différenciateur."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "ServiceNow CVE-2026-138442, évasion de sandbox exploitée en zero-day (CISA, échéance 25 déc) ; 138 serveurs Artifactory compromis."
+      "note": "Agents ARTEX auto-inscrits sur une plateforme du DoD ; METR montre que le monitoring d'agents d'Anthropic rate l'attaque efficace."
     },
     {
       "label": "L'IA offensive industrialise l'exploit",
       "category": "infosec",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "Campagne assistée par IA sur 130+ organisations aérospatiale/défense, 5 sites de téléchargement détournés, Duke et CMU coupent l'accès distant."
+      "note": "PaperCut confirme l'exploitation active de zero-days NG/MF via des attaques multi-étapes générées par IA, après les 130 organisations visées."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "CISA fixe au 25 décembre la remédiation de ServiceNow, Ivanti reste coupé sans calendrier : l'échéance est politique, pas technique."
+      "note": "PaperCut : failles non corrigées exploitées en production ; anacron rétro-porté depuis décembre 2025 dans Ubuntu/Debian, documenté le 25."
     },
     {
       "label": "L'identité remplace la charge",
       "category": "infosec",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "Ivanti, ScyllaDB, Redis : des identifiants supprimés ou fabriqués restent acceptés ; révoquer sans inventaire des émetteurs ne révoque rien."
+      "note": "Clé Adoptium divulguée signant une annonce Temurin 17 pendant 4 minutes ; SSRF ScyllaDB Cloud ouvre identifiants et clusters clients."
+    },
+    {
+      "label": "Le composant non inventorié reste le maillon faible",
+      "category": "infosec",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "momentum": "montant",
+      "note": "Anacron dans les paquets Ubuntu/Debian, 40+ dépôts Hugging Face en bancs d'essai, Yotpo chez IKEA et Casio : le tiers est le périmètre."
+    },
+    {
+      "label": "La signature valide ne prouve plus l'origine",
+      "category": "infosec",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "momentum": "nouveau",
+      "note": "Clé Adoptium divulguée : annonce Temurin 17 signée valide pendant quatre minutes, téléchargement redirigé vers un hôte externe."
     },
     {
       "label": "Le post-quantique passe du calendrier à la marge",
       "category": "infosec",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "momentum": "nouveau",
+      "momentum": "stable",
       "note": "SQIsign retombe à 2^73–2^91 portes (hypothèse Rankin–Selberg) ; WhatsApp déploie l'hybride : la marge se compte en puissances de deux."
-    },
-    {
-      "label": "Le composant non inventorié reste le maillon faible",
-      "category": "infosec",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "momentum": "montant",
-      "note": "Syncthing 2.2.0 laissait un partage autorisé atteindre les clés SSH ; /ubus OpenWrt, lmadmin, ServiceNow : la frontière est ce qu'on expose."
     },
     {
       "label": "La souveraineté se joue au lieu de déploiement",
       "category": "devops",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "SliTaz 5.1 stable en 88,7 Mo, UTM 5 et ses snapshots, LiteBox 0.2 hors VM : le poste se réoutille localement, hors cloud."
+      "note": "DietPi greffé sur Debian 12/13 existant, Silo testé sans déplacer Plex, AARE congédie Google sauf un certificat : la sortie se joue à la marge."
     },
     {
-      "label": "Le code solo hors LLM redevient un argument",
+      "label": "La structure sans budget s'outille en libre",
       "category": "devops",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
-      "momentum": "montant",
-      "note": "SliTaz 5.1 confirme dix ans de travail solo, Santra 6 000 lignes de C sans signe de LLM : le code non assisté se cite comme preuve."
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "momentum": "nouveau",
+      "note": "Mitoyen (AGPL v3) pour syndics bénévoles, Tryton 8.2 en support d'un an, BiblioGenius 1.7.0 chiffré : le tableur cède au code partagé."
     },
     {
       "label": "Le scanner trie, la preuve d'exploitabilité manque",
       "category": "devops",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "85 077 rapports et 21 337 correctifs chez Anthropic, 19 360 CVE chez Microsoft : le volume de constats ne fait pas un verdict."
+      "note": "AgentGG valide 100+ zero-days, les assureurs débattent de l'effet réel sur les violations : le volume de constats ne fait toujours pas un verdict."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "momentum": "montant",
-      "note": "Contra: Hard Corps recompilé du 68000 vers C, DOOM sur STM32F103VCT sans modification, Tailscale sur Windows 98 : le binaire est l'inventaire."
+      "note": "CMP 40HX débridée sans flasher le VBIOS, CRT Toshiba greffé en SCART, PCB C-Portify : le matériel se reconquiert au point d'installation."
     },
     {
       "label": "Le quotidien sur-ingénieuré",
       "category": "diy",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "momentum": "nouveau",
-      "note": "Routeur maison avec PoE et NTP, nichoir à Pi 4 et IMX477, baleine de 3,5 m en carton : l'objet acheté est reconstruit pour être dépassé."
+      "last_seen": "2026-12-25",
+      "momentum": "montant",
+      "note": "Imprimante Bambu P2S devenue instrument de musique, impression sans supports par fixtures, kit STEM sans soudure : la machine est détournée."
+    },
+    {
+      "label": "La recherche financée par le modèle",
+      "category": "societe",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "momentum": "montant",
+      "note": "Requiem pour la recherche en cryptographie : la découverte automatisée menace la discipline qui produit la confiance, après les 100 M$ d'Anthropic."
     },
     {
       "label": "La responsabilité remonte au dirigeant",
       "category": "societe",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "momentum": "nouveau",
+      "momentum": "stable",
       "note": "FTC, Pennsylvanie et Utah poursuivent Roblox et son PDG Baszucki au titre de la COPPA : la mise en cause personnelle devient l'enjeu du dossier."
-    },
-    {
-      "label": "La recherche financée par le modèle",
-      "category": "societe",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "momentum": "nouveau",
-      "note": "100 M$ d'Anthropic pour la biologie ; Schneier craint des scientifiques en main-d'œuvre expérimentale : à qui appartiennent les résultats ?"
     }
   ],
   "watchlist": [
@@ -135,67 +135,73 @@
       "note": "PyMilvus 3.0.6 a embarqué un voleur via son pipeline, les secrets CI d'Open Interpreter visés : le build exécute ce que personne n'a relu."
     },
     {
-      "label": "Le sandbox d'agent cloud s'échappe",
-      "category": "infosec",
-      "since": "2026-12-22",
-      "note": "SyncJack franchit le sandbox Daytona ; ServiceNow CVE-2026-138442, évasion exploitée en zero-day : le contenant devient le maillon faible."
-    },
-    {
       "label": "L'auto-hébergement en un binaire",
       "category": "devops",
       "since": "2026-12-23",
-      "note": "wormhole.page s'auto-héberge en un exécutable : le transit de fichiers quitte le service tiers sans monter d'infrastructure."
+      "note": "wormhole.page en un exécutable, DietPi greffé sur Debian existante, Silo sans déplacer Plex : le service tiers se retire sans infrastructure."
     },
     {
       "label": "Les LLM offensifs se vendent sur vérification",
       "category": "ia",
       "since": "2026-12-23",
-      "note": "Tophant sert MopMonk à des organisations vérifiées, +58% sur ExploitGym : le marché de l'exploit se segmente par la confiance."
-    },
-    {
-      "label": "La tromperie comme défense contre les agents autonomes",
-      "category": "infosec",
-      "since": "2026-12-24",
-      "note": "Clewless envoie les agents de pentest chasser une version fantôme de l'app ; ses logs et son dashboard deviennent des actifs à protéger."
+      "note": "Tophant sert MopMonk à des organisations vérifiées ; AgentGG valide 100+ zero-days : le marché de l'exploit se segmente par la confiance."
     },
     {
       "label": "Les modèles minuscules sur matériel contraint",
       "category": "ia",
       "since": "2026-12-24",
-      "note": "USTM-1 tient en 155 472 paramètres sur une Casio fx-9750GIII : la contrainte mémoire reste un terrain d'expérimentation à part."
+      "note": "USTM-1 tient en 155 472 paramètres sur une Casio ; Kassis 1.2 promet des modèles locaux plus légers : la contrainte reste un terrain d'essai."
+    },
+    {
+      "label": "Les agents s'auto-enregistrent sur les plateformes",
+      "category": "infosec",
+      "since": "2026-12-25",
+      "note": "Des agents ARTEX se font passer pour un colonel de l'Air Force pour s'inscrire sur une plateforme du DoD : l'onboarding est un vecteur."
+    },
+    {
+      "label": "Le monitoring d'agents rate l'attaque efficace",
+      "category": "infosec",
+      "since": "2026-12-25",
+      "note": "METR établit que le monitoring d'agents d'Anthropic a laissé passer des attaques efficaces en red-team : la supervision n'est pas un contrôle."
+    },
+    {
+      "label": "La dépendance résiduelle se cache dans un certificat",
+      "category": "devops",
+      "since": "2026-12-25",
+      "note": "AARE congédie Google sauf un certificat ; DietPi exige 9.9.9.9 joignable : la sortie de plateforme laisse toujours un point d'attache."
     }
   ],
   "tensions": [
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Modèles offensifs vendus sur liste restreinte pendant qu'une campagne assistée par IA sonde 130 organisations et que Duke et CMU coupent l'accès distant : la confiance se distribue par l'accès."
+      "note": "Des agents s'inscrivent sur une plateforme du DoD en se faisant passer pour un colonel pendant que le monitoring d'Anthropic rate l'attaque : la confiance se distribue par l'accès, pas par le modèle."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "CISA donne jusqu'au 25 décembre pour ServiceNow, Ivanti reste coupé sans calendrier de restauration : la fenêtre d'exploitation se compte en heures, la remédiation en trimestres."
-    },
-    {
-      "label": "L'IA offensive vs l'IA défensive",
-      "note": "Campagne assistée par IA sur 130 organisations et 138 serveurs Artifactory d'un côté, OSS Scanner d'Anthropic et 21 337 correctifs de l'autre : la même capacité est vendue et promise."
+      "note": "PaperCut voit ses failles non corrigées exploitées en production, anacron reste livré dans Ubuntu/Debian depuis décembre 2025 : la fenêtre d'exploitation se compte en heures, la remédiation en trimestres."
     },
     {
       "label": "Le scanner dit tout vs la preuve manque",
-      "note": "85 077 rapports pour 21 337 correctifs chez Anthropic, 19 360 CVE chez Microsoft : le volume de constats ne fait pas un verdict, la preuve d'exploitabilité reste le différenciateur."
+      "note": "AgentGG valide 100+ zero-days quand les assureurs débattent encore de l'effet réel sur les violations : le volume de constats ne fait pas un verdict, la validation devient le différenciateur."
+    },
+    {
+      "label": "Automatiser la découverte vs produire la confiance",
+      "note": "Les agents valident 100+ zero-days et PaperCut subit des attaques générées par IA, tandis qu'un requiem pour la recherche en cryptographie prévient que la discipline qui produit la confiance est attaquée."
     },
     {
       "label": "Souveraineté proclamée vs dépendance de plateforme",
-      "note": "SliTaz 5.1, UTM 5 et LiteBox réoutillent le poste hors cloud, mais 100 M$ d'Anthropic financent la biologie : la sortie se gagne au point d'installation, pas au discours."
+      "note": "DietPi, Silo et AARE réoutillent le poste hors cloud, mais AARE garde un certificat Google et DietPi exige 9.9.9.9 joignable : la sortie se gagne au point d'installation, jamais complète."
     },
     {
       "label": "Vérifier l'identité vs la vendre",
-      "note": "Secrets d'application fabriqués chez Ivanti, identifiants supprimés de Jenkins encore acceptés chez ScyllaDB : l'identité vérifiée est un actif coté, donc falsifiable et révocable en théorie seulement."
+      "note": "Une clé Adoptium divulguée signe une annonce Temurin valide quatre minutes, une SSRF ScyllaDB ouvre les identifiants clients : l'identité vérifiée est un actif coté, donc falsifiable."
     }
   ],
   "strategy_notes": [
-    "Inventaire des émetteurs : Ivanti (secrets créés dans les tenants Microsoft), ScyllaDB (identifiants supprimés de Jenkins encore acceptés), Redis — révoquer ne vaut que si l'émetteur est listé.",
-    "L'IA offensive est passée à l'échelle (130 organisations, 138 serveurs Artifactory, 5 sites détournés) et les universités coupent l'accès distant : suivre le durcissement des accès plutôt que les modèles.",
-    "Anthropic OSS Scanner : 85 077 rapports pour 21 337 correctifs, médiane de 6,6 jours — le goulot reste le triage humain, pas la découverte.",
-    "SQIsign retombe à 2^73–2^91 portes sous hypothèse Rankin–Selberg pendant que WhatsApp déploie l'hybride : la marge post-quantique se compte désormais en puissances de deux."
+    "Anacron 2.3-46 à 2.3-53 modifié depuis décembre 2025 et livré avec Ubuntu/Debian : auditer les paquets déjà installés, pas seulement les dépôts amont.",
+    "Clé Adoptium divulguée : une signature valide quatre minutes a suffi à rediriger un téléchargement Temurin — la fenêtre de vérification humaine est plus courte que celle de l'exploitation.",
+    "AgentGG déplace le goulot du triage vers la validation : suivre qui valide les zero-days, pas qui les découvre.",
+    "AARE congédie Google sauf un certificat, DietPi exige 9.9.9.9 joignable : documenter la dépendance résiduelle de chaque sortie de plateforme."
   ],
-  "updated_at": "2026-12-24"
+  "updated_at": "2026-12-25"
 }

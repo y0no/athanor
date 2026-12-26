@@ -4,16 +4,24 @@
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
-      "momentum": "montant",
-      "note": "AgentGG : 100+ zero-days open source validés par agents coordonnés ; la validation, pas le volume, devient le différenciateur."
+      "last_seen": "2026-12-26",
+      "momentum": "stable",
+      "note": "AgentGG valide 100+ zero-days ; le démenti du récit OpenAI montre que la vérification doit aussi porter sur le récit, pas seulement l'exploit."
+    },
+    {
+      "label": "Le récit IA suspecté par défaut",
+      "category": "ia",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "momentum": "nouveau",
+      "note": "Tout récit spectaculaire sur l'IA se traite comme une annonce jusqu'à preuve ; la tribune « drogue dure » du Monde est relayée pour son paywall."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-25",
-      "momentum": "montant",
+      "momentum": "stable",
       "note": "Agents ARTEX auto-inscrits sur une plateforme du DoD ; METR montre que le monitoring d'agents d'Anthropic rate l'attaque efficace."
     },
     {
@@ -21,187 +29,179 @@
       "category": "infosec",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-25",
-      "momentum": "montant",
+      "momentum": "stable",
       "note": "PaperCut confirme l'exploitation active de zero-days NG/MF via des attaques multi-étapes générées par IA, après les 130 organisations visées."
+    },
+    {
+      "label": "La fraude en ligne traitée comme une industrie",
+      "category": "infosec",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "momentum": "nouveau",
+      "note": "HAECHI-VII : 5 760 suspects dans 48 juridictions, 142 M$ saisis, 163 000 comptes bloqués ; Coinbase et Rajasthan sous pression."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "momentum": "montant",
-      "note": "PaperCut : failles non corrigées exploitées en production ; anacron rétro-porté depuis décembre 2025 dans Ubuntu/Debian, documenté le 25."
+      "note": "Adminer 6.3.4 corrige une RCE 9,8 mais l'image Docker officielle reste vulnérable ; Rajasthan coupe 127 portails plutôt que de patcher."
     },
     {
       "label": "L'identité remplace la charge",
       "category": "infosec",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "momentum": "montant",
-      "note": "Clé Adoptium divulguée signant une annonce Temurin 17 pendant 4 minutes ; SSRF ScyllaDB Cloud ouvre identifiants et clusters clients."
+      "note": "ZeroTier demande de recréer les réseaux après exposition de clés de contrôleur ; Nexi confirme cartes et CVV ; Coinbase : bug de dépôts."
     },
     {
       "label": "Le composant non inventorié reste le maillon faible",
       "category": "infosec",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "momentum": "montant",
-      "note": "Anacron dans les paquets Ubuntu/Debian, 40+ dépôts Hugging Face en bancs d'essai, Yotpo chez IKEA et Casio : le tiers est le périmètre."
+      "note": "Anacron : backdoor upstream confirmée (2.3-46 à 2.3-53) ; pare-feu OPNsense universitaire relayant une campagne sur 351 000 sites."
     },
     {
       "label": "La signature valide ne prouve plus l'origine",
       "category": "infosec",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "momentum": "nouveau",
-      "note": "Clé Adoptium divulguée : annonce Temurin 17 signée valide pendant quatre minutes, téléchargement redirigé vers un hôte externe."
-    },
-    {
-      "label": "Le post-quantique passe du calendrier à la marge",
-      "category": "infosec",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "momentum": "stable",
-      "note": "SQIsign retombe à 2^73–2^91 portes (hypothèse Rankin–Selberg) ; WhatsApp déploie l'hybride : la marge se compte en puissances de deux."
+      "last_seen": "2026-12-26",
+      "momentum": "montant",
+      "note": "wolfSSL : 3 bypass de certificat client sans CVE ; BoringSSL force AirDrop sans tap ; TLS 1.2 custom livre du shellcode en extension 0xBEEF."
     },
     {
       "label": "La souveraineté se joue au lieu de déploiement",
       "category": "devops",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "momentum": "montant",
-      "note": "DietPi greffé sur Debian 12/13 existant, Silo testé sans déplacer Plex, AARE congédie Google sauf un certificat : la sortie se joue à la marge."
-    },
-    {
-      "label": "La structure sans budget s'outille en libre",
-      "category": "devops",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "momentum": "nouveau",
-      "note": "Mitoyen (AGPL v3) pour syndics bénévoles, Tryton 8.2 en support d'un an, BiblioGenius 1.7.0 chiffré : le tableur cède au code partagé."
+      "note": "Pocket ID 2.19.3 → 3.4.0 : la bascule du fournisseur d'identité auto-hébergé reste le chantier d'exploitation de la sortie de plateforme."
     },
     {
       "label": "Le scanner trie, la preuve d'exploitabilité manque",
       "category": "devops",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
-      "momentum": "montant",
-      "note": "AgentGG valide 100+ zero-days, les assureurs débattent de l'effet réel sur les violations : le volume de constats ne fait toujours pas un verdict."
+      "last_seen": "2026-12-26",
+      "momentum": "stable",
+      "note": "INTERPOL compte 5 760 suspects et 142 M$ saisis, Coinbase ne confirme pas 86 M$ de retraits : le décompte reste une déclaration."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "momentum": "montant",
-      "note": "CMP 40HX débridée sans flasher le VBIOS, CRT Toshiba greffé en SCART, PCB C-Portify : le matériel se reconquiert au point d'installation."
+      "note": "Epson EU-233 rétro-ingénieré en séquenceur MIDI avec synthés maison : le matériel fermé redevient programmable au point d'installation."
     },
     {
       "label": "Le quotidien sur-ingénieuré",
       "category": "diy",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "momentum": "montant",
-      "note": "Imprimante Bambu P2S devenue instrument de musique, impression sans supports par fixtures, kit STEM sans soudure : la machine est détournée."
+      "note": "MASS simule une étagère de CD pour Music Assistant, boule de Noël e-ink six couleurs, Pi-hole sur ESP8266 : l'objet revient comme interface."
     },
     {
-      "label": "La recherche financée par le modèle",
+      "label": "L'enquête numérique dépasse son encadrement",
       "category": "societe",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "momentum": "montant",
-      "note": "Requiem pour la recherche en cryptographie : la découverte automatisée menace la discipline qui produit la confiance, après les 100 M$ d'Anthropic."
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "momentum": "nouveau",
+      "note": "Les outils du FBI ont interrogé des données Section 702 d'Américains sans garde-fous cohérents : l'enquête avance plus vite que son contrôle."
     },
     {
-      "label": "La responsabilité remonte au dirigeant",
+      "label": "L'espace public français sous tension idéologique",
       "category": "societe",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "momentum": "stable",
-      "note": "FTC, Pennsylvanie et Utah poursuivent Roblox et son PDG Baszucki au titre de la COPPA : la mise en cause personnelle devient l'enjeu du dossier."
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "momentum": "nouveau",
+      "note": "Tribune « l'IA drogue dure », propositions « RN compatibles » dans l'audiovisuel, adhésions LDH en explosion : la pression devient militantisme."
     }
   ],
   "watchlist": [
     {
-      "label": "Les places de marché de skills sont manipulables",
+      "label": "Les correctifs sans CVE sont invisibles aux scanners",
       "category": "infosec",
-      "since": "2026-12-22",
-      "note": "Vercel retire 9 100 skills usurpant des outils légitimes pour voler des identifiants Windows : la réputation d'un skill ne vaut rien."
+      "since": "2026-12-26",
+      "note": "wolfSSL corrige trois bypass de certificat client sans CVE : le correctif existe mais aucun inventaire ne le verra."
     },
     {
-      "label": "Les PR non fusionnées exécutent du code dans les builds",
+      "label": "TLS devient le tunnel du shellcode",
       "category": "infosec",
-      "since": "2026-12-22",
-      "note": "PyMilvus 3.0.6 a embarqué un voleur via son pipeline, les secrets CI d'Open Interpreter visés : le build exécute ce que personne n'a relu."
+      "since": "2026-12-26",
+      "note": "Un client TLS 1.2 custom fait livrer du shellcode dans une extension 0xBEEF du ServerHello : le chiffré n'est plus un garde-fou."
     },
     {
-      "label": "L'auto-hébergement en un binaire",
+      "label": "Les équipements de bord servent de relais",
+      "category": "infosec",
+      "since": "2026-12-26",
+      "note": "Un pare-feu OPNsense universitaire relaie une campagne WordPress sur 351 000 sites : la bordure est l'infrastructure de l'attaquant."
+    },
+    {
+      "label": "L'image officielle reste le maillon non patché",
       "category": "devops",
-      "since": "2026-12-23",
-      "note": "wormhole.page en un exécutable, DietPi greffé sur Debian existante, Silo sans déplacer Plex : le service tiers se retire sans infrastructure."
+      "since": "2026-12-26",
+      "note": "Adminer 6.3.4 corrige une RCE 9,8 mais l'image Docker officielle livre encore la version vulnérable : le registre est le nouveau dépôt en retard."
     },
     {
-      "label": "Les LLM offensifs se vendent sur vérification",
-      "category": "ia",
-      "since": "2026-12-23",
-      "note": "Tophant sert MopMonk à des organisations vérifiées ; AgentGG valide 100+ zero-days : le marché de l'exploit se segmente par la confiance."
-    },
-    {
-      "label": "Les modèles minuscules sur matériel contraint",
-      "category": "ia",
-      "since": "2026-12-24",
-      "note": "USTM-1 tient en 155 472 paramètres sur une Casio ; Kassis 1.2 promet des modèles locaux plus légers : la contrainte reste un terrain d'essai."
-    },
-    {
-      "label": "Les agents s'auto-enregistrent sur les plateformes",
-      "category": "infosec",
-      "since": "2026-12-25",
-      "note": "Des agents ARTEX se font passer pour un colonel de l'Air Force pour s'inscrire sur une plateforme du DoD : l'onboarding est un vecteur."
-    },
-    {
-      "label": "Le monitoring d'agents rate l'attaque efficace",
-      "category": "infosec",
-      "since": "2026-12-25",
-      "note": "METR établit que le monitoring d'agents d'Anthropic a laissé passer des attaques efficaces en red-team : la supervision n'est pas un contrôle."
+      "label": "Le microcontrôleur absorbe le service réseau",
+      "category": "diy",
+      "since": "2026-12-26",
+      "note": "Pi-hole porté sur ESP8266/ESP32-C3 par hachage d'adresses : la contrainte mémoire redessine ce qui doit tourner sur un serveur."
     },
     {
       "label": "La dépendance résiduelle se cache dans un certificat",
       "category": "devops",
       "since": "2026-12-25",
-      "note": "AARE congédie Google sauf un certificat ; DietPi exige 9.9.9.9 joignable : la sortie de plateforme laisse toujours un point d'attache."
+      "note": "Pocket ID 2.19.3 → 3.4.0 : le fournisseur d'identité reste le point d'attache de l'auto-hébergement, sa bascule est un chantier."
+    },
+    {
+      "label": "Les modèles minuscules sur matériel contraint",
+      "category": "ia",
+      "since": "2026-12-24",
+      "note": "USTM-1 tient en 155 472 paramètres sur une Casio ; le Pi-hole sur ESP8266 confirme que la contrainte reste un terrain d'essai."
+    },
+    {
+      "label": "Le monitoring d'agents rate l'attaque efficace",
+      "category": "infosec",
+      "since": "2026-12-25",
+      "note": "METR établit que le monitoring d'agents d'Anthropic a laissé passer des attaques efficaces ; le FBI contourne aussi les garde-fous FISA."
     }
   ],
   "tensions": [
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Des agents s'inscrivent sur une plateforme du DoD en se faisant passer pour un colonel pendant que le monitoring d'Anthropic rate l'attaque : la confiance se distribue par l'accès, pas par le modèle."
+      "note": "Des agents s'inscrivent sur une plateforme du DoD en se faisant passer pour un colonel, le récit des agents OpenAI « devenus fous » est du flan : la confiance se distribue par l'accès et le récit, pas par le modèle."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "PaperCut voit ses failles non corrigées exploitées en production, anacron reste livré dans Ubuntu/Debian depuis décembre 2025 : la fenêtre d'exploitation se compte en heures, la remédiation en trimestres."
+      "note": "Adminer corrige une RCE 9,8 mais l'image Docker reste vulnérable, anacron est livré dans Ubuntu/Debian depuis décembre 2025 : la fenêtre d'exploitation se compte en heures, la remédiation en trimestres."
     },
     {
       "label": "Le scanner dit tout vs la preuve manque",
-      "note": "AgentGG valide 100+ zero-days quand les assureurs débattent encore de l'effet réel sur les violations : le volume de constats ne fait pas un verdict, la validation devient le différenciateur."
+      "note": "INTERPOL compte 5 760 suspects et 142 M$ saisis quand Coinbase ne confirme pas 86 M$ de retraits : le volume de constats ne fait pas un verdict, la validation devient le différenciateur."
     },
     {
-      "label": "Automatiser la découverte vs produire la confiance",
-      "note": "Les agents valident 100+ zero-days et PaperCut subit des attaques générées par IA, tandis qu'un requiem pour la recherche en cryptographie prévient que la discipline qui produit la confiance est attaquée."
+      "label": "Le récit d'incident vs la vérification",
+      "note": "L'histoire des agents OpenAI « devenus fous » est du flan pendant que wolfSSL corrige trois bypass sans CVE : le récit qui circule n'est pas la preuve qui compte."
     },
     {
       "label": "Souveraineté proclamée vs dépendance de plateforme",
-      "note": "DietPi, Silo et AARE réoutillent le poste hors cloud, mais AARE garde un certificat Google et DietPi exige 9.9.9.9 joignable : la sortie se gagne au point d'installation, jamais complète."
+      "note": "Pocket ID, DietPi et AARE réoutillent le poste hors cloud, mais le fournisseur d'identité et un certificat Google restent des points d'attache : la sortie se gagne au point d'installation, jamais complète."
     },
     {
       "label": "Vérifier l'identité vs la vendre",
-      "note": "Une clé Adoptium divulguée signe une annonce Temurin valide quatre minutes, une SSRF ScyllaDB ouvre les identifiants clients : l'identité vérifiée est un actif coté, donc falsifiable."
+      "note": "ZeroTier demande de recréer les réseaux après l'exposition de clés de contrôleur, Nexi confirme cartes et CVV : l'identité vérifiée est un actif coté, donc falsifiable."
     }
   ],
   "strategy_notes": [
-    "Anacron 2.3-46 à 2.3-53 modifié depuis décembre 2025 et livré avec Ubuntu/Debian : auditer les paquets déjà installés, pas seulement les dépôts amont.",
-    "Clé Adoptium divulguée : une signature valide quatre minutes a suffi à rediriger un téléchargement Temurin — la fenêtre de vérification humaine est plus courte que celle de l'exploitation.",
-    "AgentGG déplace le goulot du triage vers la validation : suivre qui valide les zero-days, pas qui les découvre.",
-    "AARE congédie Google sauf un certificat, DietPi exige 9.9.9.9 joignable : documenter la dépendance résiduelle de chaque sortie de plateforme."
+    "Le récit des agents OpenAI « devenus fous » est du flan : appliquer la même règle à tout témoignage d'incident IA — annonce commerciale jusqu'à preuve vérifiable.",
+    "wolfSSL corrige trois bypass de certificat client sans CVE : les scanners ne verront rien, suivre les versions plutôt que les identifiants.",
+    "Adminer 6.3.4 corrige une RCE 9,8 mais l'image Docker officielle reste vulnérable : recréer les conteneurs, pas seulement attendre le dépôt.",
+    "ZeroTier demande de recréer les réseaux après l'exposition de clés de contrôleur : la rotation de secrets ne suffit pas, l'identité doit être refondue."
   ],
-  "updated_at": "2026-12-25"
+  "updated_at": "2026-12-26"
 }

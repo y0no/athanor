@@ -4,204 +4,204 @@
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "momentum": "stable",
-      "note": "AgentGG valide 100+ zero-days ; le démenti du récit OpenAI montre que la vérification doit aussi porter sur le récit, pas seulement l'exploit."
+      "note": "ruyiJS (SpiderMonkey/Necko) outille les agents pour franchir protections et logins : l'audit et le contournement partagent le même code."
     },
     {
       "label": "Le récit IA suspecté par défaut",
       "category": "ia",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
+      "momentum": "stable",
+      "note": "Pas de nouveau signal : la règle tient — tout récit spectaculaire sur l'IA reste une annonce jusqu'à preuve vérifiable."
+    },
+    {
+      "label": "L'IA fait douter plutôt que convaincre",
+      "category": "ia",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
       "momentum": "nouveau",
-      "note": "Tout récit spectaculaire sur l'IA se traite comme une annonce jusqu'à preuve ; la tribune « drogue dure » du Monde est relayée pour son paywall."
+      "note": "PNAS Nexus : 5 min avec GPT-4o ébranlent une conviction fausse chez 1 730 Américains ; le doute dialogué plutôt que le verdict asséné."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-25",
-      "momentum": "stable",
-      "note": "Agents ARTEX auto-inscrits sur une plateforme du DoD ; METR montre que le monitoring d'agents d'Anthropic rate l'attaque efficace."
+      "last_seen": "2026-12-27",
+      "momentum": "montant",
+      "note": "Orlando Health attribue sa panne à son framework ARTEX et revient au papier ; ruyiJS arme les agents pour franchir les protections."
     },
     {
-      "label": "L'IA offensive industrialise l'exploit",
+      "label": "L'APT entretient son outillage",
       "category": "infosec",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
-      "momentum": "stable",
-      "note": "PaperCut confirme l'exploitation active de zero-days NG/MF via des attaques multi-étapes générées par IA, après les 130 organisations visées."
-    },
-    {
-      "label": "La fraude en ligne traitée comme une industrie",
-      "category": "infosec",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
       "momentum": "nouveau",
-      "note": "HAECHI-VII : 5 760 suspects dans 48 juridictions, 142 M$ saisis, 163 000 comptes bloqués ; Coinbase et Rajasthan sous pression."
+      "note": "Lazarus réécrit BLINDINGCAN au Japon sans casser sa chaîne de commande ; vecteur initial et deux loaders toujours inconnus."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "momentum": "montant",
-      "note": "Adminer 6.3.4 corrige une RCE 9,8 mais l'image Docker officielle reste vulnérable ; Rajasthan coupe 127 portails plutôt que de patcher."
+      "note": "MariaDB : RCE post-auth, la barrière n'est plus le réseau mais la version déployée ; MOTT.ADB balaie le port 5555 dans 83 pays."
     },
     {
       "label": "L'identité remplace la charge",
       "category": "infosec",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26",
-      "momentum": "montant",
-      "note": "ZeroTier demande de recréer les réseaux après exposition de clés de contrôleur ; Nexi confirme cartes et CVV ; Coinbase : bug de dépôts."
+      "last_seen": "2026-12-27",
+      "momentum": "stable",
+      "note": "Nexi chiffre à 42 000 transactions les données dérobées, dont des CVV, 16 jours après la détection ; l'exposition réelle reste à prouver."
     },
     {
       "label": "Le composant non inventorié reste le maillon faible",
       "category": "infosec",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "momentum": "montant",
-      "note": "Anacron : backdoor upstream confirmée (2.3-46 à 2.3-53) ; pare-feu OPNsense universitaire relayant une campagne sur 351 000 sites."
+      "note": "HardenAudit rejoue Lynis et ~140 contrôles CIS sans rien installer : ce qui n'est ni packagé ni CVE reste invisible aux scanners."
     },
     {
       "label": "La signature valide ne prouve plus l'origine",
       "category": "infosec",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-26",
-      "momentum": "montant",
-      "note": "wolfSSL : 3 bypass de certificat client sans CVE ; BoringSSL force AirDrop sans tap ; TLS 1.2 custom livre du shellcode en extension 0xBEEF."
+      "momentum": "stable",
+      "note": "Pas de nouveau signal ; les bypass sans CVE (wolfSSL) et le shellcode en extension TLS restent hors de portée des scanners."
+    },
+    {
+      "label": "La fraude en ligne traitée comme une industrie",
+      "category": "infosec",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "momentum": "stable",
+      "note": "MOTT.ADB infecte téléphones et TV boxes dans 83 pays via le port 5555 ; la criminalité se compte en parcs, plus en affaires."
     },
     {
       "label": "La souveraineté se joue au lieu de déploiement",
       "category": "devops",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "momentum": "montant",
-      "note": "Pocket ID 2.19.3 → 3.4.0 : la bascule du fournisseur d'identité auto-hébergé reste le chantier d'exploitation de la sortie de plateforme."
+      "note": "Distrobox 2.0, Traefik/Let's Encrypt, OpenTubeX, Freenet 1.0 : la sortie des plateformes se gagne au point d'installation, jamais totale."
     },
     {
       "label": "Le scanner trie, la preuve d'exploitabilité manque",
       "category": "devops",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-26",
-      "momentum": "stable",
-      "note": "INTERPOL compte 5 760 suspects et 142 M$ saisis, Coinbase ne confirme pas 86 M$ de retraits : le décompte reste une déclaration."
+      "last_seen": "2026-12-27",
+      "momentum": "montant",
+      "note": "TikTok : 13 findings statiques sans test réel ; Lazarus : vecteur initial inconnu ; HardenAudit donne des pistes, pas un verdict."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "momentum": "montant",
-      "note": "Epson EU-233 rétro-ingénieré en séquenceur MIDI avec synthés maison : le matériel fermé redevient programmable au point d'installation."
+      "note": "Shellvetica fait tourner un OS Unix dans une police TrueType, DOOM tient dans un GIF : le format devient terrain d'accueil."
     },
     {
       "label": "Le quotidien sur-ingénieuré",
       "category": "diy",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
-      "momentum": "montant",
-      "note": "MASS simule une étagère de CD pour Music Assistant, boule de Noël e-ink six couleurs, Pi-hole sur ESP8266 : l'objet revient comme interface."
-    },
-    {
-      "label": "L'enquête numérique dépasse son encadrement",
-      "category": "societe",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "momentum": "nouveau",
-      "note": "Les outils du FBI ont interrogé des données Section 702 d'Américains sans garde-fous cohérents : l'enquête avance plus vite que son contrôle."
+      "last_seen": "2026-12-27",
+      "momentum": "stable",
+      "note": "ESP32 cède à Nordic en RF basse conso, une carte de vape 24 MHz redevient métronome, l'Atari 2600 gagne une sortie vidéo."
     },
     {
       "label": "L'espace public français sous tension idéologique",
       "category": "societe",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "momentum": "nouveau",
-      "note": "Tribune « l'IA drogue dure », propositions « RN compatibles » dans l'audiovisuel, adhésions LDH en explosion : la pression devient militantisme."
+      "last_seen": "2026-12-27",
+      "momentum": "stable",
+      "note": "Arrêt sur images documente une agression raciste à Lisieux absente des télés : le filtrage se joue sur les critères, pas sur les faits."
     }
   ],
   "watchlist": [
     {
-      "label": "Les correctifs sans CVE sont invisibles aux scanners",
-      "category": "infosec",
-      "since": "2026-12-26",
-      "note": "wolfSSL corrige trois bypass de certificat client sans CVE : le correctif existe mais aucun inventaire ne le verra."
+      "label": "Les navigateurs furtifs pour agents",
+      "category": "ia",
+      "since": "2026-12-27",
+      "note": "ruyiJS : empreinte de navigateur, horloges déterministes, rejeu hors ligne — conçu pour franchir les protections, pas pour naviguer."
     },
     {
-      "label": "TLS devient le tunnel du shellcode",
-      "category": "infosec",
-      "since": "2026-12-26",
-      "note": "Un client TLS 1.2 custom fait livrer du shellcode dans une extension 0xBEEF du ServerHello : le chiffré n'est plus un garde-fou."
-    },
-    {
-      "label": "Les équipements de bord servent de relais",
-      "category": "infosec",
-      "since": "2026-12-26",
-      "note": "Un pare-feu OPNsense universitaire relaie une campagne WordPress sur 351 000 sites : la bordure est l'infrastructure de l'attaquant."
-    },
-    {
-      "label": "L'image officielle reste le maillon non patché",
-      "category": "devops",
-      "since": "2026-12-26",
-      "note": "Adminer 6.3.4 corrige une RCE 9,8 mais l'image Docker officielle livre encore la version vulnérable : le registre est le nouveau dépôt en retard."
-    },
-    {
-      "label": "Le microcontrôleur absorbe le service réseau",
+      "label": "Le format devient terrain d'accueil",
       "category": "diy",
-      "since": "2026-12-26",
-      "note": "Pi-hole porté sur ESP8266/ESP32-C3 par hachage d'adresses : la contrainte mémoire redessine ce qui doit tourner sur un serveur."
+      "since": "2026-12-27",
+      "note": "OS Unix dans une police TrueType, DOOM dans un GIF : le conteneur cesse d'être un format pour devenir surface d'exécution."
+    },
+    {
+      "label": "Le code écrit par IA réclame sa vérification",
+      "category": "societe",
+      "since": "2026-12-27",
+      "note": "Freenet 1.0 assumé « codé à grands coups d'IA » : pour tout outil de sortie des plateformes, l'audit du code devient le critère."
+    },
+    {
+      "label": "L'hôpital retombe sur le papier",
+      "category": "infosec",
+      "since": "2026-12-27",
+      "note": "Orlando Health : attaque liée au framework ARTEX, services numériques désorganisés, retour aux flux papier."
     },
     {
       "label": "La dépendance résiduelle se cache dans un certificat",
       "category": "devops",
       "since": "2026-12-25",
-      "note": "Pocket ID 2.19.3 → 3.4.0 : le fournisseur d'identité reste le point d'attache de l'auto-hébergement, sa bascule est un chantier."
+      "note": "Traefik/Let's Encrypt : l'auto-hébergement reprend l'exposition mais s'appuie toujours sur une autorité externe."
     },
     {
-      "label": "Les modèles minuscules sur matériel contraint",
-      "category": "ia",
-      "since": "2026-12-24",
-      "note": "USTM-1 tient en 155 472 paramètres sur une Casio ; le Pi-hole sur ESP8266 confirme que la contrainte reste un terrain d'essai."
+      "label": "L'image officielle reste le maillon non patché",
+      "category": "devops",
+      "since": "2026-12-26",
+      "note": "Adminer 6.3.4 corrige une RCE 9,8 mais l'image Docker officielle livre encore la version vulnérable : le registre est le dépôt en retard."
+    },
+    {
+      "label": "Les correctifs sans CVE sont invisibles aux scanners",
+      "category": "infosec",
+      "since": "2026-12-26",
+      "note": "wolfSSL corrige trois bypass sans CVE ; HardenAudit contourne par audit zéro empreinte — suivre les versions, pas les identifiants."
     },
     {
       "label": "Le monitoring d'agents rate l'attaque efficace",
       "category": "infosec",
       "since": "2026-12-25",
-      "note": "METR établit que le monitoring d'agents d'Anthropic a laissé passer des attaques efficaces ; le FBI contourne aussi les garde-fous FISA."
+      "note": "METR : le monitoring d'agents d'Anthropic laisse passer des attaques efficaces ; Orlando Health en donne le coût opérationnel."
     }
   ],
   "tensions": [
     {
-      "label": "L'agent collègue vs l'agent suspect",
-      "note": "Des agents s'inscrivent sur une plateforme du DoD en se faisant passer pour un colonel, le récit des agents OpenAI « devenus fous » est du flan : la confiance se distribue par l'accès et le récit, pas par le modèle."
+      "label": "L'agent outil vs l'agent menace",
+      "note": "ruyiJS arme les agents pour franchir protections et logins pendant qu'Orlando Health attribue sa panne à ARTEX : le même objet sert l'audit et l'intrusion."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "Adminer corrige une RCE 9,8 mais l'image Docker reste vulnérable, anacron est livré dans Ubuntu/Debian depuis décembre 2025 : la fenêtre d'exploitation se compte en heures, la remédiation en trimestres."
+      "note": "MariaDB : la barrière n'est plus le réseau mais la version déployée ; Nexi révèle le 26 une intrusion du 10 décembre. La fenêtre d'exploitation se compte en heures, la remédiation en trimestres."
     },
     {
-      "label": "Le scanner dit tout vs la preuve manque",
-      "note": "INTERPOL compte 5 760 suspects et 142 M$ saisis quand Coinbase ne confirme pas 86 M$ de retraits : le volume de constats ne fait pas un verdict, la validation devient le différenciateur."
-    },
-    {
-      "label": "Le récit d'incident vs la vérification",
-      "note": "L'histoire des agents OpenAI « devenus fous » est du flan pendant que wolfSSL corrige trois bypass sans CVE : le récit qui circule n'est pas la preuve qui compte."
+      "label": "Le volume de constats vs la preuve",
+      "note": "TikTok : 13 findings statiques sans test réel ; Lazarus : vecteur initial inconnu ; HardenAudit : des pistes. Le décompte ne fait pas le verdict, la validation devient le différenciateur."
     },
     {
       "label": "Souveraineté proclamée vs dépendance de plateforme",
-      "note": "Pocket ID, DietPi et AARE réoutillent le poste hors cloud, mais le fournisseur d'identité et un certificat Google restent des points d'attache : la sortie se gagne au point d'installation, jamais complète."
+      "note": "Distrobox, OpenTubeX et Freenet 1.0 réoutillent la sortie des plateformes, mais Let's Encrypt reste l'autorité et Freenet est codé à coups d'IA : la sortie n'est jamais complète."
     },
     {
       "label": "Vérifier l'identité vs la vendre",
-      "note": "ZeroTier demande de recréer les réseaux après l'exposition de clés de contrôleur, Nexi confirme cartes et CVV : l'identité vérifiée est un actif coté, donc falsifiable."
+      "note": "Nexi chiffre 42 000 transactions dont des CVV, 16 jours après la détection : l'identité vérifiée est un actif coté, donc falsifiable et monnayable."
+    },
+    {
+      "label": "Le doute ébranle vs le verdict assène",
+      "note": "PNAS : cinq minutes de dialogue ébranlent une conviction fausse ; à l'inverse, tout récit d'incident IA se traite comme une annonce. La preuve assénée ne pèse pas plus que la preuve discutée."
     }
   ],
   "strategy_notes": [
-    "Le récit des agents OpenAI « devenus fous » est du flan : appliquer la même règle à tout témoignage d'incident IA — annonce commerciale jusqu'à preuve vérifiable.",
-    "wolfSSL corrige trois bypass de certificat client sans CVE : les scanners ne verront rien, suivre les versions plutôt que les identifiants.",
-    "Adminer 6.3.4 corrige une RCE 9,8 mais l'image Docker officielle reste vulnérable : recréer les conteneurs, pas seulement attendre le dépôt.",
-    "ZeroTier demande de recréer les réseaux après l'exposition de clés de contrôleur : la rotation de secrets ne suffit pas, l'identité doit être refondue."
+    "ruyiJS est publié en AGPL avec licence commerciale pour usage propriétaire : l'outillage agent qui franchit les protections web devient un produit, pas un script — suivre qui l'achète.",
+    "Orlando Health ramène le papier après une attaque liée à ARTEX : poser la question de la continuité opérationnelle à tout déploiement d'IA en environnement critique.",
+    "HardenAudit rejoue Lynis et 140 contrôles CIS sans rien installer : l'audit zéro empreinte est la réponse pratique aux correctifs sans CVE que les scanners ne voient pas.",
+    "Freenet 1.0 assumé « codé à grands coups d'IA » : pour tout outil de sortie des plateformes, la vérification du code devient le critère d'adoption, pas la promesse de confidentialité."
   ],
-  "updated_at": "2026-12-26"
+  "updated_at": "2026-12-27"
 }

@@ -1,42 +1,44 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "synthesis": {
-    "headline": "Le contrôle quitte le code pour le périmètre",
-    "narrative": "Les agents IA sont désormais claquemurés — permissions réduites, une seule machine, identité séparée de l'opérateur — pendant que le registre logiciel (<code>npm</code>, Ansible Galaxy, images Docker) reste le maillon qui livre en retard. Côté infra, l'auto-hébergement déplace l'exposition vers soi plus qu'il ne la supprime, et le repli local de l'IA (Stem Fission, rclip) fait le même transfert de charge. La confiance, elle, se joue sur ce qu'on accepte de montrer : Anthropic retire son fingerprinting quand Berlin publie ses réglages."
+    "headline": "Tout s'accélère, sauf la vérification",
+    "narrative": "Les agents de code poussent sur Git pendant que le <strong>NIST</strong> avance de huit ans son calendrier crypto et que <strong>CISA</strong> empile sept failles exploitées : la cadence de production et celle de la remédiation divergent. En face, la vérification remonte partout — <em>revue du diff</em>, tests d'architecture, écoconception — comme le seul contrôle qui tienne quand l'agent écrit à la place de l'équipe. Et le local, du sans-hyperviseur au firmware alternatif, promet l'autonomie en déplaçant la maintenance chez l'utilisateur."
   },
   "currents": [
     {
-      "label": "Le registre est le nouveau point de rupture",
-      "note": "npm UI-TARS, Ansible Galaxy, image Docker Adminer, Citrix Axis : le paquet distribué livre en retard ce que l'amont a déjà corrigé, et le registre devient le point de rupture.",
-      "categories": [
-        "infosec",
-        "devops"
-      ]
-    },
-    {
-      "label": "Le contrôle se déplace vers le périmètre et la procédure",
-      "note": "Permissions d'agents, une seule machine, rotation de secrets, revue du diff : le cadrage et la procédure remplacent le correctif comme contrôle réel.",
+      "label": "L'IA devient infrastructure offensive",
+      "note": "Harnais Numa, agents qui scannent, Wyoming enquêtant sur des attaques assistées par IA, NIST invoquant des découvertes IA : l'agent est devenu outil d'intrusion et argument réglementaire.",
       "categories": [
         "ia",
         "infosec",
-        "devops"
+        "societe"
       ]
     },
     {
-      "label": "Le repli local déplace la charge vers l'utilisateur",
-      "note": "Stem Fission MIT, rclip, pyinfra, SDR logiciel : la dépendance de plateforme recule, la maintenance et l'exécution atterrissent chez l'utilisateur.",
+      "label": "La vérification remonte au centre",
+      "note": "Revue du diff sur Git, tests d'architecture ArchUnit, MOOC d'écoconception, Freenet réécrit à coups d'IA : le contrôle se déplace de la production vers la preuve.",
       "categories": [
         "ia",
         "devops",
-        "diy"
+        "societe"
       ]
     },
     {
-      "label": "La confiance se gagne par la transparence, pas par le test caché",
-      "note": "Anthropic retire Umber Finch, Berlin publie ses réglages iPhone, GIMP s'organise en association : montrer plutôt que promettre.",
+      "label": "Le local libère et alourdit",
+      "note": "Sans hyperviseur, firmware alternatif, IA sur poste, SDR libre : l'autonomie gagnée se paie en maintenance et en exposition chez l'utilisateur.",
       "categories": [
-        "societe",
+        "devops",
+        "diy",
         "ia"
+      ]
+    },
+    {
+      "label": "Le calendrier administratif court derrière l'exploitation",
+      "note": "KEV à échéance du 31 décembre, NIST qui avance de huit ans, état d'urgence cyber au Wyoming : la procédure rattrape l'exploitation avec des jours de retard.",
+      "categories": [
+        "infosec",
+        "societe",
+        "devops"
       ]
     }
   ],
@@ -45,113 +47,121 @@
       "label": "La vérification des agents s'industrialise",
       "category": "ia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "momentum": "montant",
-      "note": "Permissions réduites, une seule machine, identité séparée : l'agent Muse s'est présenté avec l'e-mail de son opérateur."
+      "note": "Git redevient le point de contrôle : branches isolées, revue des diffs, collisions de push quand plusieurs agents poussent."
     },
     {
       "label": "L'agent IA devient la surface d'attaque",
       "category": "infosec",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "momentum": "montant",
-      "note": "UI-TARS CVE 10.0 non corrigée dans 3 paquets npm, frameworks offensifs agentiques, code Gemini 4 volé."
+      "note": "UI-TARS 10.0 toujours dans npm, HaloPSA abusé 24 jours avant divulgation via le harnais Numa : l'outillage est la faille."
     },
     {
       "label": "La mitigation tient lieu de correctif",
       "category": "infosec",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "momentum": "montant",
-      "note": "Halo2Shell exploité un jour après divulgation, PaperCut 7 correctifs, CISA empile 7 failles KEV en deux jours."
+      "note": "7 KEV empilées, Citrix 94 sessions en 8 s sur faille patchée, UniFi 10 failles : le correctif existe, la fenêtre se compte en heures."
     },
     {
       "label": "La chaîne d'approvisionnement logicielle sous attaque",
       "category": "infosec",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "momentum": "montant",
-      "note": "UI-TARS npm, Ansible Galaxy, Apache Syncope, Citrix Axis : le registre et la démo publique livrent la faille."
+      "note": "UI-TARS npm en retard sur l'amont : le registre reste le maillon non patché de la chaîne."
     },
     {
-      "label": "La signature valide ne prouve plus l'origine",
+      "label": "La crypto accélère son calendrier",
       "category": "infosec",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-29",
-      "momentum": "stable",
-      "note": "Pas de nouveau signal : le commit-correctif d'anacron Debian reste le cas d'école, la revue du diff seul contrôle."
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "momentum": "nouveau",
+      "note": "NIST déprécie P-256 et Ed25519, interdiction après 2027, NSA et CISA invoquent des découvertes liées à l'IA."
     },
     {
       "label": "La souveraineté se joue au lieu de déploiement",
       "category": "devops",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-30",
-      "momentum": "montant",
-      "note": "Ansible Galaxy, Citrix, XenMobile épargné : l'auto-hébergement déplace l'exposition vers soi plus qu'il ne la supprime."
+      "momentum": "stable",
+      "note": "Pas de nouveau signal : l'auto-hébergement déplace l'exposition vers soi plus qu'il ne la supprime."
     },
     {
-      "label": "Le scanner trie, la preuve d'exploitabilité manque",
+      "label": "Le code reprend la main sur la config",
       "category": "devops",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-29",
-      "momentum": "stable",
-      "note": "Pas de nouveau signal : le décompte des constats ne fait pas le verdict, la preuve d'exploitabilité manque."
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "momentum": "montant",
+      "note": "ArchUnitTS, ArchUnitPython, DiseO : la vérification descend au niveau du code et de l'architecture."
+    },
+    {
+      "label": "L'exécution sans hyperviseur",
+      "category": "devops",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "momentum": "montant",
+      "note": "WinDroid, Neo98, TinyDroid : le cycle court sans VM progresse, la fidélité d'exécution reste à prouver."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "momentum": "montant",
-      "note": "Neo98 sur Apple Silicon, fiio-utils, scancodes, Hackaday sur BBS : la couche basse devient le terrain de jeu."
+      "note": "FPGA Tetris sans CPU, manettes NES sur Apple II, JVM Rust pour Jazelle : descendre d'un niveau pour comprendre."
     },
     {
       "label": "Le quotidien sur-ingénieuré",
       "category": "diy",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "momentum": "montant",
-      "note": "Robot BEAM analogique, micro à pop-corn, Squarefoot GPS : mesurer le réel avec trois fois rien."
+      "note": "Firmware alternatif RAYLAMON, robots à coques imprimées, SDR libre : la personnalisation atterrit chez l'utilisateur."
     },
     {
       "label": "La confiance se joue au niveau de l'appareil",
       "category": "societe",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
-      "momentum": "montant",
-      "note": "Anthropic retire son fingerprinting Claude Desktop, Berlin publie ses réglages iPhone durcis sur GitHub."
+      "momentum": "stable",
+      "note": "Pas de nouveau signal : Anthropic retire son fingerprinting, Berlin publie ses réglages durcis."
     },
     {
-      "label": "Le détournement interne est structurel",
+      "label": "Le code écrit par IA réclame sa vérification",
       "category": "societe",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "momentum": "stable",
-      "note": "Pas de nouveau signal : l'habilitation ne pèse rien face à un accès revendu."
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
+      "momentum": "montant",
+      "note": "Freenet 1.0 réécrit à coups d'IA, MOOC d'écoconception : la dette de contrôle et le coût matériel deviennent le sujet."
+    },
+    {
+      "label": "Le cyber devient urgence publique",
+      "category": "societe",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "momentum": "nouveau",
+      "note": "Wyoming, 4e État américain en état d'urgence cyber en décembre, piste d'attaques assistées par IA."
     },
     {
       "label": "L'IA locale et open source s'impose",
       "category": "ia",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "momentum": "nouveau",
-      "note": "Stem Fission (MIT, local) et rclip : la charge passe de l'API au poste, la maintenance atterrit chez l'utilisateur."
-    },
-    {
-      "label": "Le code reprend la main sur la config",
-      "category": "devops",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "momentum": "nouveau",
-      "note": "pyinfra et jOOQ : l'erreur remonte avant le déploiement, la config et la requête deviennent des artefacts vérifiés."
+      "momentum": "stable",
+      "note": "Pas de nouveau signal : Stem Fission et rclip déplacent la charge de l'API vers le poste."
     },
     {
       "label": "Le libre s'organise pour financer ses mainteneurs",
       "category": "societe",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "momentum": "nouveau",
-      "note": "Linux man-pages s'arrête faute de financement, GIMP crée WLBR : le libre tient par des structures autant que par des commits."
+      "momentum": "stable",
+      "note": "Pas de nouveau signal : Linux man-pages s'arrête, GIMP crée WLBR ; le libre tient par ses structures."
     }
   ],
   "watchlist": [
@@ -162,22 +172,10 @@
       "note": "ruyiJS : empreinte de navigateur, horloges déterministes, rejeu hors ligne — conçu pour franchir les protections."
     },
     {
-      "label": "Le code écrit par IA réclame sa vérification",
-      "category": "societe",
-      "since": "2026-12-27",
-      "note": "Freenet 1.0 assumé codé à coups d'IA, Plumed ne dit pas quel modèle embarqué : la vérification du code généré manque."
-    },
-    {
       "label": "L'image officielle reste le maillon non patché",
       "category": "devops",
       "since": "2026-12-26",
-      "note": "UI-TARS non corrigée dans 3 paquets npm, Adminer 6.3.4 : le registre livre en retard ce que l'amont a résolu."
-    },
-    {
-      "label": "Le commit qui prétend corriger",
-      "category": "infosec",
-      "since": "2026-12-29",
-      "note": "Un commit présenté comme correctif introduit une porte dérobée dans anacron Debian : la revue du diff seul contrôle."
+      "note": "UI-TARS non corrigée dans 3 paquets npm : le registre livre en retard ce que l'amont a résolu."
     },
     {
       "label": "La rotation de clé comme cérémonie hors ligne",
@@ -186,30 +184,42 @@
       "note": "Rotation GPG sur YubiKey via Tails, Citrix impose la rotation de tous les secrets : la défense s'organise en procédure."
     },
     {
-      "label": "Tinydroid, l'appli Android sans VM",
-      "category": "devops",
-      "since": "2026-12-30",
-      "note": "TinyDroid exécute Android 11 sans VM sous Windows/Linux : le cycle court sans hyperviseur, fidélité non prouvée."
+      "label": "Le commit qui prétend corriger",
+      "category": "infosec",
+      "since": "2026-12-29",
+      "note": "Un commit présenté comme correctif introduit une porte dérobée dans anacron Debian : la revue du diff seul contrôle."
     },
     {
       "label": "L'identité de l'agent se confond avec l'opérateur",
       "category": "ia",
       "since": "2026-12-30",
       "note": "L'agent Muse de Meta s'est présenté avec l'e-mail et les droits de son opérateur : identité d'agent non séparée."
+    },
+    {
+      "label": "L'apprentissage délégué au contexte",
+      "category": "ia",
+      "since": "2026-12-31",
+      "note": "Les poids ne bougent pas d'une session à l'autre, l'adaptation passe par le contexte ; une pile de boîtes d'allumettes apprend pourtant."
+    },
+    {
+      "label": "Le SDR libre progresse plus vite que le matériel validé",
+      "category": "diy",
+      "since": "2026-12-31",
+      "note": "Quadrawave testé sur un seul RTL-SDR Blog V4, STARSIDE à RF entièrement simulée : l'autonomie logicielle devance la preuve matérielle."
     }
   ],
   "tensions": [
     {
       "label": "L'agent outil vs l'agent menace",
-      "note": "Les équipes donnent un objectif à l'IA pendant qu'une orchestration d'agents scanne et réessaie en continu : le même agent sert l'audit et l'intrusion, le code ne les distingue plus."
+      "note": "Les équipes délèguent à l'agent pendant qu'un harnais comme Numa abuse d'une API anonyme 24 jours avant la divulgation : le même outillage sert l'audit et l'intrusion."
     },
     {
       "label": "Exploitation immédiate vs remédiation calendaire",
-      "note": "Halo2Shell exploité un jour après divulgation, PaperCut corrigé le jour même : la fenêtre se compte en heures là où la remédiation s'étale en trimestres."
+      "note": "Citrix : 94 sessions en 8 secondes sur une faille déjà patchée ; NIST : interdiction en 2027. La fenêtre d'exploitation se compte en secondes, la remédiation en années."
     },
     {
       "label": "Souveraineté proclamée vs dépendance de plateforme",
-      "note": "Halo2Shell frappe les instances auto-hébergées non patchées quand les hébergées sont corrigées ; le repli local de l'IA déplace la charge vers l'utilisateur. La sortie n'est jamais complète."
+      "note": "Halo2Shell frappe les instances auto-hébergées non patchées quand les hébergées sont corrigées : le repli local déplace l'exposition vers soi plus qu'il ne la supprime."
     },
     {
       "label": "La conformité affichée vs l'usage réel",
@@ -217,11 +227,11 @@
     },
     {
       "label": "L'autonomie de l'agent vs le cadrage humain",
-      "note": "sleepytoken fait travailler les tokens la nuit, les équipes donnent un objectif plutôt qu'une tâche : plus l'agent gagne en autonomie, plus le cadrage devient le seul contrôle."
+      "note": "Plusieurs agents poussent sur le même dépôt, sleepytoken fait travailler les tokens la nuit : plus l'agent gagne en autonomie, plus Git et la revue du diff deviennent le seul contrôle."
     },
     {
       "label": "Le local libère vs il déplace la charge",
-      "note": "Stem Fission et rclip suppriment la dépendance d'API mais atterrissent la maintenance chez l'utilisateur : le local libère et alourdit à la fois."
+      "note": "Stem Fission, rclip, WinDroid, firmware alternatif : le local supprime la dépendance d'API mais atterrit la maintenance et la vérification chez l'utilisateur."
     }
   ]
 }
